@@ -22,7 +22,8 @@ D = Path(__file__).parent / "data/bn"
 SYMS = ["BTCUSDT", "ETHUSDT", "SOLUSDT"]
 START = pd.Timestamp("2026-11-01", tz="Asia/Seoul").tz_convert("UTC")
 import os
-EQ0, RISK, LEV, K = 10_000_000, 200_000, 10, 3
+EQ0, RISK, K = 10_000_000, 200_000, 3
+LEV = float(os.environ.get("LEV", "10"))
 FEE = float(os.environ.get("FEE", "0.0005"))
 
 
@@ -142,4 +143,4 @@ if __name__ == "__main__":
         print(T.groupby("sym").pnl.agg(["count", "sum"]).round(0).to_string())
         print(T.groupby("side").pnl.agg(["count", "sum"]).round(0).to_string())
         print(T.groupby("zone").pnl.agg(["count", "sum"]).round(0).to_string())
-    pd.concat(allT).to_csv(Path(__file__).parent / f"nov_mtf_trades_fee{FEE}.csv", index=False)
+    pd.concat(allT).to_csv(Path(__file__).parent / f"nov_mtf_trades_fee{FEE}_lev{LEV:g}.csv", index=False)
