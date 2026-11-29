@@ -442,6 +442,18 @@
           </div>
 
           <div class="group">
+            <h3>돈</h3>
+            <div class="params">
+              <label>초기 자금 <input type="number" id="o-capital" value="10000000" step="100000" min="0" /></label>
+              <label data-when="sizing=risk">1회 위험 % <input type="number" id="o-riskPct" value="1" min="0.1" max="20" step="0.1" /></label>
+            </div>
+            <p class="desc" id="bt-money-note"></p>
+          </div>
+
+          <details class="adv" id="bt-adv">
+            <summary><b>고급 설정</b> <span class="muted small">방향·비중·손절·수수료</span><span class="adv-sum" id="bt-adv-sum"></span></summary>
+            <p class="desc">전략을 고르면 그 전략에 맞는 값이 자동으로 들어가요. 건드릴 필요 없으면 닫아두세요.</p>
+          <div class="group">
             <h3>방향과 비중</h3>
             <div class="params">
               <label>방향
@@ -459,7 +471,6 @@
                 </select>
               </label>
               <label data-when="sizing=fixed">투입 비율 % <input type="number" id="o-sizePct" value="50" min="1" max="100" step="1" /></label>
-              <label data-when="sizing=risk">1회 위험 % <input type="number" id="o-riskPct" value="1" min="0.1" max="20" step="0.1" /></label>
               <label data-when="sizing=risk">손절 거리 (ATR 배수) <input type="number" id="o-atrMult" value="2" min="0.5" max="10" step="0.5" /></label>
               <label>분할 횟수 <input type="number" id="o-pyrN" value="1" min="1" max="10" step="1" /></label>
               <label data-when="pyrN>1">분할 방식
@@ -490,7 +501,6 @@
           <div class="group">
             <h3>비용과 체결</h3>
             <div class="params">
-              <label>초기 자금 <input type="number" id="o-capital" value="10000000" step="100000" min="0" /></label>
               <label>슬리피지 % <input type="number" id="o-slip" value="0.05" step="0.01" min="0" /></label>
               <label>매수 수수료 % <input type="number" id="o-buyFee" value="0.02" step="0.001" min="0" /></label>
               <label>매도 수수료 % <input type="number" id="o-sellFee" value="0.02" step="0.001" min="0" /></label>
@@ -501,15 +511,17 @@
             <label class="check"><input type="checkbox" id="o-limit" /> 상한가에서 못 사고, 하한가에서 못 팔기</label>
           </div>
 
-          <button class="btn primary wide" id="bt-run">백테스트 실행</button>
+          </details>
+
+          <div class="run-bar"><button class="btn primary wide" id="bt-run">백테스트 실행</button></div>
         </aside>
 
         <div class="results">
-          <div class="box chat">
-            <div class="box-head">
-              <h2>대화로 설정하기</h2>
+          <details class="box chat" id="bt-chatbox">
+            <summary class="box-head">
+              <h2>대화로 설정하기 <span class="muted small">(열기)</span></h2>
               <button class="btn small ghost" id="chat-clear">대화 지우기</button>
-            </div>
+            </summary>
             <div class="chat-log" id="chat-log">
               <div class="chat-empty">하고 싶은 걸 말로 적어보세요. 설정을 바꾸고 실행한 뒤 결과를 풀어서 설명해드려요.</div>
             </div>
@@ -523,7 +535,7 @@
               <textarea id="chat-input" rows="1" placeholder="예: SK하이닉스 1시간봉으로 RSI 25/75, 손절 3% 넣어서 돌려줘"></textarea>
               <button class="btn primary" id="chat-send">보내기</button>
             </div>
-          </div>
+          </details>
 
           <div id="bt-subtabs-anchor"></div>
           <nav class="subtabs" id="bt-subtabs">

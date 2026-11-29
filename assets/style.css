@@ -1325,3 +1325,20 @@ body.chart-full .center.full { left: calc(max(8px, env(safe-area-inset-left)) + 
 .lt-rs { display: inline-block; font-size: 10px; font-weight: 700; border-radius: 6px; padding: 0 6px; background: rgba(62,207,142,.15); color: #3ecf8e; vertical-align: 1px; }
 .lt-thall > summary { cursor: pointer; padding: 4px 0; }
 .lt-thall[open] > summary { margin-bottom: 8px; }
+
+/* 백테스트 간단 화면 (11/29): 필수만 보이고 나머지는 '고급 설정'에 접어 둠 */
+.adv { border-bottom: 1px solid var(--line-soft); padding-bottom: 12px; margin-bottom: 12px; }
+.adv > summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; padding: 6px 0; color: var(--text); }
+.adv > summary::-webkit-details-marker { display: none; }
+.adv > summary::before { content: "▸"; color: var(--muted); width: 12px; }
+.adv[open] > summary::before { content: "▾"; }
+.adv .adv-sum { flex-basis: 100%; color: var(--muted); font-size: 12px; padding-left: 18px; }
+.adv[open] .adv-sum { display: none; }
+.adv > .group { margin-top: 10px; }
+.more-params > summary { cursor: pointer; color: var(--muted); font-size: 12.5px; padding: 4px 0; }
+.more-params[open] > summary { margin-bottom: 8px; }
+.run-bar { position: sticky; bottom: 0; background: linear-gradient(to top, var(--panel) 70%, transparent); padding: 12px 0 2px; margin-top: 4px; }
+details.chat > summary { cursor: pointer; list-style: none; }
+details.chat > summary::-webkit-details-marker { display: none; }
+details.chat:not([open]) > summary { margin-bottom: 0; }
+details.chat:not([open]) #chat-clear { display: none; }

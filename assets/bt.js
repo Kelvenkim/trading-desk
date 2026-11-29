@@ -98,6 +98,18 @@ const BTUI = (() => {
       });
       el.hidden = !ok;
     });
+    advSummary(o);
+  }
+  // 고급 설정 한 줄 요약 + 1회 최대 손실 안내 (접어 둬도 무엇이 켜져 있는지 보이게)
+  function advSummary(o) {
+    const el = $("#bt-adv-sum"); if (!el) return;
+    const dir = { long: "롱만", short: "숏", both: "롱·숏" }[o.direction] || o.direction;
+    const size = o.sizing === "risk" ? `위험 기준 1회 ${o.riskPct}%` : o.sizing === "fixed" ? `자산의 ${o.sizePct}%` : "자산 전액";
+    const risk = [+o.stopLoss ? `손절 ${o.stopLoss}%` : "", +o.takeProfit ? `익절 ${o.takeProfit}%` : "", +o.trailing ? `트레일링 ${o.trailing}%` : "", +o.maxHold ? `최대 ${o.maxHold}봉` : ""].filter(Boolean);
+    const cost = `수수료 ${o.buyFee}/${o.sellFee}% · 슬리피지 ${o.slip}%`;
+    el.textContent = [dir, size, risk.length ? risk.join(" · ") : "고정 손절·익절 없음(전략 규칙대로)", cost, +o.pyrN > 1 ? `분할 ${o.pyrN}번` : "", o.dayClose ? "장 마감 청산" : ""].filter(Boolean).join(" · ");
+    const note = $("#bt-money-note");
+    if (note) note.textContent = o.sizing === "risk" ? `한 번 손절되면 최대 약 ${Math.round(+o.capital * +o.riskPct / 100).toLocaleString()}원 손실 (자금 × ${o.riskPct}%)` : "";
   }
 
   // ================= 대상 =================
@@ -142,9 +154,13 @@ const BTUI = (() => {
   function renderParams() {
     const sid = $("#bt-strategy").value, St = BT.STRATEGIES[sid];
     $("#bt-desc").textContent = St.desc;
-    $("#bt-params").innerHTML = St.params.map((p) => p.type === "select"
+    const field = (p) => p.type === "select"
       ? `<label>${p.label}<select data-p="${p.key}">${p.options.map((o) => `<option ${o === p.def ? "selected" : ""}>${o}</option>`).join("")}</select></label>`
-      : `<label>${p.label}<input type="number" data-p="${p.key}" value="${p.def}" min="${p.min ?? ""}" max="${p.max ?? ""}" step="${p.step ?? 1}"></label>`).join("");
+      : `<label>${p.label}<input type="number" data-p="${p.key}" value="${p.def}" min="${p.min ?? ""}" max="${p.max ?? ""}" step="${p.step ?? 1}"></label>`;
+    // 11/29 형: 설정이 너무 많음 → 앞 4개만 보이고 나머지는 '세부 조건 더 보기'에 접음
+    const head = St.params.slice(0, 4), rest = St.params.slice(4);
+    $("#bt-params").innerHTML = head.map(field).join("") + (rest.length
+      ? `<details class="more-params" style="grid-column:1/-1"><summary>세부 조건 ${rest.length}개 더 보기 (기본값 그대로 써도 돼요)</summary><div class="params">${rest.map(field).join("")}</div></details>` : "");
     $("#bt-custom").hidden = sid !== "custom";
     if (sid === "custom") renderRules();
     renderRanges();
@@ -1377,6 +1393,7 @@ ETF는 매도 시 증권거래세가 없어 매도 비용을 0.015% 정도로 �
     renderParams();
     const saved = store.get(FORM_KEY, null);
     if (saved) { try { writeSettings({ ...saved, symbol: saved.symbol || undefined }); } catch (_) {} }
+    else { const St0 = BT.STRATEGIES[$("#bt-strategy").value]; if (St0 && St0.preset) writeOpt(St0.preset); }   // 처음 열 때도 전략 기본값 (고급 설정이 접혀 있으니)
     syncBasket(); renderTags(); updateWhen(); renderSaved();
   }
   function onShow(sym) {
