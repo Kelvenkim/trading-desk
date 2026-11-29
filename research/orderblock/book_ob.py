@@ -18,6 +18,7 @@
   ent  : OB 위끝(edge) / OB 가운데 50%(mid)
   ex   : 2R 고정 / 3R 고정 / 유동성(진입가 위 가장 가까운 확정 스윙 고점, 2R 미만이면 진입 안 함) /
          추적(1R 가면 본전, 반대 CHoCH 종가 청산 — BOS 실험 A4)
+  leg  : 목표 = 구조를 깬 임펄스가 만든 끝(되돌림 전 최고/최저 = 위쪽 유동성), 2R처럼 '먼저 닿으면 취소' 없음, 손익비 1.5 미만이면 안 들어감
   최대 보유 120봉
 python research/orderblock/book_ob.py
 """
@@ -85,14 +86,18 @@ def trade(S, st, ent, ex):
     elif ex == "liq":
         tp = liq_target(S, i, s, e, risk)
         if tp is None: return None
-    k = None
+    k = None; ext = h[i] if s > 0 else l[i]                    # leg: 임펄스가 만든 끝(고점/저점) = 되돌림 뒤 목표 유동성
     for m in range(i + 1, min(n, i + 1 + W)):
         if (s > 0 and l[m] <= e) or (s < 0 and h[m] >= e): k = m; break
+        ext = max(ext, h[m]) if s > 0 else min(ext, l[m])
         if tp is not None and ((s > 0 and h[m] >= tp) or (s < 0 and l[m] <= tp)): return None      # 목표 먼저 → 놓침
         if (s > 0 and c[m] < stop) or (s < 0 and c[m] > stop): return None
     if k is None: return None
     fill = min(o[k], e) if s > 0 else max(o[k], e)
     if (fill - stop) * s <= 0: return None
+    if ex == "leg":
+        tp = ext
+        if (tp - fill) * s < 1.5 * abs(fill - stop): return None          # 손익비 1.5 미만이면 안 들어감
     if tp is not None and ((s > 0 and h[k] >= tp) or (s < 0 and l[k] <= tp)): return None   # 체결 봉에 목표도 닿음 = 순서 모름 → 빼고 셈
     risk = abs(fill - stop); st_ = stop; be = False; x = None; j = k
     for j in range(k, min(n, k + MAXH)):
@@ -111,7 +116,7 @@ def run():
     SS = {s: prep(s) for s in SYMS}
     ST = {s: setups(S) for s, S in SS.items()}
     rows, allT = [], {}
-    for ev_, flt, ent, ex in product(("BOS", "CHoCH", "both"), ("none", "fvg", "htf", "fvg+htf"), ("edge", "mid"), ("2R", "3R", "liq", "trail")):
+    for ev_, flt, ent, ex in product(("BOS", "CHoCH", "both"), ("none", "fvg", "htf", "fvg+htf"), ("edge", "mid"), ("2R", "3R", "liq", "trail", "leg")):
         T = []
         for sym, S in SS.items():
             busy = -1
