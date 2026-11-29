@@ -1,11 +1,11 @@
 {
  "key": "quantum",
  "name": "양자컴퓨팅",
- "asof": "2026-11-19",
- "summary": "사업은 커지는데(매출·계약 급증, 정부 지분 투자) 금리·유동성 환경이 가장 불리한 구간. 주가는 고점 대비 −60~−76%. 투자 가설이 성립하려면 ① 금리 정점 통과 ② 오류 정정(논리 큐비트) 일정 준수 ③ 매출이 정부·연구 기관 밖으로 넓어지는 것 — 세 조건이 필요해요.",
+ "asof": "2026-11-29",
+ "summary": "기술 이정표는 이어지는데(인플렉션 논리 큐비트 30개, IBM 나이트호크 r3, DARPA QBI 최종 단계 6팀) 금리·유동성 환경이 가장 불리한 구간. 순수 기업 주가는 1년 고점 대비 −59~−76%(11/27). 11/23 엔비디아 젠슨 황 복귀로 하루 +12~17% 반등했다가 다음 날 되돌림 — 방향은 여전히 금리·위험 선호가 정해요. 투자 가설이 성립하려면 ① 금리 정점 통과 ② 오류 정정(논리 큐비트) 일정 준수 ③ 매출이 정부·연구 기관 밖으로 넓어지는 것 — 세 조건이 필요해요.",
  "macro": {
   "verdict": "비우호",
-  "verdict_why": "금리 인상기 + 달러 강세 + 성장주 몸값 하락. 정책(정부 자금)만 우호적이에요.",
+  "verdict_why": "12/9 인상이 사실상 확정(98.7%)이고 근원 PCE 3.3%로 물가가 다시 올라 금리 인상기 지속. 정책(정부 자금)만 우호적이에요. 11/23~27 주간 반등(S&P +5.6%)은 판정을 바꿀 근거로 부족해요.",
   "good": [
    [
     "미국 정부가 양자에 직접 지분 투자: 2026-05 상무부 CHIPS 자금 $20.13억 (IBM $10억, 글로벌파운드리 $3.75억, 리게티·디웨이브·인플렉션·퀀티뉴엄 등 최대 $1억씩)",
@@ -21,6 +21,16 @@
     "국방부: 2030-12-31까지 양자에 취약한 암호 교체 의무 (PQC 전환 수요)",
     "사실",
     "https://postquantum.com/quantum-policy/us-quantum-legislation-dod-pqc-2026/"
+   ],
+   [
+    "DARPA QBI 최종 단계(스테이지 C)에 2026-10-07 IBM·아이온큐·아톰컴퓨팅·디랙 추가 — 기존 마이크로소프트·싸이퀀텀 포함 6팀. 2033년까지 '비용보다 가치가 큰' 양자컴퓨터 가능성을 정부가 직접 검증 (지원 금액은 DARPA 발표에 없음)",
+    "사실",
+    "https://www.darpa.mil/news/2026/four-more-teams-enter-quantum-benchmarking-initiative-final-stage"
+   ],
+   [
+    "국가 양자 이니셔티브 재승인법(S.3597): 상원 상무위 만장일치 통과(2026-04). 본회의·하원 통과는 확인 못 함",
+    "사실",
+    "https://quantumcomputingreport.com/senate-commerce-committee-unanimously-passes-national-quantum-initiative-reauthorization-act/"
    ]
   ],
   "bad": [
@@ -30,14 +40,19 @@
     "https://www.stocktitan.net/articles/october-2026-cpi-inflation-report"
    ],
    [
+    "10월 근원 PCE 전년비 3.3%(11/25 발표) — 2023년 말 이후 최고. 12/8~9 회의 0.25%p 인상 확률 98.7%, 1월 추가 인상 확률 약 67% (11/27)",
+    "사실",
+    "https://fattail.ai/fattail-retrospective-week-of-nov-23-27-2026/"
+   ],
+   [
     "10월 회의록: 거의 모든 위원이 추가 인상 예상. 월러 이사는 12월 0.5%p 인상이 '아마 필요'",
     "사실",
     "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079"
    ],
    [
-    "10년 국채 금리 5.1% 근처, 달러 19개월 최고 (11/18)",
+    "10년 국채 4.94%(11/27) — 10/5 고점 5.31%보다는 낮지만 5% 근처. 2년물 4.69%",
     "사실",
-    "https://www.fool.com/coverage/stock-market-today/2026/11/18/stock-market-today-nov-18-s-and-p-500-breaks-key-support-as-fed-minutes-signal-more-rate-hikes-ahead/"
+    "https://fattail.ai/fattail-retrospective-week-of-nov-23-27-2026/"
    ],
    [
     "이익이 먼 회사일수록 금리 상승에 더 크게 할인돼요 — 양자 순수 기업은 모두 영업 적자",
@@ -47,14 +62,24 @@
   ],
   "liquidity": [
    [
-    "공모·증자 공급이 많음: 아이온큐 $20억 증자(2026-10), 퀀티뉴엄 IPO $16.8억(2026-06), 앤트로픽 IPO(11/19) 등 큰 자금 흡수",
+    "공모·증자 공급이 많음: 아이온큐 $20억 증자(2026-10), 퀀티뉴엄 IPO $16.8억(2026-06), 앤트로픽 IPO(11/19, 작성자 Claude는 앤트로픽이 만든 AI) 등 큰 자금 흡수",
     "사실",
     "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449779/ionq-ex99_1.htm"
    ],
    [
-    "양자 4종목(아이온큐·리게티·디웨이브·퀀텀컴퓨팅)이 1년 고점 대비 −62~−76% (나스닥 −11%)",
+    "잠재 매물: 아이온큐 엘리시티 인수 대가 3,458만 주 재매도 등록(11/13), 퀀티뉴엄 IPO 180일 보호예수 해제 시점 도래(공모가 확정 6/3 기준 계산 시 11/30 전후, 정확한 날짜는 확인 못 함)",
+    "추정",
+    "https://jlgas2023.substack.com/p/quantinuum-qnt-127-billion-for-31"
+   ],
+   [
+    "양자 4종목(아이온큐·리게티·디웨이브·퀀텀컴퓨팅)이 1년 고점 대비 −64~−76% (11/27 종가). S&P500은 10/6 최고치 대비 −6.7%",
     "사실",
-    ""
+    "https://fattail.ai/fattail-retrospective-week-of-nov-23-27-2026/"
+   ],
+   [
+    "섹터가 개별 뉴스보다 위험 선호에 따라 움직임: 11/23 젠슨 황 엔비디아 복귀 날 리게티 +17%·디웨이브 +15%·아이온큐 +14%(회사별 뉴스 없음), 11/24 −5~−9% 되돌림",
+    "사실",
+    "https://247wallst.com/investing/2026/11/24/d-wave-declines-9-as-quantum-stocks-reverse-mondays-surge-rigetti-drops-7-ionq-falls-5/"
    ],
    [
     "유동성 환경은 '긴축 + 공급 과다' — 신규 자금보다 기존 주식이 더 많이 풀리는 국면",
@@ -91,8 +116,8 @@
    [
     "사실",
     "보통",
-    "논리 큐비트 기록은 계속 나옴(퀀티뉴엄 논리 메모리 오류 5×10⁻⁶, 2026-10). 하지만 '돈이 되는 문제'를 고전 컴퓨터보다 낫게 푼 상업 사례는 아직 확인되지 않음",
-    "https://quantumcomputingreport.com/quantinuum-reports-q3-2026-results-revenue-soars-233-to-9-1m-full-year-outlook-raised-and-back-to-back-logical-fidelity-records/amp/"
+    "논리 큐비트 기록은 계속 나옴(퀀티뉴엄 논리 메모리 오류 5×10⁻⁶ 2026-10, 인플렉션 물리 80개로 논리 큐비트 30개 얽힘 11/16, IBM 나이트호크 r3 발표·2027년 1,000큐비트+ 11/11). 하지만 '돈이 되는 문제'를 고전 컴퓨터보다 낫게 푼 상업 사례는 아직 확인되지 않음 — 리게티 CEO도 11/12 'ROI는 아직 증명 못 함' 취지로 언급",
+    "https://ir.infleqtion.com/news-events/press-releases/detail/219/infleqtion-reports-third-quarter-2026-record-revenue-results-achieves-30-logical-qubit-milestone-and-maintains-full-year-revenue-guidance"
    ],
    [
     "정책",
@@ -102,25 +127,26 @@
    ],
    [
     "트렌드",
-    "강함",
-    "매출·계약이 빠르게 증가: 아이온큐 계약 잔고 $12억(2배), 디웨이브 잔고 +1,221%, 퀀티뉴엄 2027 매출 2배 이상 전망. 단 금액 대부분이 정부·연구 기관",
-    "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449779/ionq-ex99_1.htm"
+    "보통",
+    "큰 회사는 빠르게 증가(아이온큐 잔고 $12억·2배, 퀀티뉴엄 2027 매출 2배+ 전망)지만 3분기 작은 회사는 엇갈림: 리게티 매출 $140만(예상 약 $352만), 디웨이브 3분기 수주 $190만(−19%), 인플렉션 성장률 +25%로 둔화. 금액 대부분이 정부·연구 기관",
+    "https://www.heygotrade.com/en/market-outlook/quantum-computing-stocks-news/"
    ]
   ],
   "priced": 50,
   "priced_why": [
-   "고점 때(2025~2026 초) 75% 이상 → 지금 약 50%. 주가가 −60~−76% 빠졌지만 매출 대비 몸값(PS)이 아직 28~290배라 '성공'이 상당 부분 남아 있음",
+   "고점 때(2025~2026 초) 75% 이상 → 지금 약 50%. 주가가 −59~−76% 빠졌지만 매출 대비 몸값(PS)이 아직 30~310배라 '성공'이 상당 부분 남아 있음",
    "추정"
   ],
   "up": [
    "2027~2028년 논리 큐비트 100개급 시스템이 일정대로 나오고, 고전 컴퓨터로 못 푸는 실제 고객 문제를 해결",
    "금리 인상 사이클이 끝나고 성장주로 자금 복귀",
-   "정부 조달(국가 양자컴퓨터, DARPA QBI)이 실제 대형 계약으로 전환"
+   "정부 조달(국가 양자컴퓨터, DARPA QBI 스테이지 C 6팀)이 실제 대형 계약으로 전환"
   ],
   "down": [
    "일정 지연(오류율·확장 문제) → '아직 10년 남았다'는 인식 확산",
    "매출이 정부 보조금·연구 계약에서 벗어나지 못함",
-   "연속 증자로 주당 가치 희석, 금리 고공 지속",
+   "연속 증자·인수 대가 주식·보호예수 해제로 매물 증가, 금리 고공 지속",
+   "매출 인식 지연이 반복(리게티 C-DAC, 디웨이브 FAU) → 신뢰 하락·소송(디웨이브 증권 집단소송 11/24)",
    "중국 또는 빅테크(구글·IBM)가 기술 우위 선점 → 순수 기업 몫 축소"
   ]
  },
@@ -202,7 +228,7 @@
    "when": "2027~",
    "dur": "—",
    "why": [
-    "엔비디아가 플랫폼을 깔고 있으나(퀀티뉴엄·IonQ 등 파트너), 대체 가능한 소프트웨어 층",
+    "엔비디아가 플랫폼을 깔고 있으나(퀀티뉴엄·IonQ 등 파트너, CUDA-Q에 오류 정정 개발 도구 'CUDA-Q Logical' 추가), 대체 가능한 소프트웨어 층",
     "추정"
    ]
   },
@@ -254,15 +280,15 @@
      "사실"
     ],
     "mgmt": [
-     "CEO 니콜로 데 마시 체제에서 인수(스카이워터 등)를 공격적으로 진행 — 통합 실행이 관건",
-     "추정"
+     "CFO 인더 싱 11/13 사임(사유 미공시) — 커뮤볼트 CFO 게리 메릴이 12/3 취임 예정, 최고회계책임자 신설(토머스 오스틴). 그 사이 데 마시 CEO가 재무 책임 겸임. 연속 인수 국면의 재무 수장 교체라 통합 실행 위험이 커짐",
+     "사실"
     ],
     "geo": [
-     "중국 판매 불가(수출 통제). 이번 CHIPS 지분 투자 명단에는 없음",
+     "중국 판매 불가(수출 통제). 이번 CHIPS 지분 투자 명단에는 없음. DARPA QBI 스테이지 C 진입(10/7, 이온트랩 중 유일)",
      "사실"
     ],
     "val": [
-     "시총 약 $109억, 매출 대비 약 28배(파운드리 포함). 순수 양자 매출만 보면 더 높음",
+     "시총 약 $116억(11/27), 매출 대비 약 30배(파운드리 포함). 순수 양자 매출만 보면 더 높음. 11/20 종가 $20.72로 1년 최저 후 반등",
      "사실"
     ]
    },
@@ -282,15 +308,15 @@
     },
     "worst": {
      "assume": "기술 일정 지연 + 연속 증자 + 경쟁사 우위",
-     "risks": "희석·실행(인수 통합)·지정학(중국 경쟁)",
-     "evidence": "적자 확대, 고점 대비 −67%",
+     "risks": "희석·실행(인수 통합·CFO 교체)·지정학(중국 경쟁)",
+     "evidence": "적자 확대, 고점 대비 −65%(11/27)",
      "loss": "증자 → 주가 하락 → 더 싼 증자의 악순환",
      "mult": 0.3
     }
    },
    "cls": "관찰 — 조건 확인 후 분할",
    "good_if": "금리 정점 통과 + 순수 양자 매출 성장 유지 + 2028 20만 큐비트 시험 일정 준수",
-   "break_if": "적자가 계속 커지는데 추가 대형 증자 / 기술 일정 1년 이상 지연 / 매출 성장이 인수 효과뿐으로 드러남",
+   "break_if": "적자가 계속 커지는데 추가 대형 증자 / 기술 일정 1년 이상 지연 / 매출 성장이 인수 효과뿐으로 드러남 / 신임 CFO 체제에서 가이던스 하향",
    "ev": {
     "g": 5.0,
     "l": 0.3,
@@ -299,7 +325,9 @@
    "src": [
     "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449779/ionq-ex99_1.htm",
     "https://blockchain.news/news/20261118-price-prediction-ionq-record-revenue-meets-a-weak-tape",
-    "https://www.nasdaq.com/articles/ionqs-quantum-roadmap-and-foundry-strategy-through-2030"
+    "https://www.nasdaq.com/articles/ionqs-quantum-roadmap-and-foundry-strategy-through-2030",
+    "https://www.heygotrade.com/en/news/ionq-ionq-stock-news-november-16-2026/",
+    "https://www.darpa.mil/news/2026/four-more-teams-enter-quantum-benchmarking-initiative-final-stage"
    ],
    "m": {
     "px": 24.97,
@@ -678,7 +706,7 @@
      "inst": 0.41457,
      "next_rev": 191924500,
      "next_eps": -0.38818,
-     "earn": "2026-11-05"
+     "earn": "2026-11-06"
     },
     "ev": {
      "G": 4.0,
@@ -824,9 +852,14 @@
     ],
     "catalysts": [
      [
+      "12/3",
+      "신임 CFO 게리 메릴 취임",
+      "전임 인더 싱 11/13 사임(사유 미공시). 첫 공개 발언에서 가이던스·자본 배분 기조 유지 여부"
+     ],
+     [
       "12/8~9",
       "FOMC",
-      "금리 인상 시 장기 성장주 할인율 상승 — 섹터 전체 압박"
+      "0.25%p 인상 확률 98.7%(11/27). 인상 폭·2027 경로가 장기 성장주 할인율을 좌우 — 섹터 전체 압박"
      ],
      [
       "2027-02 무렵(추정)",
@@ -899,7 +932,7 @@
       "인수 통합 실패·영업권 손상",
       "중",
       "중",
-      "부문 마진 악화, 경영진 이탈"
+      "부문 마진 악화, 경영진 이탈(CFO 11/13 사임 — 후속 이탈 여부)"
      ],
      [
       "정부 예산 지연",
@@ -939,7 +972,9 @@
      "플랫폼 부문 자체의 총마진·영업손익",
      "정부 매출 비중의 정확한 수치",
      "날짜가 명시된 논리 큐비트 로드맵(이번 분기 발표 없음)",
-     "10월 $20억 증자의 주당 가격"
+     "10월 $20억 증자의 주당 가격",
+     "CFO 사임 사유",
+     "DARPA QBI 스테이지 C의 아이온큐 몫 계약 금액"
     ],
     "concl": [
      "아이온큐는 '기술 선두권 + 최대급 현금 + 공격적 인수'의 조합입니다. 생존 위험은 낮지만, 주주 1주의 가치가 늘어나는 속도는 매출 성장률보다 훨씬 느립니다.",
@@ -953,7 +988,7 @@
    "exch": "Nasdaq",
    "layer": "L1 시스템(이온트랩)",
    "products": "이온트랩 양자컴퓨터 H시리즈·헬리오스, 차세대 솔(2027)·아폴로(2029)",
-   "customers": "일본 리켄(2025 매출의 약 60%), 이름 비공개 글로벌 금융사·제약사, 파트너: GE버노바·오라클·엔비디아·글로벌파운드리",
+   "customers": "일본 리켄(2025 매출의 약 60%, 11/10 양자-AI 하이브리드 협력 확대), 이름 비공개 글로벌 금융사·제약사, 넥서스 플랫폼 이용 기관 215곳, 파트너: GE버노바·오라클·엔비디아·글로벌파운드리",
    "growth": [
     "3분기 매출 $905만(+233%), 2026 전망 $3,100~3,400만, 2027 매출 2배 이상 전망",
     "사실"
@@ -982,15 +1017,15 @@
      "추정"
     ],
     "mgmt": [
-     "허니웰이 의결권 약 48% — 대주주 지배 구조",
-     "사실"
+     "허니웰이 의결권 약 48~49% — 대주주 지배 구조. IPO 180일 보호예수가 11/30 전후 해제되는 것으로 계산(공모가 확정 6/3 기준, 정확한 날짜·대상 주식 수는 확인 못 함)",
+     "추정"
     ],
     "geo": [
-     "CHIPS 지분 투자 대상(최대 $1억). 중국 판매 불가",
+     "CHIPS 지분 투자 대상(최대 $1억). 중국 판매 불가. DARPA QBI 스테이지 C 명단(10/7 발표 기준)에는 없음",
      "사실"
     ],
     "val": [
-     "시총 약 $86억, 매출 대비 약 290배 — 매우 비쌈",
+     "시총 약 $91억(11/27), 매출 대비 약 310배 — 매우 비쌈. 주가 $34로 공모가 $60 대비 −43%, 1년 고점 대비 −59%",
      "사실"
     ]
    },
@@ -1010,15 +1045,15 @@
     },
     "worst": {
      "assume": "일정 지연, 리켄 의존 지속",
-     "risks": "고객 집중·고평가·대주주 매도 물량",
+     "risks": "고객 집중·고평가·보호예수 해제 매물",
      "evidence": "매출의 60%가 한 고객",
      "loss": "기대 하락 시 고평가 해소로 큰 폭 하락",
      "mult": 0.25
     }
    },
    "cls": "관찰 — 비싸서 확인 우선",
-   "good_if": "솔 2027 하반기 납품 + 리켄 외 고객 매출 비중 확대",
-   "break_if": "솔 일정 지연 / 2027 매출 2배 목표 미달",
+   "good_if": "솔 2027 하반기 납품 + 리켄 외 고객 매출 비중 확대 + 보호예수 해제 물량 소화",
+   "break_if": "솔 일정 지연 / 2027 매출 2배 목표 미달 / 허니웰 지분 대량 매도",
    "ev": {
     "g": 4.0,
     "l": 0.25,
@@ -1026,7 +1061,10 @@
    },
    "src": [
     "https://quantumcomputingreport.com/quantinuum-reports-q3-2026-results-revenue-soars-233-to-9-1m-full-year-outlook-raised-and-back-to-back-logical-fidelity-records/amp/",
-    "https://www.marketscreener.com/news/honeywell-s-quantinuum-set-to-open-higher-in-nasdaq-debut-after-upsized-ipo-ce7f5ddcd089f527"
+    "https://www.aap.com.au/aapreleases/cision20260603ae75456/",
+    "https://jlgas2023.substack.com/p/quantinuum-qnt-127-billion-for-31",
+    "https://ir.quantinuum.com/news-events/press-releases",
+    "https://www.quantinuum.com/press-releases/quantinuum-unveils-nexus-roadmap-to-deliver-the-first-developer-platform-designed-for-the-fault-tolerant-quantum-era"
    ],
    "m": {
     "px": 34.02,
@@ -1277,7 +1315,7 @@
      "inst": 0.76242995,
      "next_rev": 10576900,
      "next_eps": -0.38578,
-     "earn": "2026-11-05"
+     "earn": "2026-11-06"
     },
     "ev": {
      "G": 3.0,
@@ -1302,7 +1340,7 @@
    "exch": "NYSE",
    "layer": "L1 시스템(초전도) + L5 파운드리(안데론)",
    "products": "초전도 양자 프로세서(나이트호크 등), 2029 스탈링(논리 큐비트 200개), 안데론 양자 칩 공장",
-   "customers": "시스템 90대 이상 설치, 포춘500·대학·정부 325곳 이상 네트워크",
+   "customers": "시스템 90대 이상 설치, 포춘500·대학·정부 325곳 이상 네트워크. DARPA QBI 스테이지 C(10/7). E.ON·오크리지·리켄·클리블랜드클리닉 등 나이트호크 r2 사용 사례",
    "growth": [
     "양자 매출 별도 공시 없음 — 모름. 회사 전체 매출 성장 +4.7%",
     "사실"
@@ -1317,9 +1355,9 @@
      "추정"
     ],
     "grade": "A",
-    "grade_why": "설치 시스템·고객 네트워크 공식 확인",
+    "grade_why": "설치 시스템·고객 네트워크·QBI 단계 공식 확인",
     "capa": [
-     "5년간 $100억 투자 + CHIPS $10억으로 공장 건설 — 자금 제약 없음",
+     "5년간 $100억 투자 + CHIPS $10억으로 공장 건설 — 자금 제약 없음. 11/11 나이트호크 r3(프로그래머블 520큐비트) 발표, 2027년 2개 연결 1,040큐비트 계획",
      "사실"
     ],
     "fin": [
@@ -1339,7 +1377,7 @@
      "추정"
     ],
     "val": [
-     "시총 약 $2,160억, 매출 대비 약 3배 — 양자 기대는 거의 반영 안 됨",
+     "시총 약 $2,340억(11/27), 매출 대비 약 3.4배 — 양자 기대는 거의 반영 안 됨",
      "추정"
     ]
    },
@@ -1366,7 +1404,7 @@
     }
    },
    "cls": "핵심 후보(안정형) — 양자 노출은 작음",
-   "good_if": "본업 유지 + 2028 단계 목표 달성",
+   "good_if": "본업 유지 + 2027 1,000큐비트+ 연결 시스템 + QBI 스테이지 C 통과",
    "break_if": "스탈링 일정 지연 공식화",
    "ev": {
     "g": 1.8,
@@ -1374,7 +1412,9 @@
     "pg": 50
    },
    "src": [
-    "https://nand-research.com/ibms-big-quantum-month-a-10-billion-bet-a-national-fab-and-a-2029-deadline/"
+    "https://nand-research.com/ibms-big-quantum-month-a-10-billion-bet-a-national-fab-and-a-2029-deadline/",
+    "https://newsroom.ibm.com/2026-11-11-ibm-quantum-nighthawk-demonstrates-new-levels-of-speed-and-quality,-with-plans-to-scale-beyond-1,000-qubits-in-2027",
+    "https://www.darpa.mil/news/2026/four-more-teams-enter-quantum-benchmarking-initiative-final-stage"
    ],
    "m": {
     "px": 248.08,
@@ -1390,7 +1430,7 @@
     "rsi": 58.2,
     "hi52": 324.64,
     "lo52": 202.9,
-    "mom121": -0.1514112535746025,
+    "mom121": -0.1514110788036661,
     "wk": [
      [
       "2025-11-16",
@@ -1753,7 +1793,7 @@
      "inst": 0.64606005,
      "next_rev": 20382528670,
      "next_eps": 4.62568,
-     "earn": "2027-01-27"
+     "earn": "2027-01-28"
     },
     "ev": {
      "G": 0.8,
@@ -1778,9 +1818,9 @@
    "exch": "Nasdaq",
    "layer": "L1 시스템(초전도)",
    "products": "초전도 칩렛 QPU(케페우스 108큐비트)",
-   "customers": "인도 C-DAC(4분기 매출 인식 가정), 미 공군연구소 협력, 상무부 CHIPS 최대 $1억",
+   "customers": "인도 C-DAC(108큐비트 시스템 $840만, 설치·인수 승인 후 매출 인식), 미 공군연구소 협력, 상무부 CHIPS $1억 확정 계약(11월)",
    "growth": [
-    "3분기 매출 $140만. 2026 전망 약 $2,000만(한 고객 인수 승인에 달림)",
+    "3분기 매출 $140만(예상 약 $352만 크게 미달), 9개월 $1,090만(+110%). 2026 전망 약 $2,000만 — 4분기 약 $930만 중 $840만이 C-DAC 12/31 전 인수 승인에 달림",
     "사실"
    ],
    "v": {
@@ -1807,15 +1847,15 @@
      "사실"
     ],
     "mgmt": [
-     "확인 못 함",
-     "모름"
+     "CEO가 3분기 콜에서 고객에게 양자 ROI를 아직 증명 못 한다는 취지로 언급(11/12 보도) — 솔직하지만 단기 매출 기대를 낮춤",
+     "추정"
     ],
     "geo": [
      "CHIPS 지분 투자 대상",
      "사실"
     ],
     "val": [
-     "시총 약 $29억, 매출 대비 약 220배",
+     "시총 약 $29억(11/27), 매출 대비 약 230배. 1년 고점 대비 −72%",
      "사실"
     ]
    },
@@ -1836,14 +1876,14 @@
     "worst": {
      "assume": "대형 경쟁사에 밀림",
      "risks": "희석·실행",
-     "evidence": "매출 감소(−28% 연간)",
+     "evidence": "3분기 매출이 예상의 약 40%",
      "loss": "증자·현금 소진",
      "mult": 0.15
     }
    },
    "cls": "투기 — 조건 부족",
-   "good_if": "반복 상업 매출 확인 + 2028 목표 달성",
-   "break_if": "C-DAC 매출 인식 실패 / 추가 대형 증자",
+   "good_if": "C-DAC 12/31 전 인수 승인 + 반복 상업 매출 확인 + 2028 300+큐비트 목표",
+   "break_if": "C-DAC 매출 2027로 이월 / 추가 대형 증자",
    "ev": {
     "g": 4.0,
     "l": 0.15,
@@ -1851,6 +1891,8 @@
    },
    "src": [
     "https://thequantuminsider.com/2026/11/11/rigetti-q3-2026-results-quantum-computing-roadmap/",
+    "https://www.foreignpolicyjournal.com/2026/11/25/nvidias-nasdaq-nvda-jensen-huang-reinstatement-sparks-quantum-rally-but-rigetti-nasdaq-rgti-still-faces-a-critical-8-4-million-make-or-break-deal/",
+    "https://www.distillintelligence.com/news/rigetti-computing",
     "https://thequantuminsider.com/2025/06/11/rigetti-finalizes-350-million-atm-offering-to-fuel-quantum-computing-scale-up/"
    ],
    "m": {
@@ -2230,7 +2272,7 @@
      "inst": 0.50735,
      "next_rev": 9232330,
      "next_eps": -0.05125,
-     "earn": "2026-11-10"
+     "earn": "2026-11-11"
     },
     "ev": {
      "G": 3.0,
@@ -2254,10 +2296,10 @@
    "name": "디웨이브",
    "exch": "NYSE",
    "layer": "L1 시스템(어닐링 + 게이트 개발 중)",
-   "products": "어닐링 양자컴퓨터 어드밴티지2, 하이브리드 최적화 서비스, 게이트 모델 개발",
-   "customers": "NTT 도코모(실제 운영 적용 2건), 스위스 퀀텀테크(이탈리아 시스템 구매), BBVA 등 시뮬레이터 베타",
+   "products": "어닐링 양자컴퓨터 어드밴티지2, 하이브리드 최적화 서비스, 게이트 모델 개발(2026-01 퀀텀서킷 인수, 2027년 17큐비트 첫 납품 목표)",
+   "customers": "NTT 도코모(실제 운영 적용 2건), 플로리다애틀랜틱대(FAU, $2,000만 시스템 — 4분기 설치 예정), 스위스 퀀텀테크(이탈리아 시스템 구매), BBVA 등 시뮬레이터 베타",
    "growth": [
-    "3분기 매출 $451만(+21%), 9개월 수주 $3,740만(+611%), 계약 잔고 $3,830만",
+    "3분기 매출 $451만(+21%), 3분기 수주 $190만(−19%), 9개월 수주 $3,740만(+611%), 계약 잔고 $3,830만. 총마진 52.9%(전년 71.4%, 저마진 서비스 비중 증가)",
     "사실"
    ],
    "v": {
@@ -2284,15 +2326,15 @@
      "사실"
     ],
     "mgmt": [
-     "확인 못 함",
-     "모름"
+     "CFO 마코비치 2026-09 퇴임. 11/24 증권 집단소송 제기 — FAU 등 시스템 매출 인식 시점을 낙관적으로 말했다는 주장(대상 기간 2/27~8/25, 주주 대표 신청 마감 12/15, 법원 판단 전)",
+     "사실"
     ],
     "geo": [
-     "CHIPS 지분 투자 대상",
+     "CHIPS 지분 투자 대상(마일스톤 연동 최대 $1억)",
      "사실"
     ],
     "val": [
-     "시총 약 $29억, 매출 대비 약 220배",
+     "시총 약 $29억(11/27), 매출 대비 약 220배. 1년 고점 대비 −76%",
      "사실"
     ]
    },
@@ -2319,8 +2361,8 @@
     }
    },
    "cls": "투기 — 조건 부족",
-   "good_if": "잔고가 매출로 전환(12개월 내 59%) + 게이트 모델 진척",
-   "break_if": "잔고 전환 실패 / 추가 증자",
+   "good_if": "FAU 4분기 설치·매출 인식 + 잔고가 매출로 전환(12개월 내 59%) + 게이트 모델 진척",
+   "break_if": "FAU 2027로 이월 / 잔고 전환 실패 / 추가 증자",
    "ev": {
     "g": 3.5,
     "l": 0.15,
@@ -2328,6 +2370,10 @@
    },
    "src": [
     "https://quantumcomputingreport.com/d-wave-reports-q3-2026-results-revenue-up-21-yoy-rpo-surges-1221-to-38-3m-and-finalizes-100m-chips-act-agreement/",
+    "https://247wallst.com/investing/2026/11/24/d-wave-declines-9-as-quantum-stocks-reverse-mondays-surge-rigetti-drops-7-ionq-falls-5/",
+    "https://www.heygotrade.com/en/market-outlook/quantum-computing-stocks-news/",
+    "https://www.globenewswire.com/news-release/2026/11/24/3409692/1087/en/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-d-wave-quantum-inc-and-certain-officers-qbts.html",
+    "https://foreignpolicyjournal.com/2026/11/28/d-wave-quantum-nyse-qbts-commands-10x-valuation-premium-despite-69-annual-stock-slide-as-dual-platform-bet-takes-shape",
     "https://betakit.com/d-wave-sells-400-million-usd-in-common-shares-to-fund-acquisitions-working-capital/"
    ],
    "m": {
@@ -2699,7 +2745,7 @@
     "street": {
      "target": 23.72,
      "n": 17,
-     "rec": "strong_buy",
+     "rec": "none",
      "short": 0.2616,
      "ev": 2434400512,
      "emp": 382,
@@ -2732,9 +2778,9 @@
    "exch": "NYSE",
    "layer": "L1 시스템(중성원자) + 양자 센서·시계",
    "products": "중성원자 양자컴퓨터 스케일, 양자 센서(NASA 중력 측정), 원자시계 티커",
-   "customers": "NASA, 이튼, 에너지부 제네시스 미션 3건, 일리노이 양자 단지 시스템 계약, 사프란(시계 공동 판매)",
+   "customers": "NASA·JPL(중력 측정 $2,000만 확대, 누적 $4,000만), 국방 방향 탐지 '퀀텀 스펙트럼' $1,200만, 일본 문샷·영국 NQCC 시스템 가동, 에너지부 제네시스 미션, 사프란(시계 공동 판매)",
    "growth": [
-    "2분기 매출 $1,263만(+116%), 2026 전망 약 $4,300만",
+    "3분기 매출 $910만(+25%, 시장 예상 하회), 9개월 $3,260만(+57%). 2026 전망 '최소 $4,510만' 유지 → 4분기 $1,250만 이상 필요(계산). 3분기 매출총손실 −$110만(총마진 약 −12%, 계산)",
     "사실"
    ],
    "v": {
@@ -2747,13 +2793,13 @@
      "추정"
     ],
     "grade": "A",
-    "grade_why": "NASA·이튼·일리노이 계약 공식 확인",
+    "grade_why": "NASA·JPL·국방·일본·영국 계약 공식 확인",
     "capa": [
-     "중성원자는 극저온 냉각 불필요 → 헬륨-3 병목 회피",
+     "중성원자는 극저온 냉각 불필요 → 헬륨-3 병목 회피. 11/16 물리 80개로 논리 큐비트 30개 얽힘 시연, 2028년 논리 100개 목표",
      "사실"
     ],
     "fin": [
-     "현금·투자 약 $5.82억, 부채 없음",
+     "현금·투자 $5.60억, 부채 없음(스톡옵션 행사 관련 일시 운전자본 $2,800만 포함). 3분기 GAAP 영업손실 −$0.35억",
      "사실"
     ],
     "dil": [
@@ -2765,20 +2811,20 @@
      "모름"
     ],
     "geo": [
-     "CHIPS LOI 대상",
+     "CHIPS LOI 대상 — 3분기 발표에는 진행 상황 언급 없음",
      "사실"
     ],
     "val": [
-     "시총 약 $17억, 매출 대비 약 39배",
+     "시총 약 $16억(11/27), 매출 대비 약 36배. 1년 고점 대비 −65%",
      "사실"
     ]
    },
    "sc": {
     "best": {
      "assume": "센서 매출 + 중성원자 컴퓨터 둘 다 성장",
-     "evidence": "매출 +116%, 다양한 실제 고객",
-     "weak": "규모 작음",
-     "rerate": "논리 큐비트 30개 목표 달성",
+     "evidence": "9개월 매출 +57%, 논리 큐비트 30개 달성, 다양한 실제 고객",
+     "weak": "규모 작음, 3분기 총마진 마이너스",
+     "rerate": "2028 논리 큐비트 100개 경로 + 총마진 회복",
      "mult": 4.0
     },
     "base": {
@@ -2796,14 +2842,16 @@
     }
    },
    "cls": "관찰 — 매출 다각화형",
-   "good_if": "센서·시계 매출 성장 지속 + 논리 큐비트 목표",
-   "break_if": "정부 계약 감소",
+   "good_if": "4분기 $1,250만+로 연간 전망 달성 + 총마진 플러스 복귀 + 논리 큐비트 로드맵 유지",
+   "break_if": "연간 전망 미달 / 마이너스 총마진 지속 / 정부 계약 감소",
    "ev": {
     "g": 4.0,
     "l": 0.3,
     "pg": 30
    },
    "src": [
+    "https://ir.infleqtion.com/news-events/press-releases/detail/219/infleqtion-reports-third-quarter-2026-record-revenue-results-achieves-30-logical-qubit-milestone-and-maintains-full-year-revenue-guidance",
+    "https://www.gurufocus.com/news/9202706/infleqtion-inc-reports-q3-2026-results-91-million-revenue-misses-estimates-eps-of-009-exceeds-expectations",
     "https://quantumcomputingreport.com/infleqtion-reports-q2-2026-results-record-revenue-up-116-yoy-raised-guidance-to-43m-and-100m-chips-act-loi/"
    ],
    "m": {
@@ -3115,7 +3163,7 @@
      "inst": 0.50905,
      "next_rev": 12506140,
      "next_eps": -0.07,
-     "earn": "2026-11-16"
+     "earn": "2026-11-17"
     },
     "ev": {
      "G": 3.0,
@@ -3138,34 +3186,34 @@
    "t": "QUBT",
    "name": "퀀텀컴퓨팅",
    "exch": "Nasdaq",
-   "layer": "L1 시스템(광자) 주장",
-   "products": "광자 기반 장비·칩",
-   "customers": "확인 못 함",
+   "layer": "L1 시스템(광자·상온) 주장 + L3 광자 부품·패키징(인수)",
+   "products": "광자 최적화 장비 디랙-3(클라우드), 박막 리튬나이오베이트 광자 칩, 인수한 LSI(광자 부품)·뉴크립트(양자 통신)·엔핸스드(첨단 패키징)",
+   "customers": "인문바이오(첫 제약·바이오 상업 계약), 카타르 하마드빈칼리파대(교육·연구 기본 계약). 인수 사업 고객명은 확인 못 함",
    "growth": [
-    "매출 성장률 매우 높게 표시되나 기반 규모·내역 확인 못 함",
-    "모름"
+    "3분기 매출 $950만(전년 $38만) — 성장 대부분이 2026 상반기 인수한 3개 사업. 계약 잔고 약 $3,910만. 회사 가이던스 없음",
+    "사실"
    ],
    "v": {
     "pos": [
-     "모름",
-     "모름"
+     "양자 장비 자체의 매출·성능 지위는 독립 검증 부족 — 실질은 소형 광자 부품·패키징 회사에 가까움",
+     "추정"
     ],
     "sub": [
-     "모름",
-     "모름"
+     "부품·패키징은 대체 공급자 많음 (추정)",
+     "추정"
     ],
-    "grade": "D",
-    "grade_why": "공식 고객명·반복 매출을 확인하지 못했어요",
+    "grade": "C",
+    "grade_why": "3분기 실적 공시로 매출 규모·인수 사업 구성은 확인. 양자 장비 반복 매출은 여전히 확인 못 함",
     "capa": [
      "모름",
      "모름"
     ],
     "fin": [
-     "현금 약 $9억(대규모 증자 결과로 추정)",
-     "추정"
+     "현금·투자 약 $13억(현금 $1.74억 + 투자 약 $11억). 3분기 총마진 4.5%, 영업손실 −$0.29억, 순손실 −$0.15억(이자수익 효과)",
+     "사실"
     ],
     "dil": [
-     "높음(추정)",
+     "높음: 과거 대규모 증자로 현금 확보 — 시총보다 현금이 큰 구조",
      "추정"
     ],
     "mgmt": [
@@ -3177,41 +3225,44 @@
      "모름"
     ],
     "val": [
-     "시총 약 $12억, 매출 대비 약 61배",
+     "시총 약 $11억(11/27) — 현금·투자 약 $13억보다 작음. 매출 대비 약 58배",
      "사실"
     ]
    },
    "sc": {
     "best": {
-     "assume": "광자 칩 상업화",
-     "evidence": "확인 못 함",
-     "weak": "검증 자료 부족",
-     "rerate": "공식 고객·매출 공개",
+     "assume": "광자 칩·디랙 장비 상업화 + 인수 사업 성장",
+     "evidence": "인수로 매출 $950만/분기, 현금 $13억",
+     "weak": "양자 장비 매출 미분리, 총마진 4.5%",
+     "rerate": "양자 장비 매출 별도 공시·반복 고객",
      "mult": 3.0
     },
     "base": {
-     "assume": "현 상태 유지",
-     "evidence": "—",
-     "why_weak": "검증 부족",
-     "mult": 0.5
+     "assume": "현금 위주 가치, 저마진 부품 사업 유지",
+     "evidence": "현금 > 시총",
+     "why_weak": "현금을 인수·운영에 소진하면 바닥 가치도 줄어듦",
+     "mult": 0.7
     },
     "worst": {
-     "assume": "사업 실체 의문 확대",
-     "risks": "정보 부족",
-     "evidence": "—",
-     "loss": "큰 폭 하락",
-     "mult": 0.1
+     "assume": "현금 소진 + 고가 인수 + 양자 실체 의문",
+     "risks": "자본 배분·정보 부족",
+     "evidence": "분기 영업손실 −$0.29억",
+     "loss": "현금 감소와 함께 주가 하락",
+     "mult": 0.3
     }
    },
-   "cls": "제외 — 검증 불가",
-   "good_if": "공식 고객·매출 내역 확인",
-   "break_if": "—",
+   "cls": "투기 — 양자 실체 검증 부족",
+   "good_if": "양자 장비(디랙) 매출 별도 공시 + 총마진 개선",
+   "break_if": "추가 고가 인수로 현금 급감 / 양자 매출 공시 없이 1년",
    "ev": {
     "g": 3.0,
-    "l": 0.1,
-    "pg": 10
+    "l": 0.3,
+    "pg": 15
    },
-   "src": [],
+   "src": [
+    "https://www.sec.gov/Archives/edgar/data/0001758009/000162828026072163/q3-26earningspressreleasex.htm",
+    "https://www.heygotrade.com/en/market-outlook/quantum-computing-stocks-news/"
+   ],
    "m": {
     "px": 4.83,
     "cur": "USD",
@@ -3589,23 +3640,23 @@
      "inst": 0.48867,
      "next_rev": 10218670,
      "next_eps": -0.06,
-     "earn": "2026-11-09"
+     "earn": "2026-11-10"
     },
     "ev": {
      "G": 2.0,
-     "L": -0.9,
-     "pG": 0.1,
-     "value": -0.6100000000000001,
-     "ratio": 2.2222222222222223,
-     "be": 0.3103448275862069,
+     "L": -0.7,
+     "pG": 0.15,
+     "value": -0.295,
+     "ratio": 2.857142857142857,
+     "be": 0.25925925925925924,
      "ideal": false
     }
    },
    "about": {
-    "what": "광자 기반 양자 장비를 만든다고 주장하는 소형 회사.",
-    "makes": "광자 칩·장비(회사 설명).",
-    "why": "주장대로라면 상온 동작 장비지만 독립 검증과 반복 매출 근거가 부족.",
-    "edge": "검증 부족 — 제외에 가까운 관찰 대상"
+    "what": "상온 광자 기반 양자 최적화 장비(디랙)를 내세우는 소형 회사. 2026 상반기 광자 부품·양자 통신·첨단 패키징 회사 3곳을 인수해 매출 대부분이 인수 사업에서 나옴.",
+    "makes": "디랙-3 클라우드 접근, 박막 리튬나이오베이트 광자 칩, LSI(광자 부품)·뉴크립트(양자 통신)·엔핸스드(첨단 패키징). 3분기 매출 $9.5M, 총마진 4.5%.",
+    "why": "극저온이 필요 없는 광자 방식이 맞다면 운용 비용이 낮음 — 다만 양자 장비 성능·매출의 독립 검증은 부족.",
+    "edge": "현금·투자 약 $13억이 시총보다 커서 바닥 가치는 현금, 양자 실체는 미검증"
    }
   },
   {
@@ -3651,7 +3702,7 @@
      "추정"
     ],
     "val": [
-     "시총 약 $222억, 매출 대비 약 3배 — 양자 기대 거의 반영 안 됨",
+     "시총 약 $210억(11/27), 매출 대비 약 2.9배 — 양자 기대 거의 반영 안 됨. 1년 고점 대비 −58%",
      "추정"
     ]
    },
@@ -4127,7 +4178,7 @@
      "추정"
     ],
     "val": [
-     "시총 약 $419억, 매출 대비 약 5배 — 주가는 AI 광통신이 좌우",
+     "시총 약 $441억(11/27), 매출 대비 약 5.6배 — 주가는 AI 광통신이 좌우",
      "추정"
     ]
    },
@@ -4541,7 +4592,7 @@
      "inst": 0.88232005,
      "next_rev": 2644924470,
      "next_eps": 2.40301,
-     "earn": "2027-02-03"
+     "earn": "2027-02-04"
     },
     "ev": {
      "G": 0.5,
@@ -4568,7 +4619,7 @@
    "products": "광센서·레이저, NKT포토닉스(아이온큐가 레이저 구매 파트너로 발표)",
    "customers": "아이온큐(NKT 레이저 조달 파트너십)",
    "growth": [
-    "회사 전체 +24%. 양자 매출 비중 모름",
+    "FY2026(9월 결산) 매출 2,434억 엔(+14.8%), 영업이익 +68.2%. FY2027 전망 매출 2,700억 엔(+10.9%), 영업이익 +17.7%. 양자 매출 비중 모름",
     "사실"
    ],
    "v": {
@@ -4603,7 +4654,7 @@
      "추정"
     ],
     "val": [
-     "시총 약 5.9조 엔, 매출 대비 약 2.4배",
+     "시총 약 5,790억 엔(11/27), 매출 대비 약 2.4배",
      "사실"
     ]
    },
@@ -4638,7 +4689,8 @@
     "pg": 45
    },
    "src": [
-    "https://www.eenewseurope.com/en/hamamatsu-completes-e247m-acquisition-of-nkt-photonics"
+    "https://www.eenewseurope.com/en/hamamatsu-completes-e247m-acquisition-of-nkt-photonics",
+    "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261110/20261109570000.pdf"
    ],
    "m": {
     "px": 2007.5,
@@ -5052,7 +5104,7 @@
    "products": "양자 제어 시스템(QCS), 계측 장비",
    "customers": "일본 산업기술종합연구소(AIST) G-QuAT에 1,000큐비트급 제어 시스템 설치(2025-07)",
    "growth": [
-    "회사 전체 +36.5%. 양자 매출 비중 모름",
+    "FY2026(10월 결산) 매출 $71.6억(+33%), 4분기 $19.9억(+41%), 4분기 수주 $23.4억(전년 $15.3억). 1분기 가이던스 $20.4~20.6억. 실적 자료에 양자 언급 없음 — 비중 모름",
     "사실"
    ],
    "v": {
@@ -5071,7 +5123,7 @@
      "추정"
     ],
     "fin": [
-     "FCF 연 $18억대",
+     "FY2026 FCF $17.5억",
      "사실"
     ],
     "dil": [
@@ -5079,15 +5131,15 @@
      "추정"
     ],
     "mgmt": [
-     "모름",
-     "모름"
+     "CFO 교체 예정: 닐 도허티 → 제이슨 캐리(12/18, 계획된 승계)",
+     "사실"
     ],
     "geo": [
      "모름",
      "모름"
     ],
     "val": [
-     "시총 약 $487억, 매출 대비 약 7배",
+     "시총 약 $474억(11/27), 매출 대비 약 6.6배",
      "사실"
     ]
    },
@@ -5122,7 +5174,9 @@
     "pg": 45
    },
    "src": [
-    "https://www.businesswire.com/news/home/20250729706564/en"
+    "https://www.businesswire.com/news/home/20250729706564/en",
+    "https://www.sec.gov/Archives/edgar/data/0001601046/000160104626000040/exhibit991-q426pressrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/0001601046/000160104626000038/exhibit991keystransitionpr.htm"
    ],
    "m": {
     "px": 278.74,
@@ -5501,7 +5555,7 @@
      "inst": 0.92656,
      "next_rev": 1976808810,
      "next_eps": 3.65652,
-     "earn": "2027-02-23"
+     "earn": "2027-02-24"
     },
     "ev": {
      "G": 0.6000000000000001,
@@ -5525,8 +5579,8 @@
    "name": "엔비디아",
    "exch": "Nasdaq",
    "layer": "L7 소프트웨어·HPC 연결",
-   "products": "CUDA-Q, NVQLink(양자-GPU 연결), 양자 연구센터",
-   "customers": "퀀티뉴엄·아이온큐 등 다수 양자 회사가 파트너",
+   "products": "CUDA-Q(오류 정정 개발 도구 CUDA-Q Logical 추가), NVQLink(양자-GPU 연결), 양자 연구센터",
+   "customers": "퀀티뉴엄·아이온큐·인플렉션 등 다수 양자 회사가 파트너, IBM·페르미랩과 공동 설계 플랫폼",
    "growth": [
     "양자 매출 별도 없음 — 모름",
     "사실"
@@ -5555,7 +5609,7 @@
      "추정"
     ],
     "mgmt": [
-     "CEO 공백 — 젠슨 황 사임(2026-11), 임시 CEO 체제",
+     "젠슨 황 11/23 이사회 만장일치로 CEO 즉시 복귀(임시 CEO 콜렛 크레스는 CFO로 복귀). 이사회 조사는 진행 중으로 보도",
      "사실"
     ],
     "geo": [
@@ -5582,7 +5636,7 @@
      "mult": 1.0
     },
     "worst": {
-     "assume": "AI 둔화 + 경영 공백",
+     "assume": "AI 둔화 + 지배구조 조사 결과 악화",
      "risks": "경영·규제",
      "evidence": "—",
      "loss": "본업 경로",
@@ -5598,7 +5652,8 @@
     "pg": 45
    },
    "src": [
-    "https://www.fool.com/coverage/stock-market-today/2026/11/18/stock-market-today-nov-18-nvidia-slips-on-strong-results-as-succession-and-china-business-risks-weigh/"
+    "https://www.fool.com/coverage/stock-market-today/2026/11/18/stock-market-today-nov-18-nvidia-slips-on-strong-results-as-succession-and-china-business-risks-weigh/",
+    "https://247wallst.com/investing/2026/11/23/rigetti-surges-17-as-jensen-huangs-return-to-nvidia-lifts-quantum-stocks-d-wave-rallies-15-ionq-jumps-14/"
    ],
    "m": {
     "px": 150.49,
@@ -5614,7 +5669,7 @@
     "rsi": 38.1,
     "hi52": 239.24,
     "lo52": 125.53,
-    "mom121": 0.21412656032809907,
+    "mom121": 0.21412676919646878,
     "wk": [
      [
       "2025-11-16",
@@ -5977,7 +6032,7 @@
      "inst": 0.71597,
      "next_rev": 130826074070,
      "next_eps": 2.87956,
-     "earn": "2026-11-17"
+     "earn": "2026-11-18"
     },
     "ev": {
      "G": 0.5,
@@ -6017,9 +6072,15 @@
    ""
   ],
   [
-   "SEALSQ(LAES)·아르킷(ARQQ)",
-   "양자 내성 암호(L8) 테마 — 병목 '약함', 매출 소규모. 단순 테마로 분류",
-   "추정",
+   "SEALSQ(LAES)",
+   "양자 내성 암호(L8) 테마 — 병목 '약함'. 9개월 예비 매출 $1,630만(+65%), 2026 전망 $2,700~3,600만 유지. 확정 3분기 재무제표는 확인 못 해 제외 유지",
+   "사실",
+   "https://investingnews.com/sealsq-corp-announces-9m-2026-preliminary-revenue-of-16-3-million-up-65-year-on-year-reaffirms-fy-2026-revenue-guidance-of-27-million-to-36-million/"
+  ],
+  [
+   "아르킷(ARQQ)",
+   "양자 내성 암호(L8) 테마, 9월 결산. 2026 회계연도 실적은 아직 확인 못 함 — 제외 유지",
+   "모름",
    ""
   ]
  ],
@@ -6053,9 +6114,10 @@
    "투기 — 조건 부족",
    [
     "RGTI",
-    "QBTS"
+    "QBTS",
+    "QUBT"
    ],
-   "기술은 있으나 매출 극소, 몸값 PS 200배+, 증자 반복"
+   "리게티·디웨이브: 기술은 있으나 매출 극소·PS 200배+·4분기 단일 시스템 인수 승인(C-DAC·FAU)에 연간 실적이 걸림. 퀀텀컴퓨팅: 인수로 매출·현금은 확인됐지만 양자 장비 실체는 미검증"
   ],
   [
    "양자 투자 수단으로 부적합",
@@ -6064,43 +6126,61 @@
     "NVDA"
    ],
    "회사는 좋을 수 있으나 양자 노출이 너무 작음"
-  ],
-  [
-   "제외 — 검증 불가",
-   [
-    "QUBT"
-   ],
-   "공식 고객·매출 내역 확인 못 함"
   ]
  ],
  "sources": [
+  "https://247wallst.com/investing/2026/11/23/rigetti-surges-17-as-jensen-huangs-return-to-nvidia-lifts-quantum-stocks-d-wave-rallies-15-ionq-jumps-14/",
+  "https://247wallst.com/investing/2026/11/24/d-wave-declines-9-as-quantum-stocks-reverse-mondays-surge-rigetti-drops-7-ionq-falls-5/",
+  "https://247wallst.com/investing/2026/11/27/the-feds-preferred-inflation-gauge-just-hit-a-level-not-seen-since-2023-and-its-bad-news-for-wall-street/",
   "https://asiatimes.com/2026/05/us-china-escalate-quantum-race-with-rival-investment-drives/",
   "https://betakit.com/d-wave-sells-400-million-usd-in-common-shares-to-fund-acquisitions-working-capital/",
   "https://blockchain.news/news/20261118-price-prediction-ionq-record-revenue-meets-a-weak-tape",
+  "https://fattail.ai/fattail-retrospective-week-of-nov-23-27-2026/",
+  "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261110/20261109570000.pdf",
+  "https://foreignpolicyjournal.com/2026/11/28/d-wave-quantum-nyse-qbts-commands-10x-valuation-premium-despite-69-annual-stock-slide-as-dual-platform-bet-takes-shape",
+  "https://investingnews.com/sealsq-corp-announces-9m-2026-preliminary-revenue-of-16-3-million-up-65-year-on-year-reaffirms-fy-2026-revenue-guidance-of-27-million-to-36-million/",
+  "https://ir.infleqtion.com/news-events/press-releases/detail/219/infleqtion-reports-third-quarter-2026-record-revenue-results-achieves-30-logical-qubit-milestone-and-maintains-full-year-revenue-guidance",
+  "https://ir.quantinuum.com/news-events/press-releases",
+  "https://jlgas2023.substack.com/p/quantinuum-qnt-127-billion-for-31",
   "https://nand-research.com/ibms-big-quantum-month-a-10-billion-bet-a-national-fab-and-a-2029-deadline/",
+  "https://newsroom.ibm.com/2026-11-11-ibm-quantum-nighthawk-demonstrates-new-levels-of-speed-and-quality,-with-plans-to-scale-beyond-1,000-qubits-in-2027",
   "https://postquantum.com/building-quantum-computers/quantum-cryogenic-infrastructure-helium3/",
   "https://postquantum.com/quantum-policy/us-quantum-legislation-dod-pqc-2026/",
   "https://quantumcomputingreport.com/d-wave-reports-q3-2026-results-revenue-up-21-yoy-rpo-surges-1221-to-38-3m-and-finalizes-100m-chips-act-agreement/",
   "https://quantumcomputingreport.com/infleqtion-reports-q2-2026-results-record-revenue-up-116-yoy-raised-guidance-to-43m-and-100m-chips-act-loi/",
   "https://quantumcomputingreport.com/quantinuum-reports-q3-2026-results-revenue-soars-233-to-9-1m-full-year-outlook-raised-and-back-to-back-logical-fidelity-records/amp/",
+  "https://quantumcomputingreport.com/senate-commerce-committee-unanimously-passes-national-quantum-initiative-reauthorization-act/",
   "https://thequantuminsider.com/2025/06/10/oxford-instruments-to-sell-its-nanoscience-business-to-quantum-design-international/",
   "https://thequantuminsider.com/2025/06/11/rigetti-finalizes-350-million-atm-offering-to-fuel-quantum-computing-scale-up/",
   "https://thequantuminsider.com/2026/05/21/globalfoundries-launches-quantum-technology-solutions/",
   "https://thequantuminsider.com/2026/11/11/rigetti-q3-2026-results-quantum-computing-roadmap/",
+  "https://www.aap.com.au/aapreleases/cision20260603ae75456/",
   "https://www.businesswire.com/news/home/20250729706564/en",
   "https://www.coherent.com/communications/telecom/quantum",
+  "https://www.darpa.mil/news/2026/four-more-teams-enter-quantum-benchmarking-initiative-final-stage",
+  "https://www.distillintelligence.com/news/rigetti-computing",
   "https://www.eenewseurope.com/en/hamamatsu-completes-e247m-acquisition-of-nkt-photonics",
   "https://www.fool.com/coverage/stock-market-today/2026/11/18/stock-market-today-nov-18-nvidia-slips-on-strong-results-as-succession-and-china-business-risks-weigh/",
   "https://www.fool.com/coverage/stock-market-today/2026/11/18/stock-market-today-nov-18-s-and-p-500-breaks-key-support-as-fed-minutes-signal-more-rate-hikes-ahead/",
+  "https://www.foreignpolicyjournal.com/2026/11/25/nvidias-nasdaq-nvda-jensen-huang-reinstatement-sparks-quantum-rally-but-rigetti-nasdaq-rgti-still-faces-a-critical-8-4-million-make-or-break-deal/",
+  "https://www.globenewswire.com/news-release/2026/11/24/3409692/1087/en/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-d-wave-quantum-inc-and-certain-officers-qbts.html",
+  "https://www.gurufocus.com/news/9202706/infleqtion-inc-reports-q3-2026-results-91-million-revenue-misses-estimates-eps-of-009-exceeds-expectations",
+  "https://www.heygotrade.com/en/market-outlook/quantum-computing-stocks-news/",
+  "https://www.heygotrade.com/en/news/ionq-ionq-stock-news-november-16-2026/",
+  "https://www.heygotrade.com/en/news/ionq-ionq-stock-news-november-24-2026/",
   "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
   "https://www.marketscreener.com/news/honeywell-s-quantinuum-set-to-open-higher-in-nasdaq-debut-after-upsized-ipo-ce7f5ddcd089f527",
   "https://www.nasdaq.com/articles/ionqs-quantum-roadmap-and-foundry-strategy-through-2030",
+  "https://www.quantinuum.com/press-releases/quantinuum-unveils-nexus-roadmap-to-deliver-the-first-developer-platform-designed-for-the-fault-tolerant-quantum-era",
+  "https://www.sec.gov/Archives/edgar/data/0001601046/000160104626000038/exhibit991keystransitionpr.htm",
+  "https://www.sec.gov/Archives/edgar/data/0001601046/000160104626000040/exhibit991-q426pressrelease.htm",
+  "https://www.sec.gov/Archives/edgar/data/0001758009/000162828026072163/q3-26earningspressreleasex.htm",
   "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449779/ionq-ex99_1.htm",
   "https://www.stocktitan.net/articles/october-2026-cpi-inflation-report",
   "https://www.stocktitan.net/articles/stock-market-today-live-november-18-2026",
   "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-ushers-in-the-next-frontier-of-quantum-innovation/"
  ],
- "metrics_at": "2026-11-28T16:12+00:00",
+ "metrics_at": "2026-11-29T05:49+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
@@ -6265,6 +6345,24 @@
   "정밀 농업": "GPS·센서·자동화로 비료·씨앗을 정확히 쓰는 농업 기술",
   "동일점 매출": "1년 이상 영업한 같은 매장끼리 비교한 매출 증가율 — 신규 출점 효과를 뺀 실력",
   "객단가": "고객 1명(거래 1건)이 쓰는 평균 금액",
-  "AWS": "아마존 웹서비스. 아마존의 클라우드 부문 — 이익의 대부분"
+  "AWS": "아마존 웹서비스. 아마존의 클라우드 부문 — 이익의 대부분",
+  "고객 인수 승인": "고객이 설치된 시스템을 검수해 받아들이는 절차(acceptance). 시스템 판매는 보통 이 승인 뒤에야 매출로 인식",
+  "증권 집단소송": "주가 하락으로 손실 본 주주들이 회사·경영진의 공시가 사실과 달랐다며 함께 내는 소송. 제기 자체는 주장일 뿐 법원 판단이 아님",
+  "스테이지 C": "DARPA 양자 벤치마킹 이니셔티브(QBI)의 최종 단계. 정부 평가팀이 실용 규모 양자컴퓨터를 설계대로 만들 수 있는지 직접 검증",
+  "칠러": "물을 차갑게 만들어 건물·데이터센터 전체를 식히는 대형 냉각 장비",
+  "기초 주문": "인수·환율 효과를 뺀 주문 증가율(underlying orders)",
+  "조기 주문 프로그램": "농기계 회사가 다음 시즌 주문을 미리 받는 제도 — 이듬해 수요의 선행 지표",
+  "연금 정산 비용": "확정급여 연금 부채를 보험사 등에 넘길 때 한 번 잡는 비현금 비용",
+  "예약 슬롯": "터빈 등 생산 능력을 미리 잡아 두는 계약(reservation). 계약금은 내지만 확정 주문이 아니라 조건에 따라 바꾸거나 포기할 수 있음 — 확정 주문으로 바뀌어야 잔고의 질이 올라감",
+  "DDTL": "지연 인출 기한부 대출(delayed draw term loan). 한도를 먼저 정해 두고 장비 구매 시점에 맞춰 나눠 꺼내 쓰는 대출 — 코어위브가 GPU 구매에 주로 씀",
+  "기업 네트워크": "코닝 광통신 부문 중 통신사가 아닌 데이터센터·기업 건물 안 광섬유 연결 사업(enterprise). AI 데이터센터 수요가 여기로 잡힘",
+  "순부채/총자본": "순부채 ÷ (순부채 + 자기자본). 회사 자금 중 빚 비중 — 인수를 빚으로 하면 빠르게 올라감",
+  "예산 조정법": "reconciliation. 상원 필리버스터 없이 과반으로 통과시키는 예산 절차 — 여당 단독 처리가 가능하지만 조건이 까다로움",
+  "임시 예산(CR)": "continuing resolution. 본예산이 없을 때 전년 수준으로 돈을 쓰게 하는 임시 법. 신규 사업 착수·생산 증대가 원칙적으로 막힘",
+  "CR 예외": "anomaly. 임시 예산 안에서 특정 사업만 금액·권한을 따로 허용하는 조항",
+  "다년 계약": "multiyear procurement. 여러 해 물량을 한 번에 계약해 단가를 낮추는 방식. 중간에 취소하면 정부가 위약 비용을 냄",
+  "배회 탄약": "loitering munition. 목표 상공을 돌다가 찾으면 그대로 돌진하는 자폭 드론형 무기(스위치블레이드 등)",
+  "지향성 에너지": "레이저·고출력 마이크로파처럼 에너지 빔으로 드론·미사일을 무력화하는 무기. 한 발 비용이 매우 낮음",
+  "확정 잔고": "funded backlog. 예산이 실제로 배정된 수주 잔고 — 옵션·미배정 계약은 빠짐"
  }
 }

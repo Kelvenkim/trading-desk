@@ -16,20 +16,20 @@ THEMES = ["industrial", "consumer", "software", "cyber", "defense", "bio", "bank
 
 # ---- 1단계 공통 매크로 (모든 산업이 같이 쓰는 사실, 산업별로 good/bad를 더 붙여요) ----
 MS = {
+    "pce": "https://247wallst.com/investing/2026/11/27/the-feds-preferred-inflation-gauge-just-hit-a-level-not-seen-since-2023-and-its-bad-news-for-wall-street/",
+    "wk1127": "https://fattail.ai/fattail-retrospective-week-of-nov-23-27-2026/",
     "minutes": "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
-    "waller": "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-odds-hit-100-as-waller-floats-bigger-december-move/596880",
     "wsr1119": "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p",
-    "vista1119": "https://vistapglobal.com/stock-market-today-november-19-2026-anthropic-ipo-pops-wall-street-loses-its-appetite-amd-ant-eprx-insm-jpm-ma-modd-panw-ser-sls-v-wmt/",
 }
+# 11/29 갱신: 10월 PCE(11/25)·11/23~27 주간 반영
 MACRO_BASE = {
     "rates": [
-        ("기준금리 3.75~4.00%. 10월 근원물가 +0.3%(3개월 연속) — 12/8~9 회의 인상이 거의 확정, 월러 이사는 0.5%p도 검토 필요", F, MS["waller"]),
+        ("기준금리 3.75~4.00%. 10월 근원 PCE 전년비 3.3%(11/25 발표, 2023년 말 이후 최고) — 12/8~9 회의 0.25%p 인상 확률 약 99%, 1월 추가 인상 확률 약 67% (11/27)", F, MS["pce"]),
         ("10월 회의록: 거의 모든 위원이 추가 인상이 적절할 가능성이 높다고 봄", F, MS["minutes"]),
-        ("10년 국채 5.05%, S&P500 6일 연속 하락·200일선 −2.3%, VIX 28 (11/19)", F, MS["wsr1119"]),
-        ("필라델피아 연은 제조업 20.9→6.3, 원가 지수 43→58: 경기는 식고 물가는 안 잡히는 조합 (11/19)", F, MS["vista1119"]),
+        ("10년 국채 4.94%(11/27, 10/5 고점 5.31%보다 낮지만 5% 근처). S&P500은 11/23~27 주간 +5.6% 반등했지만 여전히 200일선 아래", F, MS["wk1127"]),
     ],
     "liquidity": [
-        ("대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19), 스페이스X 상장 등", F, MS["wsr1119"]),
+        ("대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 작성자 Claude는 앤트로픽이 만든 AI — 이해관계 있음, 사실만 기록), 스페이스X 상장 등", F, MS["wsr1119"]),
         ("금리 인상기 — 이익이 먼 성장주일수록 더 크게 할인되는 국면", E, ""),
     ],
 }
