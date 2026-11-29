@@ -176,6 +176,8 @@ def run():
                     if abs(q["wave"] - q["entry"]) < CFG["minrr"] * abs(q["entry"] - q["stop"]):
                         log_skip(S, sym, q, "파동 고점까지 거리가 손절 거리보다 짧아 손익비 부족 — 진입 안 함"); continue
                     fill = min(o[k], q["entry"]) if s > 0 else max(o[k], q["entry"])
+                    if (s > 0 and fill <= q["stop"]) or (s < 0 and fill >= q["stop"]):   # 11/29: 시가가 이미 손절가 밖 = OB 무효 (전엔 체결돼 1R 넘게 잃음)
+                        log_skip(S, sym, q, "시가가 이미 손절가 밖에서 시작 — 오더블록 무효, 진입 안 함"); continue
                     bad = FR.check("ob", dict(t=t[k], htf=X["htf"][k] == s, volhi=bool(X["volhi"][k]), risk=abs(fill - q["stop"]) / fill,
                                               fvg=q["fvg"], gap=q["gap"], vhi=q.get("vhi", False)), FC)
                     if bad:
@@ -224,7 +226,7 @@ def open_pos(S, sym, q, fill, tk, Z):
     why = [f"{'음봉→양봉' if s > 0 else '양봉→음봉'} 2캔들 오더블록 ({q['t'][5:16].replace('T', ' ')} UTC)",
            f"갭: 마지막 캔들 몸통이 앞 캔들의 {q['ratio']}배 (기준 {CFG['K']}배)",
            f"유동성 흡수: 오더블록 {'저점' if s > 0 else '고점'} {fmt(q['stop'])}이 직전 {CFG['L']}봉 {'저점' if s > 0 else '고점'} {fmt(q['prev'])}을 {'깸' if s > 0 else '넘음'} — 개인 손절 물량 흡수",
-           f"구조물: 직후 FVG(빈 구간) {fmt(abs(q['fvg_sz']))}",
+           (f"구조물: 직후 FVG(빈 구간) {fmt(abs(q['fvg_sz']))}" if q.get("fvg") else "구조물: 직후 FVG 없음"),
            f"상위 시간봉: 4시간 오더블록 구간과 {'겹침 ✔ (신뢰도 높음)' if mtf else '안 겹침'}"]
     p = dict(side=s, qty=qty, fill=fill, entry=q["entry"], stop=q["stop"], stop0=q["stop"], wave=q["wave"], be=False, bars=0, at=tk, fee=fee,
              realized=0.0, mfe=0.0, mae=0.0, mtf=mtf, risk_pct=dist, notional=qty * fill, jid=len(S["journal"]))
