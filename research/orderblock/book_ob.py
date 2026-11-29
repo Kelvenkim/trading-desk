@@ -144,4 +144,4 @@ if __name__ == "__main__":
     print("\n=== 차원별 평균 (전 변형, 거래당 R) ===")
     for col in ("ev", "flt", "ent", "ex"):
         print(R.groupby(col)[["IS_R", "OOS_R"]].mean().round(3).to_string(), "\n")
-    pd.to_pickle(allT, Path(__file__).parent / "book_ob_trades.pkl")
+    pd.to_pickle(allT, Path("/tmp/book_ob_trades.pkl"))
