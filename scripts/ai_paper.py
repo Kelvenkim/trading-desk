@@ -187,6 +187,25 @@ def check(S, sym, side, usd, px, stop, conv=None, target=None, hold=None):
     return None
 
 
+US_HOLIDAYS = {"2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25"}
+
+
+def exp_after(days):
+    """주문 유효기간 = 미국 '거래일' days개 (12/1 수정: 토요일에 낸 2일 주문이 월요일 개장 전에 달력 2일로 만료되던 문제)"""
+    from zoneinfo import ZoneInfo
+    ny = ZoneInfo("America/New_York")
+    t = now().astimezone(ny)
+    d = t.date() if t.hour < 16 else t.date() + timedelta(days=1)
+    n = 0
+    while True:
+        if d.weekday() < 5 and d.isoformat() not in US_HOLIDAYS:
+            n += 1
+            if n >= max(1, days):
+                break
+        d += timedelta(days=1)
+    return datetime(d.year, d.month, d.day, 16, 0, tzinfo=ny).astimezone(now().tzinfo)
+
+
 def place(S, sym, side, usd=0, typ="market", px=None, stop=None, target=None, days=2, why="", pct=None, src=None, score=None, ref=None, sig=None, conv=None, hold=None):
     sym = sym.upper()
     ref = px or ref or S["px"].get(sym) or (last_price(sym) if side == "buy" else None)
@@ -195,7 +214,7 @@ def place(S, sym, side, usd=0, typ="market", px=None, stop=None, target=None, da
         return None, bad
     S["seq"] += 1
     o = {"id": S["seq"], "sym": sym, "side": side, "type": typ, "px": px, "usd": usd, "pct": pct, "stop": stop, "target": target,
-         "why": why, "at": now().isoformat(), "exp": (now() + timedelta(days=days)).isoformat(), "src": src, "score": score, "sig": sig, "conv": conv, "hold": hold}
+         "why": why, "at": now().isoformat(), "exp": exp_after(days).isoformat(), "src": src, "score": score, "sig": sig, "conv": conv, "hold": hold}
     S["orders"].append(o)
     from zoneinfo import ZoneInfo
     log(S, "order", why, sym=sym, side=side, detail=desc(o), d_ny=now().astimezone(ZoneInfo("America/New_York")).strftime("%Y-%m-%d"))
