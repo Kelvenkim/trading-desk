@@ -16,7 +16,31 @@ GOLD, PUR, BLUE = "#f59e0b", "#7e57c2", "#2962ff"
 KST = "Asia/Seoul"
 
 
-def klines(iv, start, end):
+CACHE = Path(__file__).parent / "manual_data"      # 빗썸은 최근 200봉만 주므로 받은 캔들을 쌓아 둠 (나중에 결과 다시 그릴 때)
+
+
+def bithumb(iv):
+    """빗썸 원화(BTC_KRW) 캔들 — 형이 보는 차트. iv: 1h, 30m, 10m, 5m, 1m"""
+    f = CACHE / f"bithumb_{iv}.csv"
+    old = pd.read_csv(f, index_col=0, parse_dates=True) if f.exists() else None
+    try:
+        raw = json.loads(urllib.request.urlopen(f"https://api.bithumb.com/public/candlestick/BTC_KRW/{iv}").read())["data"]
+        d = pd.DataFrame(raw, columns=["t", "open", "close", "high", "low", "v"]).astype(float)
+        d.index = pd.DatetimeIndex(pd.to_datetime(d.t, unit="ms", utc=True)).tz_convert(KST)
+        d = d[["open", "high", "low", "close"]]
+        if old is not None:
+            old.index = pd.DatetimeIndex(old.index).tz_convert(KST)
+            d = pd.concat([old[~old.index.isin(d.index)], d]).sort_index()
+        CACHE.mkdir(exist_ok=True); d.to_csv(f)
+        return d
+    except Exception:
+        if old is None: raise
+        old.index = pd.DatetimeIndex(old.index).tz_convert(KST); return old
+
+
+def klines(iv, start, end, src="binance"):
+    if src == "bithumb":
+        d = bithumb(iv); return d[(d.index >= pd.Timestamp(start, tz=KST)) & (d.index <= pd.Timestamp(end, tz=KST))]
     st = int(pd.Timestamp(start, tz=KST).timestamp() * 1000); en = int(pd.Timestamp(end, tz=KST).timestamp() * 1000)
     u = f"https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval={iv}&startTime={st}&endTime={en}&limit=1000"
     d = pd.DataFrame(json.loads(urllib.request.urlopen(u).read())).iloc[:, :5]
@@ -32,8 +56,9 @@ def spread(ys, gap):
 
 
 def chart(spec, out):
-    d = klines(spec["iv"], spec["start"], spec["end"])
+    d = klines(spec["iv"], spec["start"], spec["end"], spec.get("src", "binance"))
     o, h, l, c = (d[x].values for x in ("open", "high", "low", "close")); n = len(d)
+    R = n + .6 + spec.get("future", 0)              # 앞으로의 빈칸 (계획 구간 그릴 자리)
     pos = lambda ts: int(d.index.get_indexer([pd.Timestamp(ts, tz=KST)], method="nearest")[0])
     fig, ax = plt.subplots(figsize=(13, 7.4), dpi=150); ax.grid(True, color=GRID, lw=.8); ax.set_axisbelow(True)
     tags, ys_all = [], [l.min(), h.max()]
@@ -41,7 +66,7 @@ def chart(spec, out):
     # 주문 구간 (트레이딩뷰 포지션 도구처럼)
     P = spec.get("pos")
     if P:
-        x0 = pos(P["from"]); x1 = pos(P["to"]) if P.get("to") else n - 1
+        x0 = pos(P["from"]); x1 = pos(P["to"]) if P.get("to") else R - .5
         e, st, tp = P["entry"], P["stop"], P["tp"]
         ax.add_patch(Rectangle((x0 - .5, min(e, st)), x1 - x0 + 1, abs(e - st), color=DN, alpha=.13, lw=0, zorder=0))
         ax.add_patch(Rectangle((x0 - .5, min(e, tp)), x1 - x0 + 1, abs(tp - e), color=UP, alpha=.11, lw=0, zorder=0))
@@ -50,7 +75,7 @@ def chart(spec, out):
             ax.hlines(y, x0 - .5, x1 + .5, colors=col, lw=1.7, ls=ls, zorder=5); tags.append((y, lab, col))
         ys_all += [e, st, tp]
     for z in spec.get("zones", []):
-        x0 = pos(z["from"]); x1 = pos(z["to"]) + .45 if z.get("to") else n + .6
+        x0 = pos(z["from"]); x1 = pos(z["to"]) + .45 if z.get("to") else R
         ax.add_patch(Rectangle((x0 - .45, z["lo"]), x1 - x0 + .45, z["hi"] - z["lo"], fc=z["col"], alpha=z.get("a", .16),
                                ec=z["col"], lw=1.1, ls=z.get("ls", "-"), zorder=1))
         left, top = z.get("left"), z.get("top", True)
@@ -65,7 +90,7 @@ def chart(spec, out):
         ax.add_patch(Rectangle((m - w / 2, min(o[m], c[m])), w, max(abs(c[m] - o[m]), 1e-6 * c[m]), fc=col, ec=col, lw=0, zorder=4))
     for L in spec.get("lines", []):
         x0 = pos(L["from"]) if L.get("from") else 0
-        ax.hlines(L["y"], x0 - .4, n + .6, colors=L["col"], lw=1.4, ls=(0, (5, 3)), zorder=5)
+        ax.hlines(L["y"], x0 - .4, R, colors=L["col"], lw=1.4, ls=(0, (5, 3)), zorder=5)
         tags.append((L["y"], L["tag"], L["col"]))
     for lab, ts in spec.get("nums", []):              # ① ② 번호
         m = pos(ts); ax.text(m, l[m] - (h.max() - l.min()) * .035, lab, ha="center", va="top", fontsize=14, fontweight="bold", color=PUR, zorder=8)
@@ -76,9 +101,9 @@ def chart(spec, out):
                     color=M["col"], ha=M.get("ha", "left"), zorder=10, bbox=dict(boxstyle="round,pad=.25", fc="white", ec=M["col"], lw=.8),
                     arrowprops=dict(arrowstyle="-", color=M["col"], lw=1))
     if spec.get("now", True):
-        tags.append((c[-1], f"마지막 {c[-1]:,.0f}", INK)); ax.hlines(c[-1], n - 1, n + .6, colors=INK, lw=1, ls=":", zorder=5)
+        tags.append((c[-1], f"마지막 {c[-1]:,.0f}", INK)); ax.hlines(c[-1], n - 1, R, colors=INK, lw=1, ls=":", zorder=5)
     lo_y, hi_y = min(ys_all), max(ys_all); pad = (hi_y - lo_y) * .07
-    ax.set_ylim(lo_y - pad, hi_y + pad); ax.set_xlim(-1, n + 1)
+    ax.set_ylim(lo_y - pad, hi_y + pad); ax.set_xlim(-1, R + .4)
     ys = spread([t[0] for t in tags], (hi_y - lo_y + 2 * pad) * .05)
     for (y0, txt, col), y1 in zip(tags, ys):
         ax.annotate(txt, xy=(1.0, y0), xycoords=("axes fraction", "data"), xytext=(1.015, y1), textcoords=("axes fraction", "data"),
@@ -124,9 +149,22 @@ SPECS = [
                 dict(y=58700, tag="되돌림 최저 58,700", col=BLUE, **{"from": "2026-11-29 21:30"})],
          marks=[dict(t="2026-11-29 20:30", y=58813.9, text="20:30 주문", col=BLUE, off=(-30, 46), ha="right", m="s"),
                 dict(t="2026-11-29 22:15", y=59339, text="22:15 목표 통과", col=UP, off=(-14, 18), ha="right", m="*")]),
-    # ── 매매 2 · 11/30 16시 가설 (주문 전)
-    dict(iv="1h", start="2026-11-29 08:00", end="2026-11-30 16:00", fn="m02_1h.png", tick=4,
-         title="#M2  BTC 롱 가설 · 11/30 16시 · 주문 전",
+    # ── 매매 2 · 형 가설 (11/30 17:39 · 빗썸 원화 차트)
+    dict(src="bithumb", iv="1h", start="2026-11-29 12:00", end="2026-11-30 17:00", fn="m02_1h.png", tick=4, future=8,
+         title="#M2  형 가설 · BTC 롱 · 11/30 17:39 · 주문 전",
+         sub="빗썸 원화 1시간봉 · 한 번도 안 닿은 11/29 19시 OB까지 내려와 같은 저점(79.78M) 쓸고 반등 → 같은 고점 82.0M 위가 목표",
+         pos=dict(**{"from": "2026-11-30 17:00"}, entry=79704095, stop=79489343, tp=82042911),
+         zones=[dict(name="11/29 19시 OB ① 몸통 79,532,000~79,699,000 (그 뒤 한 번도 안 닿음)", lo=79532000, hi=79699000, col=UP, a=.22,
+                     **{"from": "2026-11-29 19:00"}, top=False),
+                dict(name="FVG 남은 부분 79,738,000~79,776,000", lo=79738000, hi=79776000, col=GOLD, a=.45, **{"from": "2026-11-29 20:00"}, left=True)],
+         lines=[dict(y=79776000, tag="같은 저점 79,776,000", col=PUR, **{"from": "2026-11-29 21:00"}),
+                dict(y=79500000, tag="저점 79,500,000", col=PUR, **{"from": "2026-11-29 18:00"}),
+                dict(y=82000000, tag="같은 고점 82,000,000", col=PUR, **{"from": "2026-11-30 11:00"}),
+                dict(y=82549000, tag="03시 고점 82,549,000", col=PUR, **{"from": "2026-11-30 03:00"})],
+         nums=[("①", "2026-11-29 19:00"), ("②", "2026-11-29 20:00")]),
+    # ── 매매 2 · Claude 읽기 (11/30 16시, 비교용)
+    dict(iv="1h", start="2026-11-29 08:00", end="2026-11-30 16:00", fn="m02c_1h.png", tick=4,
+         title="#M2  Claude 읽기 (비교용) · 11/30 16시",
          sub="첫 OB ⓒ는 유동성 목표일 뿐 → 저점 59,948·59,644 쓸고 두 번째 구역(FVG + OB ⓑ)에서 매수 반응 확인 뒤 진입  (형 노트 Pattern 1·2)",
          zones=[dict(name="롱 OB ⓐ 11/29 21시 · 58,700~59,174", lo=58700, hi=59174, col=UP, **{"from": "2026-11-29 21:00"}, top=False),
                 dict(name="롱 OB ⓑ 07시 · 59,200~59,577 = 두 번째 구역", lo=59200, hi=59577, col=UP, **{"from": "2026-11-30 07:00"}, top=False),
@@ -136,8 +174,8 @@ SPECS = [
          lines=[dict(y=60652, tag="같은 고점 60,652 (2차 목표)", col=PUR, **{"from": "2026-11-30 11:00"}),
                 dict(y=59948, tag="저점 59,948 (쓸릴 자리)", col=PUR, **{"from": "2026-11-30 15:00"}),
                 dict(y=59200, tag="59,200 아래 마감 = 틀림", col=DN, **{"from": "2026-11-30 06:00"})]),
-    dict(iv="15m", start="2026-11-30 07:30", end="2026-11-30 16:00", fn="m02_15m.png", tick=6,
-         title="#M2  15분봉 · 진입 확인 자리",
+    dict(iv="15m", start="2026-11-30 07:30", end="2026-11-30 16:00", fn="m02c_15m.png", tick=6,
+         title="#M2  Claude 읽기 (비교용) · 15분봉",
          sub="고점이 60,652 → 60,639 → 60,206으로 낮아지는 중 · 위엔 숏 OB + 하락 FVG · 59,644 아래 FVG에 닿은 뒤 15분봉 진짜 OB + CHoCH가 나와야 진입",
          zones=[dict(name="숏 OB 14:00 · 60,338~60,639", lo=60338, hi=60639, col=DN, **{"from": "2026-11-30 14:00"}, left=True),
                 dict(name="하락 FVG 60,186~60,337 (1차 목표)", lo=60186, hi=60337, col=GOLD, a=.35, **{"from": "2026-11-30 14:15"}, left=True),
