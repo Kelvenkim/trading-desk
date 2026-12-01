@@ -444,6 +444,11 @@ def live():
             pc = prev(t); chg = x["p"] / pc - 1; rel = chg - spy_chg; Np = d[3] / pc
             if x["p"] < x["vwap"] or chg > 3 * Np or x["p"] < 5:
                 continue
+            # 12/2 수정: 장중 신호에도 실적 필터 (12/1 MRVL을 실적 발표 당일 장중에 사서 실적을 안고 넘어간 일).
+            #   장중엔 '오늘 장 마감 뒤 발표'도 아직 모르는 일이라 오늘(0일)부터 4일 안이면 뺌
+            nx = (prof(t) or {}).get("earn", {}).get("next")
+            if nx and 0 <= (date.fromisoformat(nx[:10]) - date.fromisoformat(day)).days <= 4:
+                continue
             rv = (x["vol"] * x["p"] / frac) / max(1, d[5] * 1e6)                  # 거래대금 속도 (평소 하루 대비)
             if rv < 1.3:
                 continue
