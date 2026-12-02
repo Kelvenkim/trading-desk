@@ -276,6 +276,8 @@ def bars5(syms, since):
 
 def fill_buy(S, o, t, px):
     px *= 1 + SLIP
+    if o.get("type") == "limit" and o.get("px"):     # 지정가 매수는 지정가보다 비싸게 체결되지 않음 (12/3 고침: OKTA 202.65 지정가가 202.75 체결)
+        px = min(px, o["px"])
     usd = min(o["usd"], S["cash"] / (1 + FEE))
     if usd < 10:
         log(S, "skip", "현금 부족으로 주문 취소", sym=o["sym"]); return
@@ -298,11 +300,13 @@ def fill_buy(S, o, t, px):
     say(S, "executor", f"{o['sym']} 매수 체결됐어요. 뉴욕 {tn}, ${px:,.2f}에 ${usd:,.0f}어치. 손절 ${p.get('stop')}{' · 익절 $' + str(p['target']) if p.get('target') else ''} 걸어뒀어요. @Risk 감시 부탁해요.")
 
 
-def fill_sell(S, sym, t, px, frac, why):
+def fill_sell(S, sym, t, px, frac, why, floor=None):
     p = S["pos"].get(sym)
     if not p:
         return
     px *= 1 - SLIP
+    if floor:                                          # 지정가 매도는 지정가보다 싸게 체결되지 않음
+        px = max(px, floor)
     sh = p["sh"] * frac
     S["cash"] += sh * px * (1 - FEE)
     pl = px * (1 - FEE) / (p["avg"] * (1 + FEE)) - 1
@@ -399,7 +403,7 @@ def cmd_fill(S):
             else:
                 frac = (od.get("pct") or 100) / 100
                 if od["type"] == "market": fill_sell(S, s, t, o_, frac, od["why"]); done = True
-                elif od["type"] == "limit" and h >= od["px"]: fill_sell(S, s, t, max(o_, od["px"]), frac, od["why"]); done = True
+                elif od["type"] == "limit" and h >= od["px"]: fill_sell(S, s, t, max(o_, od["px"]), frac, od["why"], floor=od["px"]); done = True
             if done:
                 S["orders"].remove(od)
     for od in list(S["orders"]):
