@@ -314,20 +314,20 @@
     "https://www.investing.com/news/stock-market-news/ai-data-centers-need-power-yet-ge-vernova-sank-13-this-week-5045599"
    ],
    "m": {
-    "px": 841.92,
+    "px": 841.39,
     "cur": "USD",
     "day": "2026-12-03",
-    "mcap": 222838243328,
-    "adv": 3269677219,
-    "ps": 5.0599055,
+    "mcap": 222696652800,
+    "adv": 3283698492,
+    "ps": 5.0566907,
     "rev": 44039999488,
     "rev_g": 0.268,
-    "ma50": 868.88,
+    "ma50": 868.87,
     "ma200": 949.77,
-    "rsi": 55.0,
+    "rsi": 54.9,
     "hi52": 1174.17,
     "lo52": 600.51,
-    "mom121": 0.5300370086197497,
+    "mom121": 0.5300371642330388,
     "wk": [
      [
       "2025-11-23",
@@ -547,7 +547,7 @@
      ],
      [
       "2026-12-06",
-      841.92
+      841.39
      ]
     ],
     "formulas": [
@@ -1157,7 +1157,7 @@
      "n": 28,
      "rec": "none",
      "short": null,
-     "ev": 100611219456,
+     "ev": 104618557440,
      "emp": 108000,
      "insider": 0.08104999,
      "inst": 0.57563996,
@@ -1263,12 +1263,12 @@
     "https://finviz.com/news/414001/eaton-reports-record-third-quarter-2026-results-with-strong-organic-growth-accelerating-record-orders-and-backlog-raises-organic-growth-guidance"
    ],
    "m": {
-    "px": 356.04,
+    "px": 356.01,
     "cur": "USD",
     "day": "2026-12-03",
-    "mcap": 138319593472,
-    "adv": 1056299331,
-    "ps": 4.3246493,
+    "mcap": 138309894144,
+    "adv": 1064657065,
+    "ps": 4.324346,
     "rev": 31984001024,
     "rev_g": 0.28,
     "ma50": 379.05,
@@ -1276,7 +1276,7 @@
     "rsi": 51.8,
     "hi52": 458.55,
     "lo52": 311.33,
-    "mom121": 0.1857245078975831,
+    "mom121": 0.1857243980233989,
     "wk": [
      [
       "2025-11-23",
@@ -1496,7 +1496,7 @@
      ],
      [
       "2026-12-06",
-      356.04
+      356.01
      ]
     ],
     "formulas": [
@@ -1740,12 +1740,12 @@
     "https://investors.vertiv.com/news/news-details/2026/Vertiv-Completes-Acquisition-of-UtilityInnovation-Group/default.aspx"
    ],
    "m": {
-    "px": 205.57,
+    "px": 205.54,
     "cur": "USD",
     "day": "2026-12-03",
-    "mcap": 79158796288,
-    "adv": 1368779401,
-    "ps": 6.0350084,
+    "mcap": 79145312256,
+    "adv": 1376570497,
+    "ps": 6.033981,
     "rev": 13116600320,
     "rev_g": 0.612,
     "ma50": 214.03,
@@ -1973,7 +1973,7 @@
      ],
      [
       "2026-12-06",
-      205.57
+      205.54
      ]
     ],
     "formulas": [
@@ -2217,15 +2217,15 @@
     "https://www.nasdaq.com/articles/can-comfort-systems-mechanical-margins-offset-electrical-weakness"
    ],
    "m": {
-    "px": 1250.51,
+    "px": 1250.67,
     "cur": "USD",
     "day": "2026-12-03",
-    "mcap": 43750363136,
-    "adv": 724495460,
-    "ps": 3.487931,
+    "mcap": 43755823104,
+    "adv": 728728988,
+    "ps": 3.4883664,
     "rev": 12543356928,
     "rev_g": 0.537,
-    "ma50": 1343.95,
+    "ma50": 1343.96,
     "ma200": 1595.5,
     "rsi": 54.0,
     "hi52": 2063.66,
@@ -2450,7 +2450,7 @@
      ],
      [
       "2026-12-06",
-      1250.51
+      1250.67
      ]
     ],
     "formulas": [
@@ -2694,12 +2694,12 @@
     "https://stockanalysis.com/news/ai-data-center-suppliers-lose-4-trillion/"
    ],
    "m": {
-    "px": 596.19,
+    "px": 596.11,
     "cur": "USD",
     "day": "2026-12-03",
-    "mcap": 272813080576,
-    "adv": 2080314747,
-    "ps": 3.5078125,
+    "mcap": 272776462336,
+    "adv": 2126650913,
+    "ps": 3.5073416,
     "rev": 77772996608,
     "rev_g": 0.173,
     "ma50": 676.26,
@@ -2927,7 +2927,7 @@
      ],
      [
       "2026-12-06",
-      596.19
+      596.11
      ]
     ],
     "formulas": [
@@ -3171,12 +3171,12 @@
     "https://mgrid.org/2026/10/30/hubbells-data-center-sales-rose-more-than-80-in-q3-as-electrical-solutions-reached-845-million-up-51/"
    ],
    "m": {
-    "px": 454.69,
+    "px": 454.92,
     "cur": "USD",
     "day": "2026-12-03",
-    "mcap": 24023562240,
-    "adv": 249965455,
-    "ps": 3.6434116,
+    "mcap": 24035715072,
+    "adv": 252940728,
+    "ps": 3.6452546,
     "rev": 6593699840,
     "rev_g": 0.246,
     "ma50": 447.4,
@@ -3184,7 +3184,7 @@
     "rsi": 57.9,
     "hi52": 552.52,
     "lo52": 402.25,
-    "mom121": 0.060270193952693285,
+    "mom121": 0.060270270582807095,
     "wk": [
      [
       "2025-11-23",
@@ -3404,7 +3404,7 @@
      ],
      [
       "2026-12-06",
-      454.69
+      454.92
      ]
     ],
     "formulas": [
@@ -3653,7 +3653,7 @@
     "cur": "USD",
     "day": "2026-12-03",
     "mcap": 103049412608,
-    "adv": 1042989724,
+    "adv": 1047809713,
     "ps": 5.815758,
     "rev": 17718999040,
     "rev_g": 0.184,
@@ -3662,7 +3662,7 @@
     "rsi": 52.9,
     "hi52": 254.61,
     "lo52": 82.92,
-    "mom121": 0.5148420649123486,
+    "mom121": 0.5148422040327447,
     "wk": [
      [
       "2025-11-23",
@@ -4132,7 +4132,7 @@
     "cur": "USD",
     "day": "2026-12-03",
     "mcap": 30375585792,
-    "adv": 3600478503,
+    "adv": 3602488860,
     "ps": 3.072586,
     "rev": 9886000128,
     "rev_g": 1.682,
@@ -4632,7 +4632,7 @@
   "https://www.turbomachinerymag.com/view/ge-vernova-q3-2026-gas-power-backlog-122-gw-trench-acquisition",
   "https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders"
  ],
- "metrics_at": "2026-12-03T21:14+00:00",
+ "metrics_at": "2026-12-03T22:06+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
