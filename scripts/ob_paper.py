@@ -30,7 +30,7 @@ SYMS = ["BTC-USD", "ETH-USD", "SOL-USD"]
 #   (예전: 갭+흡수+FVG·손익비 1 → 2년 101번, 하루 0.14번, +0.14R)
 #   11/22 저녁: 2캔들만으로는 BTC·ETH 하루 2.6번 → 3캔들(양→음→양)도 넣어 하루 3.5번 (2년 시험 평균 −0.09R로 2캔들만(−0.10R)과 같음)
 CFG = dict(iv="1h", K=2.0, dmin=0.15, L=20, need=("sweep",), W=48, hold=72, minrr=0.0,
-           risk=0.0025, maxE=5.0, fee=0.0005, k2=False, c3=True)
+           risk=0.0025, maxE=5.0, fee=0.0005, k2=False, c3=True, min_dist=0.003)
 IVMIN = {"5m": 5, "15m": 15, "1h": 60}
 
 
@@ -218,7 +218,10 @@ def equity(S, px):
 
 def open_pos(S, sym, q, fill, tk, Z):
     s = q["side"]; eq = equity(S, {}); dist = abs(fill - q["stop"]) / fill
-    qty = min(eq * CFG["risk"] / (dist * fill), eq * CFG["maxE"] / fill)
+    # 12/4 고침: 크기는 손절폭을 최소 0.3%로 보고 계산 (손절 위치는 그대로).
+    #   12/3 BTC 롱 손절폭 0.02% → 계좌 5배어치를 사서 손절 한 번에 −27.8R(−$280, 계좌 −2.8%) — '1회 손실 0.25%' 규칙이 깨짐.
+    #   실제 거래 116번에 적용해 보면 최악 1회 −$280 → −$57, 합계는 비슷(research/orderblock/min_dist.py)
+    qty = min(eq * CFG["risk"] / (max(dist, CFG["min_dist"]) * fill), eq * CFG["maxE"] / fill)
     fee = qty * fill * CFG["fee"]; S["cash"] -= fee
     lo, hi = sorted([q["entry"], q["stop"]]); ts = pd.Timestamp(tk)
     mtf = bool(any(z[2] == s and z[0] <= ts <= z[1] and z[3] <= hi and lo <= z[4] for z in Z))
