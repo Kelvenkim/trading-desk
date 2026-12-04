@@ -183,7 +183,13 @@ def run():
                     if bad:
                         log_skip(S, sym, q, "공식 점검이 붙인 조건 불통과 — " + " · ".join(bad)); continue
                     q["feat"] = FR.feat(X, k, s, t[k], abs(fill - q["stop"]) / fill, fvg=q["fvg"], gap=q["gap"], vhi=q.get("vhi", False), k=q.get("k", 2), ratio=q.get("ratio", 0))
-                    open_pos(S, sym, q, float(fill), tk, Z); continue
+                    open_pos(S, sym, q, float(fill), tk, Z)
+                    # 12/5 고침: 진입한 봉 안에서 손절가까지 내려간 경우 그 봉에서 손절가에 정리.
+                    #   (전엔 다음 봉부터 손절을 봐서, 다음 봉 시가(이미 2~3% 아래)에 팔림 → 12/3 −27.8R, 12/4 −20.2R.
+                    #    지정가 진입이라 가격은 '진입가 → 손절가' 순서로 지나감 = 같은 봉 손절이 실제 순서와 맞음. AMD 계좌는 원래 이렇게 처리)
+                    if (s > 0 and l[k] <= q["stop"]) or (s < 0 and h[k] >= q["stop"]):
+                        close_pos(S, sym, float(q["stop"]), f"손절 — 진입한 봉 안에서 오더블록 꼬리 끝 {fmt(q['stop'])} 이탈", tk)
+                    continue
                 q["wave"] = max(q["wave"], float(h[k])) if s > 0 else min(q["wave"], float(l[k])); q["age"] += 1
                 if (s > 0 and c[k] < q["stop"]) or (s < 0 and c[k] > q["stop"]):
                     log_skip(S, sym, q, "구간에 닿기 전에 손절가 밖에서 마감 — 오더블록 무효"); continue
