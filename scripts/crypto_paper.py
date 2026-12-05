@@ -34,6 +34,9 @@ RULES = {
 FUND = 0.0003  # 숏 유지 비용(펀딩) 하루 0.03%
 PART = False   # True = 코인 계좌 안의 50일선 칸 (python scripts/crypto_paper.py coin3)
 SWITCH_DAYS, SWITCH_GAP = 28, 0.05
+TRAIL1 = 0.10   # 12/5 형 결정 + 시험(research/crypto/rebound.py): 추적 손절 10% — 가장 좋았던 가격에서 10% 되돌리면 정리,
+                #   다음 일봉 마감에 신호가 같으면 바로 재진입(쉬지 않음). 2018~ 연 +29%→+54%·낙폭 −73%→−54%, 2022~ +20%→+29%·−64%→−51%,
+                #   2024~ +42%→+38%·−51%→−48% (최근엔 수익 조금 줄고 낙폭 조금 줄어듦). 비용 2배여도 2018·2022~는 나음
 
 
 def now():
@@ -53,9 +56,11 @@ def load_bars():
         bar = {ix.strftime("%Y-%m-%d"): float(x) for ix, x in h.Close.items()}
         today = now().strftime("%Y-%m-%d")
         # yfinance 일봉이 가끔 하루씩 빠짐(11/14 사례) → 최근 10일은 1시간봉으로 일봉 종가를 다시 만들어 채움
+        hrs = []
         try:
             h1 = yf.Ticker(s).history(period="10d", interval="1h").dropna(subset=["Close"])
             h1.index = h1.index.tz_convert("UTC")
+            hrs = [(ix.isoformat(), float(r.High), float(r.Low)) for ix, r in h1.iterrows()]
             for dd, g in h1.groupby(h1.index.strftime("%Y-%m-%d")):
                 if dd < today and len(g) >= 20:
                     bar[dd] = float(g.Close.iloc[-1])
@@ -71,7 +76,7 @@ def load_bars():
             pass
         if days and days[-1] >= today:  # 아직 안 끝난 오늘 봉은 판단에서 뺌
             days, cl = days[:-1], cl[:-1]
-        out[s] = {"days": days, "close": cl, "live": live}
+        out[s] = {"days": days, "close": cl, "live": live, "h1": hrs}
     return out
 
 
@@ -196,6 +201,30 @@ def run():
             S["rule"] = "ls50"; S["lock"] = "코인 계좌 50일선 칸 — 50일선 롱·숏 고정"
             say(S, "claude", f"── 코인 계좌 50일선 칸 시작 · ${CASH0:,.2f} (계좌의 1/3) · 50일선 위면 롱, 아래면 숏 ──")
     rule = S["rule"]
+    # 0) 1시간 단위 추적 손절 (12/5~): 들고 있는 동안 가장 좋았던 가격에서 TRAIL1 되돌리면 정리
+    for s, p in list(S["pos"].items()):
+        b = B[s]; side = p.get("side", 1); nm = COINS[s]
+        bars = [(ts, hi, lo) for ts, hi, lo in b.get("h1", []) if ts[:10] >= p["since"]]
+        if "ext" not in p:                       # 처음: 진입 뒤 1시간봉(최근 10일)으로 가장 좋았던 가격만 잡고, 판단은 지금 시세부터
+            xs = [hi for _, hi, _ in bars] if side > 0 else [lo for _, _, lo in bars]
+            p["ext"] = (max(xs + [p["entry"]]) if side > 0 else min(xs + [p["entry"]])); p["chk"] = t.isoformat()
+            say(S, "risk", f"{nm} 추적 손절 시작 — 진입 뒤 가장 좋았던 ${p['ext']:,.0f} 기준, {TRAIL1:.0%} 되돌리면 정리 (손절가 ${p['ext'] * (1 - side * TRAIL1):,.0f})")
+            bars = []
+        else:
+            bars = [x for x in bars if x[0] > p.get("chk", "")]
+        p["chk"] = t.isoformat()
+        hit = None
+        for _, hi, lo in bars + [("now", b["live"], b["live"])]:
+            stop = p["ext"] * (1 - side * TRAIL1)
+            if (side > 0 and lo <= stop) or (side < 0 and hi >= stop):
+                hit = stop; break
+            p["ext"] = max(p["ext"], hi) if side > 0 else min(p["ext"], lo)
+        if hit:
+            val = pval(p, hit) * (1 - COST); S["cash"] += val
+            pl = side * (hit / p["entry"] - 1) - 2 * COST
+            S["trades"].append({"sym": s, "side": side, "in": p["since"], "out": today, "entry": p["entry"], "exit": hit, "pl": pl, "rule": rule, "why": f"추적 손절 {TRAIL1:.0%}"})
+            del S["pos"][s]
+            say(S, "risk", f"✂️ {nm} 추적 손절 — {'롱' if side > 0 else '숏'} 정리 @ ${hit:,.0f} (가장 좋았던 ${p['ext']:,.0f}에서 {TRAIL1:.0%} 되돌림) · {pl * 100:+.1f}%. 다음 일봉 마감에 신호가 같으면 바로 다시 들어가요.")
     # 1) 새로 마감된 일봉마다 판단 (코인별)
     for s, b in B.items():
         c, d = b["close"], b["days"]
@@ -229,7 +258,7 @@ def run():
             usd = min(eqv * MAXW, S["cash"])
             if usd > 50:
                 S["cash"] -= usd
-                S["pos"][s] = {"side": w, "usd": usd * (1 - COST), "qty": usd * (1 - COST) / px, "entry": px, "since": today, "why": RULES[rule]}
+                S["pos"][s] = {"side": w, "usd": usd * (1 - COST), "qty": usd * (1 - COST) / px, "entry": px, "since": today, "why": RULES[rule], "ext": px, "chk": t.isoformat()}
                 say(S, "executor", f"{nm} {'롱 매수' if w > 0 else '숏(공매도)'} ${usd:,.0f} @ ${px:,.0f} — 이유: {RULES[rule]}")
         elif w == cur:
             say(S, "logger", f"{nm} 변화 없음 — {'롱 유지' if cur > 0 else '숏 유지' if cur < 0 else '현금 대기'}")

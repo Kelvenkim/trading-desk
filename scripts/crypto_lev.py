@@ -27,6 +27,9 @@ SF, OF = D / "crypto_lev_state.json", D / "crypto_lev.json"
 SYM, LEV, MAXE, COST, FUND, MM = "BTC-USD", 10, 5.0, 0.0015, 0.0003, 0.005
 VT, TRAIL, REBAL = 1.20, 0.07, 0.25   # 11/21: 10배라 청산선(±9.5%)과 거리 두려고 추적 손절 8%→7%
 DD_CUT = -0.15                          # 손실 최소화: 계좌가 최고점보다 15%↓면 노출 절반
+# 12/5 형 결정 + 시험(research/crypto/rebound.py): 추적 손절 뒤 같은 방향 재진입은 크기 절반,
+#   직전 가장 좋았던 가격(숏=최저점, 롱=최고점)을 새로 깨면 원래 크기로. 최대 낙폭 2018~ −69%→−57%, 2022~ −69%→−57%, 2024~ −56%→−51%
+#   (수익은 2022~·2024~ 나아지고 2018~·2025.6~는 조금 줄어듦 — 낙폭이 모든 구간에서 줄어 채택)
 CASH0 = 10000.0
 
 
@@ -71,6 +74,14 @@ def open_(S, side, px, eqv, E, today, t):
     return S["pos"]
 
 
+def resize(S, p, px, eqv, E):
+    val = pval(p, px); S["cash"] += val
+    fee = abs(eqv * E - notional(p, px)) * COST
+    newm = min(eqv * E / LEV, S["cash"]); S["cash"] -= newm
+    p["basis"] += newm - val
+    p.update({"entry": px, "margin": newm - fee, "liq": liq_px(px, p["side"]), "E": E})
+
+
 def run():
     import yfinance as yf
     t = cp.now(); today = t.strftime("%Y-%m-%d")
@@ -96,6 +107,15 @@ def run():
     if p:  # 옛 형식 → 새 형식
         p.setdefault("side", 1); p.setdefault("entry0", p["entry"]); p.setdefault("basis", p.get("margin0", p["margin"])); p.setdefault("ext", p["entry"]); p.setdefault("eq_in", CASH0)
         p.setdefault("E", p["margin0"] * LEV / CASH0 if "margin0" in p else MAXE)
+    # 12/5 새 규칙 첫 적용: 지금 자리가 '추적 손절 뒤 같은 방향 재진입'이면 절반으로
+    if p and not S.get("half_v1"):
+        S["half_v1"] = True
+        lt = S["trades"][-1] if S["trades"] else None
+        if lt and str(lt.get("why", "")).startswith("추적 손절") and lt["side"] == p["side"] and p["since"] >= lt["out"]:
+            ex = lt["exit"] / (1 - p["side"] * TRAIL)       # 손절가에서 그때 가장 좋았던 가격 역산
+            eqv0 = S["cash"] + pval(p, px); E2 = round(notional(p, px) / eqv0 / 2, 2)
+            resize(S, p, px, eqv0, E2); p.update(reduced=True, old_ext=ex)
+            cp.say(S, "risk", f"── 12/5 새 규칙: 추적 손절 뒤 재진입은 크기 절반 · 지금 숏을 {E2:.2f}배로 줄임. 직전 최저점 ${ex:,.0f}을 새로 깨면 원래 크기로 ──")
     # 1) 1시간 단위: 펀딩, 강제 청산, 추적 손절
     if p:
         side = p["side"]
@@ -119,10 +139,17 @@ def run():
                     cp.say(S, "risk", f"💥 강제 청산 — 비트코인 ${adverse:,.0f}, 청산가 ${p['liq']:,.0f}. 증거금 ${m_:,.0f} 전부 손실.")
                     p = None; break
             if (side > 0 and adverse <= stop) or (side < 0 and adverse >= stop):
+                S["half"] = {"side": side, "ext": p["ext"]}
                 pl_usd = close(S, p, stop, today, f"추적 손절 (최고점 ${p['ext']:,.0f}에서 {TRAIL:.0%} 되돌림)")
                 cp.say(S, "risk", f"✂️ 추적 손절 — {nm(side)} 정리 @ ${stop:,.0f} (가장 좋았던 ${p['ext']:,.0f}에서 {TRAIL:.0%} 되돌림) · {pl_usd:+,.0f}$. 다음 일봉 마감에 신호가 같으면 바로 다시 들어가요.")
                 p = None; break
             p["ext"] = max(p["ext"], hi_) if side > 0 else min(p["ext"], lo_)
+            if p.get("reduced") and ((side < 0 and lo_ < p["old_ext"]) or (side > 0 and hi_ > p["old_ext"])):
+                p["restore"] = True
+        if p and p.pop("restore", False):
+            eqv0 = S["cash"] + pval(p, px); E2 = p["E"] * 2
+            resize(S, p, px, eqv0, E2); p["reduced"] = False
+            cp.say(S, "risk", f"직전 {'최저점' if side < 0 else '최고점'} ${p['old_ext']:,.0f}을 새로 깸 → 원래 크기로 ({E2:.2f}배) · 강제 청산가 ${p['liq']:,.0f}")
     S["last_chk"] = t.isoformat()
     # 2) 새 일봉 마감 때: 방향 · 크기
     if c and S["last_bar"] != d[-1]:
@@ -141,12 +168,19 @@ def run():
             cp.say(S, "executor", f"{nm(cur)} 정리 @ ${px:,.0f} · {pl_usd:+,.0f}$ (50일선 {'아래' if cur > 0 else '위'}로 마감)")
             p = None
         eqv = S["cash"] + (pval(p, px) if p else 0)
+        half = S.pop("half", None)
         if want and not p:
             if True:
-                p = open_(S, want, px, eqv, E, today, t)
+                red = bool(half and half["side"] == want)
+                p = open_(S, want, px, eqv, round(E / 2, 2) if red else E, today, t)
+                if red:
+                    p.update(reduced=True, old_ext=half["ext"])
+                    cp.say(S, "risk", f"추적 손절 뒤 같은 방향 재진입이라 크기 절반({E / 2:.2f}배). 직전 {'최저점' if want < 0 else '최고점'} ${half['ext']:,.0f}을 새로 깨면 원래 크기로.")
                 cp.say(S, "executor", f"{nm(want)} 진입 @ ${px:,.0f} · 증거금 ${p['basis']:,.0f} × {LEV}배 = 포지션 ${p['basis'] * LEV:,.0f} (계좌의 {E:.2f}배) · 강제 청산 ${p['liq']:,.0f} · 추적 손절 ${px * (1 - want * TRAIL):,.0f}")
         elif p:
             curE = notional(p, px) / eqv if eqv else 0
+            if p.get("reduced"):
+                E = round(E / 2, 2)
             if curE and abs(E - curE) / curE > REBAL:
                 val = pval(p, px); S["cash"] += val
                 fee = abs(eqv * E - notional(p, px)) * COST
