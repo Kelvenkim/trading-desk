@@ -29,7 +29,7 @@ VT, TRAIL, REBAL = 1.20, 0.07, 0.25   # 11/21: 10배라 청산선(±9.5%)과 거
 DD_CUT = -0.15                          # 손실 최소화: 계좌가 최고점보다 15%↓면 노출 절반
 WEAK30 = 0.05   # 12/5: 추적 손절 뒤 재진입 때 최근 30일 추세 방향 수익 5% 미만이면 재진입 미루고 매일 다시 봄 (crypto_paper.py 설명 참고)
                 #   10배 최대 낙폭 4구간 모두↓(2018~ −58%→−52%, 2024~ −58%→−46%), 수익은 2024~만 줄어듦(+67%→+57%)
-# 12/5 형 결정 + 시험(research/crypto/rebound.py): 추적 손절 뒤 같은 방향 재진입은 크기 절반,
+# (12/5 오후 뺌) 추적 손절 뒤 같은 방향 재진입은 크기 절반,
 #   직전 가장 좋았던 가격(숏=최저점, 롱=최고점)을 새로 깨면 원래 크기로. 최대 낙폭 2018~ −69%→−57%, 2022~ −69%→−57%, 2024~ −56%→−51%
 #   (수익은 2022~·2024~ 나아지고 2018~·2025.6~는 조금 줄어듦 — 낙폭이 모든 구간에서 줄어 채택)
 CASH0 = 10000.0
@@ -109,7 +109,13 @@ def run():
     if p:  # 옛 형식 → 새 형식
         p.setdefault("side", 1); p.setdefault("entry0", p["entry"]); p.setdefault("basis", p.get("margin0", p["margin"])); p.setdefault("ext", p["entry"]); p.setdefault("eq_in", CASH0)
         p.setdefault("E", p["margin0"] * LEV / CASH0 if "margin0" in p else MAXE)
-    # 12/5 새 규칙 첫 적용: 지금 자리가 '추적 손절 뒤 같은 방향 재진입'이면 절반으로
+    # 12/5 오후: 절반 규칙을 뺐으니 절반으로 줄여둔 자리는 원래 목표 크기로 되돌림 (한 번)
+    if p and p.get("reduced") and not S.get("half_off"):
+        S["half_off"] = True
+        eqv0 = S["cash"] + pval(p, px); E2 = round(min(MAXE, VT / vol20(c)), 2)
+        resize(S, p, px, eqv0, E2); p["reduced"] = False
+        cp.say(S, "risk", f"── 12/5 형 결정: 재진입 절반 규칙 뺌 → 지금 숏을 원래 크기({E2:.2f}배)로 되돌림 · 강제 청산가 ${p['liq']:,.0f} · 재진입 조건은 '30일 추세 5% 이상'만 남음 ──")
+    S["half_v1"] = True
     if p and not S.get("half_v1"):
         S["half_v1"] = True
         lt = S["trades"][-1] if S["trades"] else None
@@ -177,7 +183,7 @@ def run():
             want = 0
         if want and not p:
             if True:
-                red = bool(half and half["side"] == want)
+                red = False   # 12/5 오후 형 결정: '재진입 절반' 뺌 — 30일 추세 조건만 남김 (과적합 점검: 둘 다 쓰면 30개 중 13등, 30일 추세만 1.42로 가장 좋음)
                 p = open_(S, want, px, eqv, round(E / 2, 2) if red else E, today, t)
                 if red:
                     p.update(reduced=True, old_ext=half["ext"])
