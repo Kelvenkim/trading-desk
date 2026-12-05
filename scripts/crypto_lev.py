@@ -27,6 +27,8 @@ SF, OF = D / "crypto_lev_state.json", D / "crypto_lev.json"
 SYM, LEV, MAXE, COST, FUND, MM = "BTC-USD", 10, 5.0, 0.0015, 0.0003, 0.005
 VT, TRAIL, REBAL = 1.20, 0.07, 0.25   # 11/21: 10배라 청산선(±9.5%)과 거리 두려고 추적 손절 8%→7%
 DD_CUT = -0.15                          # 손실 최소화: 계좌가 최고점보다 15%↓면 노출 절반
+WEAK30 = 0.05   # 12/5: 추적 손절 뒤 재진입 때 최근 30일 추세 방향 수익 5% 미만이면 재진입 미루고 매일 다시 봄 (crypto_paper.py 설명 참고)
+                #   10배 최대 낙폭 4구간 모두↓(2018~ −58%→−52%, 2024~ −58%→−46%), 수익은 2024~만 줄어듦(+67%→+57%)
 # 12/5 형 결정 + 시험(research/crypto/rebound.py): 추적 손절 뒤 같은 방향 재진입은 크기 절반,
 #   직전 가장 좋았던 가격(숏=최저점, 롱=최고점)을 새로 깨면 원래 크기로. 최대 낙폭 2018~ −69%→−57%, 2022~ −69%→−57%, 2024~ −56%→−51%
 #   (수익은 2022~·2024~ 나아지고 2018~·2025.6~는 조금 줄어듦 — 낙폭이 모든 구간에서 줄어 채택)
@@ -169,6 +171,10 @@ def run():
             p = None
         eqv = S["cash"] + (pval(p, px) if p else 0)
         half = S.pop("half", None)
+        if half and half["side"] == want and not p and len(c) > 31 and want * (c[-1] / c[-31] - 1) < WEAK30:
+            S["half"] = half
+            cp.say(S, "risk", f"추적 손절 뒤 재진입 보류 — 최근 30일 {'하락' if want < 0 else '상승'} 폭 {abs(c[-1] / c[-31] - 1) * 100:.1f}%로 추세 힘이 약함(기준 {WEAK30:.0%}). 내일 다시 봐요.")
+            want = 0
         if want and not p:
             if True:
                 red = bool(half and half["side"] == want)

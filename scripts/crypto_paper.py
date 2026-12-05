@@ -34,6 +34,9 @@ RULES = {
 FUND = 0.0003  # 숏 유지 비용(펀딩) 하루 0.03%
 PART = False   # True = 코인 계좌 안의 50일선 칸 (python scripts/crypto_paper.py coin3)
 SWITCH_DAYS, SWITCH_GAP = 28, 0.05
+WEAK30 = 0.05   # 12/5 시험(research/crypto/reentry.py·reentry_rule.py): 추적 손절 뒤 재진입 1,149번 중 '최근 30일 추세 방향 수익 5% 미만'(19%)은
+                #   BTC·ETH × 2018~21·2022~26 네 묶음 모두 손해(평균 −0.3~−1.3%, 승률 20~32%). 그때는 재진입 미루고 매일 다시 봄(중간값 2일).
+                #   1배 최대 낙폭 4구간 모두↓(2018~ −61%→−49%), 수익 3구간↑
 TRAIL1 = 0.10   # 12/5 형 결정 + 시험(research/crypto/rebound.py): 추적 손절 10% — 가장 좋았던 가격에서 10% 되돌리면 정리,
                 #   다음 일봉 마감에 신호가 같으면 바로 재진입(쉬지 않음). 2018~ 연 +29%→+54%·낙폭 −73%→−54%, 2022~ +20%→+29%·−64%→−51%,
                 #   2024~ +42%→+38%·−51%→−48% (최근엔 수익 조금 줄고 낙폭 조금 줄어듦). 비용 2배여도 2018·2022~는 나음
@@ -224,6 +227,7 @@ def run():
             pl = side * (hit / p["entry"] - 1) - 2 * COST
             S["trades"].append({"sym": s, "side": side, "in": p["since"], "out": today, "entry": p["entry"], "exit": hit, "pl": pl, "rule": rule, "why": f"추적 손절 {TRAIL1:.0%}"})
             del S["pos"][s]
+            S.setdefault("after_stop", {})[s] = side
             say(S, "risk", f"✂️ {nm} 추적 손절 — {'롱' if side > 0 else '숏'} 정리 @ ${hit:,.0f} (가장 좋았던 ${p['ext']:,.0f}에서 {TRAIL1:.0%} 되돌림) · {pl * 100:+.1f}%. 다음 일봉 마감에 신호가 같으면 바로 다시 들어가요.")
     # 1) 새로 마감된 일봉마다 판단 (코인별)
     for s, b in B.items():
@@ -253,7 +257,14 @@ def run():
             S["trades"].append({"sym": s, "side": p["side"], "in": p["since"], "out": today, "entry": p["entry"], "exit": px, "pl": pl, "rule": rule})
             del S["pos"][s]
             say(S, "executor", f"{nm} {'롱 매도' if cur > 0 else '숏 청산(되사기)'} @ ${px:,.0f} ({pl * 100:+.1f}%) — 이유: 조건 바뀜 ({RULES[rule]})")
+        aft = S.setdefault("after_stop", {}).get(s)
+        if aft and w != aft:
+            S["after_stop"].pop(s, None); aft = None
+        if w and w != cur and aft == w and len(c) > 31 and w * (c[-1] / c[-31] - 1) < WEAK30:
+            say(S, "risk", f"{nm} 추적 손절 뒤 재진입 보류 — 최근 30일 {'하락' if w < 0 else '상승'} 폭 {abs(c[-1] / c[-31] - 1) * 100:.1f}%로 추세 힘이 약함(기준 {WEAK30:.0%}). 내일 다시 봐요.")
+            continue
         if w and w != cur:
+            S["after_stop"].pop(s, None)
             eqv = S["cash"] + sum(pval(q, B[k]["live"]) for k, q in S["pos"].items())
             usd = min(eqv * MAXW, S["cash"])
             if usd > 50:
