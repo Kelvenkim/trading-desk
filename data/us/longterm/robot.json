@@ -30,9 +30,14 @@
     "https://www.sec.gov/Archives/edgar/data/0001035267/000103526726000067/q326ex-991earningsrelease.htm"
    ],
    [
-    "기준금리 3.75~4.00%. 10월 근원물가 +0.3%(3개월 연속) — 12/8~9 회의 인상이 거의 확정, 월러 이사는 0.5%p도 검토 필요",
+    "기준금리 3.75~4.00%. 10월 근원 PCE 전년비 3.3%(11/25, 2023년 말 이후 최고). 12/8~9 회의 0.25%p 인상 확률 약 93%(12/4 예측시장) — 인상되면 4.00~4.25%",
     "사실",
-    "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-odds-hit-100-as-waller-floats-bigger-december-move/596880"
+    "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
+   ],
+   [
+    "11월 고용 −6천 명(예상 +8만 안팎), 9~10월 합계 7.8만 명 하향 수정, 실업률 4.0% — 고용은 식는데 물가 때문에 인상이 유력한 조합",
+    "사실",
+    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
    ],
    [
     "10월 회의록: 거의 모든 위원이 추가 인상이 적절할 가능성이 높다고 봄",
@@ -40,21 +45,21 @@
     "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079"
    ],
    [
-    "10년 국채 5.05%, S&P500 6일 연속 하락·200일선 −2.3%, VIX 28 (11/19)",
+    "10년 국채 4.93%(11/30 종가) → 12/3 약 5.10% — 재정 적자·기간 프리미엄으로 장기 금리가 다시 5% 위. 30년 모기지 7.21%(12/3, 1년 전 6.19%). 다음: 12/10 CPI, 12/23 PCE",
     "사실",
-    "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p"
-   ],
-   [
-    "필라델피아 연은 제조업 20.9→6.3, 원가 지수 43→58: 경기는 식고 물가는 안 잡히는 조합 (11/19)",
-    "사실",
-    "https://vistapglobal.com/stock-market-today-november-19-2026-anthropic-ipo-pops-wall-street-loses-its-appetite-amd-ant-eprx-insm-jpm-ma-modd-panw-ser-sls-v-wmt/"
+    "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
    ]
   ],
   "liquidity": [
    [
-    "대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19), 스페이스X 상장 등",
+    "대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 작성자 Claude는 앤트로픽이 만든 AI — 이해관계 있음, 사실만 기록), 스페이스X 상장 등",
     "사실",
     "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p"
+   ],
+   [
+    "12/4 엔비디아 10-Q 지연·내부 통제 '중대한 취약점' 공시 → 나스닥100 −2.6%, 반도체 ETF −6.6%, 코어위브·네비우스 −11~−12%, 오라클 −9% — AI 거래 심리가 여전히 취약",
+    "사실",
+    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
    ],
    [
     "금리 인상기 — 이익이 먼 성장주일수록 더 크게 할인되는 국면",
@@ -615,7 +620,7 @@
      "inst": 0.44799,
      "next_rev": 29097152960,
      "next_eps": 0.5033,
-     "earn": "2027-01-27"
+     "earn": "2027-01-28"
     },
     "ev": {
      "G": 1.2000000000000002,
@@ -1091,7 +1096,7 @@
      "inst": 0.88683,
      "next_rev": 3237528740,
      "next_eps": 2.95062,
-     "earn": "2027-01-21"
+     "earn": "2027-01-22"
     },
     "ev": {
      "G": 1.0,
@@ -1137,13 +1142,17 @@
  ],
  "sources": [
   "https://247wallst.com/investing/2026/10/21/tesla-and-spacex-just-formed-special-committees-to-weigh-a-merger/",
+  "https://247wallst.com/investing/2026/11/27/the-feds-preferred-inflation-gauge-just-hit-a-level-not-seen-since-2023-and-its-bad-news-for-wall-street/",
   "https://driveteslacanada.ca/news/tesla-q3-2026-earnings-results/",
+  "https://stockmarketwatch.com/bonds/reports/december-2026",
+  "https://stocktitan.net/articles/stock-market-today-live-december-4-2026",
   "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p",
-  "https://vistapglobal.com/stock-market-today-november-19-2026-anthropic-ipo-pops-wall-street-loses-its-appetite-amd-ant-eprx-insm-jpm-ma-modd-panw-ser-sls-v-wmt/",
+  "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
   "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
-  "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-odds-hit-100-as-waller-floats-bigger-december-move/596880",
+  "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://www.sec.gov/Archives/edgar/data/0001035267/000103526726000067/q326ex-991earningsrelease.htm"
  ],
+ "metrics_at": "2026-12-06T05:31+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
@@ -1326,7 +1335,19 @@
   "다년 계약": "multiyear procurement. 여러 해 물량을 한 번에 계약해 단가를 낮추는 방식. 중간에 취소하면 정부가 위약 비용을 냄",
   "배회 탄약": "loitering munition. 목표 상공을 돌다가 찾으면 그대로 돌진하는 자폭 드론형 무기(스위치블레이드 등)",
   "지향성 에너지": "레이저·고출력 마이크로파처럼 에너지 빔으로 드론·미사일을 무력화하는 무기. 한 발 비용이 매우 낮음",
-  "확정 잔고": "funded backlog. 예산이 실제로 배정된 수주 잔고 — 옵션·미배정 계약은 빠짐"
- },
- "metrics_at": "2026-12-05T16:22+00:00"
+  "확정 잔고": "funded backlog. 예산이 실제로 배정된 수주 잔고 — 옵션·미배정 계약은 빠짐",
+  "동일점": "동일 점포 매출(comparable sales). 1년 이상 연 매장만 비교한 매출 증가율 — 새 매장 효과를 뺀 실제 수요",
+  "순매출 유지율": "NRR. 1년 전 고객들이 올해 얼마나 더 쓰는지(이탈·감소 포함). 129% = 기존 고객 매출이 29% 늘었다는 뜻",
+  "사용량 과금": "좌석(사람 수)이 아니라 실제 쓴 연산·데이터·작업량만큼 돈을 받는 방식 — AI 에이전트 시대에 좌석 감소 위험을 피하는 구조",
+  "10-Q": "미국 상장사가 분기마다 SEC에 내는 정식 분기 보고서(감사인 검토). 실적 발표 보도자료보다 자세함",
+  "중대한 취약점": "material weakness. 내부 통제에 구멍이 있어 재무제표 중대 오류를 제때 막지 못할 '합리적 가능성'이 있다는 공식 판정 — 오류가 났다는 뜻은 아님",
+  "교환 비율": "주식 인수에서 피인수 회사 1주를 인수 회사 몇 주로 바꿔 주는지. 인수 회사 주가가 움직이면 실제 인수 가격도 같이 움직임",
+  "S-4": "주식으로 인수·합병할 때 새로 발행할 주식을 SEC에 등록하는 서류 — 거래 조건·위험이 자세히 나옴",
+  "DSP": "디지털 신호 처리 칩. 광 모듈 안에서 고속 신호를 복원·변환하는 핵심 칩(마벨·브로드컴 과점)",
+  "SSO": "single sign-on. 한 번 로그인으로 여러 앱을 쓰게 하는 신원 관리 기능",
+  "플렉스 크레딧": "세일즈포스가 에이전트포스 사용량만큼 차감하는 선불 크레딧 — 좌석이 아닌 사용량 과금",
+  "소버린 클라우드": "특정 국가 안에 데이터와 운영을 두도록 만든 클라우드 — 데이터 주권 규제 대응",
+  "IEEPA": "국제비상경제권한법. 이 법을 근거로 한 관세가 법원에서 다퉈져 환급이 생기면 유통사 이익에 일회성으로 잡힘",
+  "회원비": "회원제 유통(코스트코·샘스클럽)의 연회비 수입 — 원가가 거의 없어 이익 기여가 매출 비중보다 훨씬 큼"
+ }
 }

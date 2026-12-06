@@ -17,19 +17,24 @@ THEMES = ["industrial", "consumer", "software", "cyber", "defense", "bio", "bank
 # ---- 1단계 공통 매크로 (모든 산업이 같이 쓰는 사실, 산업별로 good/bad를 더 붙여요) ----
 MS = {
     "pce": "https://247wallst.com/investing/2026/11/27/the-feds-preferred-inflation-gauge-just-hit-a-level-not-seen-since-2023-and-its-bad-news-for-wall-street/",
-    "wk1127": "https://fattail.ai/fattail-retrospective-week-of-nov-23-27-2026/",
     "minutes": "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
     "wsr1119": "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p",
+    "jobs1204": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
+    "mkt1204": "https://stocktitan.net/articles/stock-market-today-live-december-4-2026",
+    "ust1130": "https://stockmarketwatch.com/bonds/reports/december-2026",
+    "mort1203": "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
 }
-# 11/29 갱신: 10월 PCE(11/25)·11/23~27 주간 반영
+# 12/6 갱신: 11월 고용(12/4)·12/4 시장·11월 말 국채 반영
 MACRO_BASE = {
     "rates": [
-        ("기준금리 3.75~4.00%. 10월 근원 PCE 전년비 3.3%(11/25 발표, 2023년 말 이후 최고) — 12/8~9 회의 0.25%p 인상 확률 약 99%, 1월 추가 인상 확률 약 67% (11/27)", F, MS["pce"]),
+        ("기준금리 3.75~4.00%. 10월 근원 PCE 전년비 3.3%(11/25, 2023년 말 이후 최고). 12/8~9 회의 0.25%p 인상 확률 약 93%(12/4 예측시장) — 인상되면 4.00~4.25%", F, MS["jobs1204"]),
+        ("11월 고용 −6천 명(예상 +8만 안팎), 9~10월 합계 7.8만 명 하향 수정, 실업률 4.0% — 고용은 식는데 물가 때문에 인상이 유력한 조합", F, MS["mkt1204"]),
         ("10월 회의록: 거의 모든 위원이 추가 인상이 적절할 가능성이 높다고 봄", F, MS["minutes"]),
-        ("10년 국채 4.94%(11/27, 10/5 고점 5.31%보다 낮지만 5% 근처). S&P500은 11/23~27 주간 +5.6% 반등했지만 여전히 200일선 아래", F, MS["wk1127"]),
+        ("10년 국채 4.93%(11/30 종가) → 12/3 약 5.10% — 재정 적자·기간 프리미엄으로 장기 금리가 다시 5% 위. 30년 모기지 7.21%(12/3, 1년 전 6.19%). 다음: 12/10 CPI, 12/23 PCE", F, MS["mort1203"]),
     ],
     "liquidity": [
         ("대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 작성자 Claude는 앤트로픽이 만든 AI — 이해관계 있음, 사실만 기록), 스페이스X 상장 등", F, MS["wsr1119"]),
+        ("12/4 엔비디아 10-Q 지연·내부 통제 '중대한 취약점' 공시 → 나스닥100 −2.6%, 반도체 ETF −6.6%, 코어위브·네비우스 −11~−12%, 오라클 −9% — AI 거래 심리가 여전히 취약", F, MS["mkt1204"]),
         ("금리 인상기 — 이익이 먼 성장주일수록 더 크게 할인되는 국면", E, ""),
     ],
 }

@@ -1,16 +1,21 @@
 {
  "key": "ai_chip",
  "name": "AI 반도체",
- "asof": "2026-11-21",
- "summary": "실적은 사상 최고(엔비디아 분기 매출 $1,158억 +103%, TSMC +41%(달러), 마이크론 분기 $542억, 샌디스크 총마진 85%)인데 주가는 고점 대비 −35~−50%. 원인은 ① AI 투자가 빚으로 이뤄진다는 의심 ② 엔비디아 CEO 사임(11/12)과 외국 정보기관 접근 의혹 조사 ③ 메모리 가격 정점 우려(TrendForce: NAND 계약가 2027년 1분기 하락 전환 전망) ④ 금리 인상. 조건은 두 가지 — '2027년 빅테크 설비 투자가 실제로 늘어나는가'와 '메모리 가격이 연착륙하는가'.",
+ "asof": "2026-12-06",
+ "summary": "실적은 여전히 사상 최고(엔비디아 분기 $1,158억 +103%, 마벨 +52%, TSMC +41%)인데 주가는 1년 고점 대비 −26~−65%(12/4). 이번 주 핵심은 엔비디아 거버넌스: 젠슨 황 복귀(11/23) 뒤 SEC 회계 조사 보도(12/1), 10-Q 제출 지연과 내부 통제 '중대한 취약점' 공시(12/4, 하루 −7.8%) — 이사회 조사가 황 전 CEO·전 임원의 관계와 수출 통제 위반 여부까지 봄. 메모리는 TrendForce가 낸드 1분기 계약가 −0~5%(11/19), 중국 클라우드의 2027 주문 축소(11/25)를 내놓아 낸드 쪽 우려가 커졌고, DRAM은 2027년 내내 공급 부족 전망. 조건은 세 가지 — '2027 빅테크 설비 투자 증가', '메모리(특히 낸드) 가격 연착륙', '엔비디아 조사가 실적 숫자를 건드리지 않는가'.",
  "macro": {
   "verdict": "비우호",
   "verdict_why": "수요 지표(주문·잔고·가이던스)는 여전히 강하지만, 금리 인상·AI 투자 회수 의심·엔비디아 리더십 공백·메모리 사이클 정점 우려가 한꺼번에 왔어요.",
   "good": [
    [
-    "엔비디아 4분기 가이던스 $1,300억(±3%), 베라 루빈 출하 시작 — '회사 역사상 가장 빠른 생산 증가'",
+    "엔비디아 4분기 가이던스 $1,300억(±3%), CFO는 12/1 '다음 회계연도 매출 +75%' 전망 재확인",
     "사실",
-    "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+    "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/"
+   ],
+   [
+    "마벨 3분기(12/1) 매출 $31.6억(+52%), 데이터센터 84%, FY28 매출 전망 $220억+로 두 달 새 두 번째 상향 — 맞춤형 칩·광 연결 수요 확인",
+    "사실",
+    "https://futurumgroup.com/?p=99488"
    ],
    [
     "TSMC: AI 가속기 매출 2024~2029 연평균 50% 중후반 성장 전망, 4분기 매출 가이던스 $523~543억",
@@ -18,9 +23,9 @@
     "https://futurumgroup.com/insights/tsmc-q3-fy-2026-earnings-beat-and-raise-on-ai-and-hpc-demand/"
    ],
    [
-    "브로드컴 AI 매출 전망: FY2026 약 $580억 → FY2027 $1,150억 → FY2028 $2,300억, FY2027 공급 확보 (9월 콜)",
+    "TrendForce(11/25): DRAM은 2027년 내내 공급 부족, 2027 DRAM 매출 약 $1.15조(+69%) 전망 — 가격 상승 폭만 줄어듦",
     "사실",
-    "https://www.nasdaq.com/articles/broadcom-q3-earnings-call-highlights"
+    "https://iconnect007.com/article/152528/chinese-csp-demand-cuts-slow-memory-revenue-growth-outlook-for-2027/152525/aep"
    ],
    [
     "ASML: 2027~2028년 장비 공급이 AI 수요에 못 미칠 것이라고 경고 — 병목이 장비까지 내려옴",
@@ -30,29 +35,34 @@
   ],
   "bad": [
    [
-    "11/20 반도체 급락: 마이크론 −13%, 샌디스크 −15%, SMH −9%, 엔비디아 주간 약 −14%, 대만 증시 1991년 이후 최악의 주",
+    "엔비디아 12/4: 10-Q 지연 공시 — 이사회 독립 조사에서 내부 통제 '중대한 취약점' 확인(경영진이 황·전 부사장 푸리 관련 관계를 규정대로 보고하지 않음), 수출 통제 위반 여부도 조사. FY2026 내부 통제 감사 의견은 더 이상 신뢰하지 말라고 공시. 기존 재무제표 오류는 없다고 밝힘",
     "사실",
-    "https://247wallst.com/investing/2026/11/20/micron-stock-plunges-13-as-barrons-calls-memory-stocks-agonizingly-cheap-western-digital-sandisk-and-seagate-sink-in-ai-chip-selloff/"
+    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
    ],
    [
-    "엔비디아 젠슨 황 CEO 사임(11/12), CFO 콜렛 크레스 임시 CEO. 이사회가 '외국 정보기관 접근 대상' 의혹 독립 조사 중 — 후계 계획 부재",
+    "로이터: SEC가 엔비디아 회계 문제를 조사 중(12/1, 회사는 미확인). 재무장관이 '불법 중국 판매가 실적을 키웠나' 의문 제기",
     "사실",
-    "https://www.constellationr.com/insights/news/nvidia-ceo-huang-resigns-kress-becomes-interim-ceo-looming-questions-abound"
+    "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/"
    ],
    [
-    "TrendForce: NAND 계약 가격 2027년 1분기부터 하락 전망 — 메모리 사이클 정점 우려",
+    "12/4 하루: 엔비디아 −7.8%, 반도체 ETF −6.6%, AMD −8.0%, 브로드컴 −7.8%, ARM −10.2%, 마이크론 −4.5%",
     "사실",
-    "https://247wallst.com/investing/2026/11/20/micron-stock-plunges-13-as-barrons-calls-memory-stocks-agonizingly-cheap-western-digital-sandisk-and-seagate-sink-in-ai-chip-selloff/"
+    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
    ],
    [
-    "앤트로픽 상장 이틀째 −13% — AI 거래 심리 회복 실패 (이해관계 고지: Claude는 앤트로픽이 만든 AI. 사실만 기재)",
+    "TrendForce(11/19): 낸드 계약가 4분기 +8~13%(하향 조정) → 2027년 1분기 −0~5%. 중국 클라우드가 2027 기업용 SSD 주문을 미국 증가분보다 더 줄임, 현물가 −20% 이상",
     "사실",
-    "https://247wallst.com/investing/2026/11/20/micron-stock-plunges-13-as-barrons-calls-memory-stocks-agonizingly-cheap-western-digital-sandisk-and-seagate-sink-in-ai-chip-selloff/"
+    "https://fourweekmba.com/ai-trendforce-nand-prices-turn-down-in-q1-after-an-8-13-rise/"
    ],
    [
-    "기준금리 3.75~4.00%. 10월 근원물가 +0.3%(3개월 연속) — 12/8~9 회의 인상이 거의 확정, 월러 이사는 0.5%p도 검토 필요",
+    "기준금리 3.75~4.00%. 10월 근원 PCE 전년비 3.3%(11/25, 2023년 말 이후 최고). 12/8~9 회의 0.25%p 인상 확률 약 93%(12/4 예측시장) — 인상되면 4.00~4.25%",
     "사실",
-    "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-odds-hit-100-as-waller-floats-bigger-december-move/596880"
+    "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
+   ],
+   [
+    "11월 고용 −6천 명(예상 +8만 안팎), 9~10월 합계 7.8만 명 하향 수정, 실업률 4.0% — 고용은 식는데 물가 때문에 인상이 유력한 조합",
+    "사실",
+    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
    ],
    [
     "10월 회의록: 거의 모든 위원이 추가 인상이 적절할 가능성이 높다고 봄",
@@ -60,21 +70,21 @@
     "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079"
    ],
    [
-    "10년 국채 5.05%, S&P500 6일 연속 하락·200일선 −2.3%, VIX 28 (11/19)",
+    "10년 국채 4.93%(11/30 종가, 12/1 장중 약 4.98%) — 재정 적자·기간 프리미엄으로 장기 금리가 5% 근처에 머묾. 다음: 12/10 CPI, 12/23 PCE",
     "사실",
-    "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p"
-   ],
-   [
-    "필라델피아 연은 제조업 20.9→6.3, 원가 지수 43→58: 경기는 식고 물가는 안 잡히는 조합 (11/19)",
-    "사실",
-    "https://vistapglobal.com/stock-market-today-november-19-2026-anthropic-ipo-pops-wall-street-loses-its-appetite-amd-ant-eprx-insm-jpm-ma-modd-panw-ser-sls-v-wmt/"
+    "https://stockmarketwatch.com/bonds/reports/december-2026"
    ]
   ],
   "liquidity": [
    [
-    "대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19), 스페이스X 상장 등",
+    "대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 작성자 Claude는 앤트로픽이 만든 AI — 이해관계 있음, 사실만 기록), 스페이스X 상장 등",
     "사실",
     "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p"
+   ],
+   [
+    "12/4 엔비디아 10-Q 지연·내부 통제 '중대한 취약점' 공시 → 나스닥100 −2.6%, 반도체 ETF −6.6%, 코어위브·네비우스 −11~−12%, 오라클 −9% — AI 거래 심리가 여전히 취약",
+    "사실",
+    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
    ],
    [
     "금리 인상기 — 이익이 먼 성장주일수록 더 크게 할인되는 국면",
@@ -84,9 +94,14 @@
   ],
   "geo": [
    [
-    "엔비디아 4분기 가이던스는 중국 데이터센터 컴퓨팅 매출 0을 가정",
+    "엔비디아 4분기 가이던스는 중국 데이터센터 컴퓨팅 매출 0을 가정. 수출 통제 위반 여부가 이사회 조사 대상",
     "사실",
-    "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
+   ],
+   [
+    "젠슨 황, 12/1 하원 의원들에게 전 메가스피드 임원과의 관계 질의를 받음",
+    "사실",
+    "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/"
    ],
    [
     "ASML 중국 전망 약화 (3분기 발표)",
@@ -106,7 +121,7 @@
    [
     "사실",
     "강함",
-    "주문·가이던스 모두 사상 최대: 엔비디아 4분기 $1,300억, AMD 4분기 $170억(+66%), 마이크론 1분기 $615억, 샌디스크 2분기 $122~126억",
+    "주문·가이던스 모두 사상 최대: 엔비디아 4분기 $1,300억, AMD 4분기 $170억(+66%), 마벨 4분기 $39억·FY28 $220억+, 마이크론 1분기 $615억",
     "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
    ],
    [
@@ -122,21 +137,21 @@
     "https://www.nasdaq.com/articles/broadcom-q3-earnings-call-highlights"
    ]
   ],
-  "priced": 50,
+  "priced": 45,
   "priced_why": [
-   "메모리 3사 선행 PER 2~4배 — 시장은 '이익 정점'을 가격에 반영 중. 엔비디아 선행 PER 약 8배도 역사적 저점권 (추정)",
+   "메모리 선행 PER 한 자릿수 — 시장은 '이익 정점'을 가격에 반영. 엔비디아는 실적 대비 낮은 배수에 거버넌스 할인까지 더해짐 (추정)",
    "추정"
   ],
   "up": [
+   "엔비디아 10-Q가 재무 숫자 수정 없이 제출되고 조사가 회계와 무관하게 정리",
+   "12/9 브로드컴·12/17 마이크론 실적에서 2027 수요·가격 유지 확인",
    "1~2월 빅테크 실적에서 2027 설비 투자 증가 확인",
-   "엔비디아 정식 CEO 선임·조사 결과가 '보안 문제 없음'",
-   "메모리 계약가가 1분기에도 유지(가격 하락 전망 빗나감)",
    "금리 인상 사이클 종료"
   ],
   "down": [
+   "엔비디아 조사에서 회계 수정·수출 통제 위반 확인 → 정부 제재·고객 이탈",
    "빅테크 한 곳이라도 2027 투자 축소",
-   "NAND·DRAM 계약가 하락 시작 → 메모리 이익 급감(2018·2022 패턴: 주가 −50~−54%)",
-   "엔비디아 조사에서 실제 보안 침해 확인 → 정부 고객·수출 허가 영향",
+   "낸드 계약가 하락 시작(1분기 −0~5% 전망) → DRAM까지 번지면 메모리 이익 급감(2018·2022 패턴: 주가 −50~−54%)",
    "자체 칩 확산으로 GPU 가격 결정력 약화"
   ]
  },
@@ -196,32 +211,33 @@
    "when": "지금",
    "dur": "가격 정점 논쟁 중",
    "why": [
-    "마이크론 FY2026 매출 $1,332억(전년 $374억), 2027 생산의 75% 이상 사전 계약. 반면 주가는 고점 대비 −50%",
+    "마이크론 FY2026 매출 $1,332억, 2027 생산의 75% 이상 사전 계약. TrendForce: DRAM은 2027년 내내 공급 부족, 하반기 가격 상승 멈출 가능성",
     "사실",
-    "https://247wallst.com/investing/2026/11/20/micron-stock-plunges-13-as-barrons-calls-memory-stocks-agonizingly-cheap-western-digital-sandisk-and-seagate-sink-in-ai-chip-selloff/"
+    "https://iconnect007.com/article/152528/chinese-csp-demand-cuts-slow-memory-revenue-growth-outlook-for-2027/152525/aep"
    ]
   },
   {
    "layer": "L6 스토리지(NAND·기업용 SSD)",
    "desc": "추론·에이전트 데이터를 담는 낸드 플래시",
-   "neck": "보통",
+   "neck": "약해지는 중",
    "when": "지금",
-   "dur": "2027 상반기 (가격 전망 기준, 추정)",
+   "dur": "2026년 4분기까지 (TrendForce 가격 전망 기준, 추정)",
    "why": [
-    "샌디스크 데이터센터 매출 $48억(+61% QoQ), 2027 업계 비트 수요 +40% 전망 vs TrendForce 1분기 가격 하락 전망 — 의견이 갈림",
+    "샌디스크 데이터센터 매출 $48억(+61% QoQ) vs TrendForce: 1분기 계약가 −0~5%, 2027 낸드 공급 +25~30%로 공급 과잉 전환 전망 — 병목이 풀리는 쪽",
     "사실",
-    "https://singjupost.com/sandisk-sndk-q1-fiscal-year-2027-earnings-call-transcript/"
+    "https://fourweekmba.com/ai-trendforce-nand-prices-turn-down-in-q1-after-an-8-13-rise/"
    ]
   },
   {
-   "layer": "L7 인터커넥트·전력 반도체",
-   "desc": "칩 간 연결(리타이머·광), 전원 관리 칩",
-   "neck": "보통",
-   "when": "—",
-   "dur": "—",
+   "layer": "L7 인터커넥트·광 연결",
+   "desc": "칩 간·랙 간 연결(광 모듈·DSP·리타이머), 맞춤형 보조 칩",
+   "neck": "강함",
+   "when": "지금",
+   "dur": "2028 (추정)",
    "why": [
-    "아스테라랩스·크레도·모놀리식파워 등 — 이번에 최신 실적을 확인 못 해 제외",
-    "모름"
+    "마벨: 1.6T 광 제품 양산, 스케일업 광 연결 FY28 말 연 $10억 목표, 4대 하이퍼스케일러 모두에서 XPU 보조 칩 수주 — 루멘텀(레이저·광 모듈) 인수 추진",
+    "사실",
+    "https://futurumgroup.com/?p=99488"
    ]
   }
  ],
@@ -261,51 +277,53 @@
      "사실"
     ],
     "mgmt": [
-     "젠슨 황 사임(11/12), 콜렛 크레스 임시 CEO 겸 CFO. 외국 정보기관 접근 의혹 독립 조사 중, 정식 CEO 미정",
+     "젠슨 황 11/12 사임 → 11/23 이사회 만장일치로 CEO 복귀(정부 고위 인사 의견 반영). 12/4 이사회 조사에서 '경영진이 적절한 기조를 세우지 못하고 관계를 규정대로 보고하지 않았다'며 내부 통제 중대한 취약점 공시",
      "사실"
     ],
     "geo": [
-     "중국 데이터센터 매출 0 가정. 조사 결과에 따라 정부 관계 위험 (추정)",
-     "추정"
+     "중국 데이터센터 매출 0 가정. 이사회 조사가 수출 통제 위반 여부 검토, SEC 회계 조사 보도(회사 미확인), 하원 질의 — 정부 관계 위험 커짐",
+     "사실"
     ],
     "val": [
-     "시총 약 $3.0조, 선행 PER 약 8배, 고점 대비 약 −48%",
+     "12/4 종가 $138.8(하루 −7.8%), 시총 약 $3.35조, 1년 고점 $238.9 대비 −42%. 선행 PER 10배 안팎 (추정: 4분기 가이던스 연환산 기준)",
      "사실"
     ]
    },
    "sc": {
     "best": {
-     "assume": "베라 루빈 사이클 + 추론 수요로 2028까지 고성장, 리더십 정리",
-     "evidence": "4분기 $1,300억 가이던스",
+     "assume": "베라 루빈 사이클 + 추론 수요로 2028까지 고성장, 조사가 숫자 수정 없이 종결",
+     "evidence": "4분기 $1,300억 가이던스, 다음 회계연도 +75% 전망",
      "weak": "자체 칩 점유율 상승",
-     "rerate": "정식 CEO 선임 + 조사 종결",
+     "rerate": "10-Q 정상 제출 + 조사 종결",
      "mult": 2.2
     },
     "base": {
-     "assume": "성장 둔화(연 20~30%), 마진 소폭 하락",
+     "assume": "성장 둔화(연 20~30%), 거버넌스 할인 지속",
      "evidence": "총마진 71~72% 가이던스(전 분기 74.8%)",
-     "why_weak": "리더십 할인·사이클 우려",
-     "mult": 1.2
+     "why_weak": "조사·통제 취약점 할인",
+     "mult": 1.15
     },
     "worst": {
-     "assume": "빅테크 투자 축소 + 조사에서 보안 문제 확인",
-     "risks": "수요·정치",
-     "evidence": "AI 투자 회수 의심",
+     "assume": "조사에서 수출 통제 위반·회계 수정 확인 → 제재·고객 이탈 + 빅테크 투자 축소",
+     "risks": "규제·거버넌스·수요",
+     "evidence": "12/4 중대한 취약점 공시",
      "loss": "이익 급감 + 배수 하락",
-     "mult": 0.5
+     "mult": 0.45
     }
    },
-   "cls": "핵심 후보(병목 직접) — 리더십 조건 확인",
-   "good_if": "4분기 $1,300억 달성 + 정식 CEO 선임 + 조사 '보안 침해 없음'",
-   "break_if": "조사에서 실제 보안 침해 확인, 2027 데이터센터 매출 역성장 가이던스",
+   "cls": "관찰 — 거버넌스 조사 결과가 조건 (병목은 직접)",
+   "good_if": "10-Q가 재무 숫자 수정 없이 제출 + 조사 결과 수출 통제 위반 없음 + 4분기 $1,300억 달성",
+   "break_if": "재무제표 재작성, 수출 통제 위반 확인·제재, 2027 데이터센터 매출 역성장 가이던스",
    "ev": {
     "g": 2.2,
-    "l": 0.5,
-    "pg": 50
+    "l": 0.45,
+    "pg": 45
    },
    "src": [
     "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
-    "https://www.constellationr.com/insights/news/nvidia-ceo-huang-resigns-kress-becomes-interim-ceo-looming-questions-abound"
+    "https://www.axios.com/2026/11/23/nvidia-board-jensen-huang-as-ceo",
+    "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/",
+    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
    ],
    "m": {
     "px": 138.81,
@@ -321,7 +339,7 @@
     "rsi": 34.6,
     "hi52": 238.86,
     "lo52": 125.33,
-    "mom121": 0.11704154906407149,
+    "mom121": 0.11704145377566899,
     "wk": [
      [
       "2025-11-23",
@@ -684,15 +702,15 @@
      "inst": 0.71608,
      "next_rev": 130826074070,
      "next_eps": 2.87956,
-     "earn": "2027-02-24"
+     "earn": "2027-02-25"
     },
     "ev": {
      "G": 1.2000000000000002,
-     "L": -0.5,
-     "pG": 0.5,
-     "value": 0.3500000000000001,
-     "ratio": 2.4000000000000004,
-     "be": 0.2941176470588235,
+     "L": -0.55,
+     "pG": 0.45,
+     "value": 0.2375000000000001,
+     "ratio": 2.181818181818182,
+     "be": 0.3142857142857143,
      "ideal": false
     }
    },
@@ -700,7 +718,7 @@
     "what": "AI 가속기(GPU) 세계 1위. GPU·시스템(NVL72 랙)·네트워킹·CUDA 소프트웨어를 묶어 파는 AI 데이터센터 플랫폼 회사.",
     "makes": "데이터센터(3분기 매출의 93%, $1,076억): 블랙웰·베라 루빈 GPU 시스템과 네트워킹. 그 밖에 게임·전문가용 그래픽·자동차.",
     "why": "AI 학습·추론의 사실상 표준. CUDA 생태계 때문에 고객이 다른 칩으로 옮기는 데 시간과 비용이 큼.",
-    "edge": "실적은 사상 최고, 할인 요인은 CEO 공백과 조사 — 숫자보다 거버넌스가 쟁점"
+    "edge": "실적은 사상 최고인데 거버넌스가 쟁점 — 황 CEO 복귀(11/23) 뒤 내부 통제 중대한 취약점·10-Q 지연(12/4), SEC·수출 통제 조사"
    }
   },
   {
@@ -746,7 +764,7 @@
      "추정"
     ],
     "val": [
-     "시총 약 $1.45조, 선행 PER 약 16배, 고점 대비 약 −37%",
+     "12/4 종가 $317.2, 시총 약 $1.51조, 1년 고점 대비 −34%. 4분기(FY26) 실적 12/9 장 마감 뒤",
      "사실"
     ]
    },
@@ -773,7 +791,7 @@
     }
    },
    "cls": "핵심 후보(병목 직접)",
-   "good_if": "FY2027 AI 매출 $1,000억 이상 경로 확인(12월 실적)",
+   "good_if": "FY2027 AI 매출 $1,000억 이상 경로 확인(12/9 실적)",
    "break_if": "대형 XPU 고객 이탈·배치 연기",
    "ev": {
     "g": 2.3,
@@ -797,7 +815,7 @@
     "rsi": 45.9,
     "hi52": 479.94,
     "lo52": 291.53,
-    "mom121": -0.13848807180030087,
+    "mom121": -0.13848800221005542,
     "wk": [
      [
       "2025-11-23",
@@ -1160,7 +1178,7 @@
      "inst": 0.79688,
      "next_rev": 34892389970,
      "next_eps": 3.82793,
-     "earn": "2026-12-09"
+     "earn": "2026-12-10"
     },
     "ev": {
      "G": 1.2999999999999998,
@@ -1177,6 +1195,484 @@
     "makes": "AI 반도체(3분기 $167억, XPU가 73%), 이더넷 스위치 칩, 기타 반도체, 인프라 소프트웨어($88억, 영업이익률 약 84%).",
     "why": "엔비디아 의존을 줄이려는 빅테크의 자체 칩을 실제로 설계·생산 관리해 주는 곳 — TPU 등 대체 경로의 핵심.",
     "edge": "AI 매출 전망 FY27 $1,150억 → FY28 $2,300억, 대신 고객 몇 곳에 집중"
+   }
+  },
+  {
+   "t": "MRVL",
+   "name": "마벨테크놀로지",
+   "exch": "Nasdaq",
+   "layer": "L2 맞춤형 칩(XPU·보조 칩) + L7 광 연결(DSP·광 모듈)",
+   "products": "광 연결 DSP·1.6T 광 제품, 빅테크 맞춤형 가속기·보조 칩, 이더넷 스위치(테라링스), 통신·자동차 칩",
+   "customers": "미국 4대 하이퍼스케일러(XPU 보조 칩), 클라우드·통신사",
+   "growth": [
+    "3분기(FY27, 12/1) 매출 $31.6억(+52%), 데이터센터 $26.5억(+75%, 매출의 84%), 조정 총마진 58.4%, 조정 EPS $1.11. 4분기 가이던스 $39억(±5%), FY28 매출 $220억+(10월 $200억에서 상향)",
+    "사실"
+   ],
+   "v": {
+    "pos": [
+     "광 연결 DSP·맞춤형 칩 설계에서 브로드컴 다음 2위권 (추정)",
+     "추정"
+    ],
+    "sub": [
+     "브로드컴·미디어텍·빅테크 자체 설계와 경쟁",
+     "추정"
+    ],
+    "grade": "A",
+    "grade_why": "4대 하이퍼스케일러 모두에서 XPU 보조 칩 수주(회사)",
+    "capa": [
+     "TSMC 공정 의존 (추정)",
+     "추정"
+    ],
+    "fin": [
+     "영업현금흐름 사상 최대 $7.76억",
+     "사실"
+    ],
+    "dil": [
+     "높음 — 루멘텀을 전액 주식으로 인수 추진(기업가치 약 $1,150억 보도, 일부 보도는 $800억 — 조건 확인 필요), 2027년 말 종료 목표",
+     "사실"
+    ],
+    "mgmt": [
+     "CEO 매트 머피",
+     "사실"
+    ],
+    "geo": [
+     "인수 규제 승인 불확실(윌리엄 블레어: 주가 부담 요인)",
+     "사실"
+    ],
+    "val": [
+     "12/2 실적 뒤 약 −6~−7%(루멘텀 인수 우려), 12/4 반도체 급락에도 노출. 시총 약 $1,350~1,380억(12/1 기준)",
+     "사실"
+    ]
+   },
+   "sc": {
+    "best": {
+     "assume": "FY28 $220억+ 달성 + 루멘텀으로 광 연결 수직 계열화, 회사 목표 FY31 EPS $35+",
+     "evidence": "4분기 데이터센터 2배+ 가이던스",
+     "weak": "대형 인수 희석",
+     "rerate": "인수 승인 + 맞춤형 칩 양산 확인",
+     "mult": 2.2
+    },
+    "base": {
+     "assume": "데이터센터 고성장, 인수 희석으로 주당 가치 상승은 제한",
+     "evidence": "FY28 상향",
+     "why_weak": "인수 불확실성",
+     "mult": 1.2
+    },
+    "worst": {
+     "assume": "맞춤형 칩 프로그램 지연 + 인수 통합 실패",
+     "risks": "고객 프로그램·인수",
+     "evidence": "과거 맞춤형 칩 매출 변동",
+     "loss": "전망 하향 + 희석",
+     "mult": 0.5
+    }
+   },
+   "cls": "관찰 — 인수 조건 확인 후 분할",
+   "good_if": "4분기 $39억 달성 + 루멘텀 인수 조건·희석 명확화 + 스케일업 광 양산",
+   "break_if": "대형 XPU 프로그램 이탈, 인수 무산 뒤 전략 혼선 또는 과도한 희석",
+   "ev": {
+    "g": 2.2,
+    "l": 0.5,
+    "pg": 45
+   },
+   "src": [
+    "https://futurumgroup.com/?p=99488",
+    "https://247wallst.com/cards/marvell-technology-q3-2027-earnings-mrvl-01m8ss1pn82m1rfr39r7bnsxjy",
+    "https://finviz.com/news/429000/marvell-shares-fall-7-as-lumentum-acquisition-concerns-overshadow-record-revenue-and-improved-outlook"
+   ],
+   "about": {
+    "what": "데이터센터 연결 칩(광 DSP·스위치)과 빅테크 맞춤형 칩을 설계하는 팹리스 반도체 회사. 매출의 84%가 데이터센터.",
+    "makes": "광 모듈용 DSP(800G·1.6T), 이더넷 스위치(테라링스), 빅테크 맞춤형 가속기·보조 칩(XPU attach), 저장장치 컨트롤러, 통신·자동차 칩.",
+    "why": "AI 클러스터는 GPU 수만 개를 광으로 연결해야 함 — 광 모듈 속 DSP는 마벨·브로드컴 과점. 빅테크가 엔비디아 의존을 줄이는 자체 칩의 설계 파트너이기도 함.",
+    "edge": "FY28 매출 $220억+(두 달 새 두 번 상향), 대신 루멘텀 전액 주식 인수가 희석·규제 부담"
+   },
+   "m": {
+    "px": 151.91,
+    "cur": "USD",
+    "day": "2026-12-04",
+    "mcap": 136715657216,
+    "adv": 4628917359,
+    "ps": 12.98221,
+    "rev": 10531000320,
+    "rev_g": 0.521,
+    "ma50": 202.64,
+    "ma200": 191.5,
+    "rsi": 44.9,
+    "hi52": 316.28,
+    "lo52": 73.66,
+    "mom121": 0.5974997149406562,
+    "wk": [
+     [
+      "2025-11-23",
+      77.32
+     ],
+     [
+      "2025-11-30",
+      89.25
+     ],
+     [
+      "2025-12-07",
+      98.74
+     ],
+     [
+      "2025-12-14",
+      84.29
+     ],
+     [
+      "2025-12-21",
+      83.95
+     ],
+     [
+      "2025-12-28",
+      86.19
+     ],
+     [
+      "2026-01-04",
+      89.24
+     ],
+     [
+      "2026-01-11",
+      83.14
+     ],
+     [
+      "2026-01-18",
+      80.38
+     ],
+     [
+      "2026-01-25",
+      80.15
+     ],
+     [
+      "2026-02-01",
+      78.84
+     ],
+     [
+      "2026-02-08",
+      80.2
+     ],
+     [
+      "2026-02-15",
+      78.53
+     ],
+     [
+      "2026-02-22",
+      79.4
+     ],
+     [
+      "2026-03-01",
+      81.61
+     ],
+     [
+      "2026-03-08",
+      89.48
+     ],
+     [
+      "2026-03-15",
+      87.78
+     ],
+     [
+      "2026-03-22",
+      87.83
+     ],
+     [
+      "2026-03-29",
+      94.79
+     ],
+     [
+      "2026-04-05",
+      107.01
+     ],
+     [
+      "2026-04-12",
+      128.43
+     ],
+     [
+      "2026-04-19",
+      139.63
+     ],
+     [
+      "2026-04-26",
+      164.23
+     ],
+     [
+      "2026-05-03",
+      164.87
+     ],
+     [
+      "2026-05-10",
+      170.05
+     ],
+     [
+      "2026-05-17",
+      176.81
+     ],
+     [
+      "2026-05-24",
+      196.24
+     ],
+     [
+      "2026-05-31",
+      204.9
+     ],
+     [
+      "2026-06-07",
+      263.35
+     ],
+     [
+      "2026-06-14",
+      279.57
+     ],
+     [
+      "2026-06-21",
+      310.44
+     ],
+     [
+      "2026-06-28",
+      266.65
+     ],
+     [
+      "2026-07-05",
+      245.18
+     ],
+     [
+      "2026-07-12",
+      235.76
+     ],
+     [
+      "2026-07-19",
+      188.64
+     ],
+     [
+      "2026-07-26",
+      194.19
+     ],
+     [
+      "2026-08-02",
+      187.52
+     ],
+     [
+      "2026-08-09",
+      218.67
+     ],
+     [
+      "2026-08-16",
+      221.97
+     ],
+     [
+      "2026-08-23",
+      236.99
+     ],
+     [
+      "2026-08-30",
+      216.57
+     ],
+     [
+      "2026-09-06",
+      223.5
+     ],
+     [
+      "2026-09-13",
+      236.05
+     ],
+     [
+      "2026-09-20",
+      244.2
+     ],
+     [
+      "2026-09-27",
+      261.88
+     ],
+     [
+      "2026-10-04",
+      272.23
+     ],
+     [
+      "2026-10-11",
+      275.28
+     ],
+     [
+      "2026-10-18",
+      227.83
+     ],
+     [
+      "2026-10-25",
+      228.51
+     ],
+     [
+      "2026-11-01",
+      196.4
+     ],
+     [
+      "2026-11-08",
+      141.2
+     ],
+     [
+      "2026-11-15",
+      156.76
+     ],
+     [
+      "2026-11-22",
+      122.28
+     ],
+     [
+      "2026-11-29",
+      140.54
+     ],
+     [
+      "2026-12-06",
+      151.91
+     ]
+    ],
+    "formulas": [
+     {
+      "k": "trend200",
+      "ok": false,
+      "t": "200일선 아래 (-21%)",
+      "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
+     },
+     {
+      "k": "overheat",
+      "ok": true,
+      "t": "이미 많이 오른 자리 아님",
+      "why": "주식 5만 건(2015~2026): 50일선 +8%↑ & RSI 65↑ 자리는 평균 +0.07R로 최하위"
+     },
+     {
+      "k": "calm",
+      "ok": false,
+      "t": "덜 오른 자리(50일선 0~5% 위·RSI≤65·MACD↑) 아님",
+      "why": "같은 5만 건: 세 조건을 모두 갖춘 자리 +0.19R vs 나머지 +0.14R, 앞·뒤 기간 모두 같음"
+     },
+     {
+      "k": "mom",
+      "ok": true,
+      "t": "12-1 모멘텀 +60%",
+      "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
+     }
+    ],
+    "fin": {
+     "q": [
+      {
+       "q": "2025-07-31",
+       "rev": 2006100000.0,
+       "gp": 1010600000.0,
+       "op": 298800000.0,
+       "ni": 194800000.0,
+       "rnd": 519000000.0,
+       "ocf": 461600000.0,
+       "capex": -48600000.0,
+       "fcf": 413000000.0,
+       "sbc": 153600000.0,
+       "cash": 1224400000.0,
+       "debt": 4776300000.0,
+       "sh": 862100000.0,
+       "gm": 0.5037635212601566,
+       "om": 0.14894571556751907,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
+       "q": "2025-10-31",
+       "rev": 2074500000.0,
+       "gp": 1069800000.0,
+       "op": 367400000.0,
+       "ni": 1901300000.0,
+       "rnd": 512500000.0,
+       "ocf": 582300000.0,
+       "capex": -74700000.0,
+       "fcf": 507600000.0,
+       "sbc": 152100000.0,
+       "cash": 2714500000.0,
+       "debt": 4777500000.0,
+       "sh": 848600000.0,
+       "gm": 0.5156905278380333,
+       "om": 0.17710291636538925,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
+       "q": "2026-01-31",
+       "rev": 2218700000.0,
+       "gp": 1147900000.0,
+       "op": 413900000.0,
+       "ni": 396100000.0,
+       "rnd": 536000000.0,
+       "ocf": 373700000.0,
+       "capex": -115400000.0,
+       "fcf": 258300000.0,
+       "sbc": 143000000.0,
+       "cash": 2638800000.0,
+       "debt": 4790300000.0,
+       "sh": 847259927.0,
+       "gm": 0.5173750394375084,
+       "om": 0.18655068283228918,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
+       "q": "2026-04-30",
+       "rev": 2417800000.0,
+       "gp": 1260800000.0,
+       "op": 350100000.0,
+       "ni": 34500000.0,
+       "rnd": 652300000.0,
+       "ocf": 638800000.0,
+       "capex": -156200000.0,
+       "fcf": 482600000.0,
+       "sbc": 207600000.0,
+       "cash": 3843600000.0,
+       "debt": 5277200000.0,
+       "sh": 875553173.0,
+       "gm": 0.5214657953511457,
+       "om": 0.14480105881379768,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
+       "q": "2026-07-31",
+       "rev": 2739300000.0,
+       "gp": 1455600000.0,
+       "op": 456900000.0,
+       "ni": 308000000.0,
+       "rnd": 741100000.0,
+       "ocf": 605500000.0,
+       "capex": -131200000.0,
+       "fcf": 474300000.0,
+       "sbc": 326200000.0,
+       "cash": 3932800000.0,
+       "debt": 5286100000.0,
+       "sh": 898578000.0,
+       "gm": 0.5313766290658197,
+       "om": 0.16679443653488119,
+       "yoy": 0.3654852699267235,
+       "sh_yoy": 0.042312956733557616
+      }
+     ],
+     "ttm_rev": 9450300000.0,
+     "ttm_fcf": 1722800000.0,
+     "burn_q": null,
+     "runway_q": null
+    },
+    "street": {
+     "target": 256.04712,
+     "n": 38,
+     "rec": "strong_buy",
+     "short": 0.0436,
+     "ev": 134781665280,
+     "emp": 7480,
+     "insider": 0.00495,
+     "inst": 0.80867994,
+     "next_rev": 3152214940,
+     "next_eps": 1.10098,
+     "earn": "2027-03-05"
+    },
+    "ev": {
+     "G": 1.2000000000000002,
+     "L": -0.5,
+     "pG": 0.45,
+     "value": 0.2650000000000001,
+     "ratio": 2.4000000000000004,
+     "be": 0.2941176470588235,
+     "ideal": false
+    }
    }
   },
   {
@@ -1222,7 +1718,7 @@
      "추정"
     ],
     "val": [
-     "시총 약 $7,020억, 선행 PER 약 24배, 고점 대비 약 −35%",
+     "12/4 종가 $451.1(하루 −8.0%), 시총 약 $7,470억, 1년 고점 대비 −31%. 선행 PER 약 24배(11/21 기준)",
      "사실"
     ]
    },
@@ -1636,7 +2132,7 @@
      "inst": 0.75338995,
      "next_rev": 17056738549,
      "next_eps": 2.93078,
-     "earn": "2027-02-02"
+     "earn": "2027-02-03"
     },
     "ev": {
      "G": 1.2000000000000002,
@@ -1698,7 +2194,7 @@
      "사실"
     ],
     "val": [
-     "시총 약 $1.65조, 선행 PER 약 14배, 고점 대비 약 −34%",
+     "12/4 종가 $358.4, 시총 약 $1.86조, 1년 고점 대비 −26%. 선행 PER 약 14배(11/21 기준)",
      "사실"
     ]
    },
@@ -2174,7 +2670,7 @@
      "사실"
     ],
     "val": [
-     "시총 약 $4,880억, 선행 PER 약 20배, 고점 대비 약 −36%",
+     "12/4 종가 $1,323, 시총 약 $5,100억, 1년 고점 대비 −33%. 선행 PER 약 20배(11/21 기준)",
      "사실"
     ]
    },
@@ -2227,7 +2723,7 @@
     "rsi": 40.8,
     "hi52": 1984.25,
     "lo52": 1009.24,
-    "mom121": 0.319524231557923,
+    "mom121": 0.3195240895128877,
     "wk": [
      [
       "2025-11-23",
@@ -2652,7 +3148,7 @@
      "추정"
     ],
     "val": [
-     "시총 약 $6,730억, 선행 PER 약 3배, 고점 $1,214 대비 −51%. 다음 실적 12/17",
+     "12/4 종가 $727.1, 시총 약 $8,250억, 1년 고점 $1,213 대비 −40%. 선행 PER 한 자릿수 초반. 다음 실적 12/17",
      "사실"
     ]
    },
@@ -2665,9 +3161,9 @@
      "mult": 2.0
     },
     "base": {
-     "assume": "2027 하반기 가격 하락, 이익 30~50% 감소",
-     "evidence": "TrendForce NAND 전망",
-     "why_weak": "시장이 '정점 이익'으로 봄 — PER 3배",
+     "assume": "2027 하반기 DRAM 가격 정체, 낸드 하락으로 이익 20~40% 감소",
+     "evidence": "TrendForce: DRAM 2027 공급 부족·하반기 상승 멈춤, 낸드 1분기 하락",
+     "why_weak": "시장이 '정점 이익'으로 봄",
      "mult": 1.0
     },
     "worst": {
@@ -3067,7 +3563,7 @@
      "inst": 0.70499,
      "next_rev": 61685378370,
      "next_eps": 38.19019,
-     "earn": "2026-12-17"
+     "earn": "2026-12-18"
     },
     "ev": {
      "G": 1.0,
@@ -3129,7 +3625,7 @@
      "추정"
     ],
     "val": [
-     "시총 약 $900억, 선행 PER 약 2배. 11/20 하루 −15%, 8:1 액면분할(11/20 거래부터)",
+     "12/4 종가 $102.5(8:1 분할 후), 시총 약 $1,170억, 1년 고점 대비 −65%. 선행 PER 한 자릿수 초반 (추정)",
      "사실"
     ]
    },
@@ -3142,10 +3638,10 @@
      "mult": 2.3
     },
     "base": {
-     "assume": "2027 중반 가격 하락, 이익 절반",
-     "evidence": "TrendForce 1분기 하락 전망",
-     "why_weak": "시장은 정점 이익으로 봄",
-     "mult": 1.0
+     "assume": "2027년 1분기부터 가격 하락, 이익 절반",
+     "evidence": "TrendForce: 1분기 계약가 −0~5%, 중국 클라우드 2027 주문 축소, 낸드 공급 +25~30%",
+     "why_weak": "낸드 순수 회사라 하락 전망이 직접 타격",
+     "mult": 0.95
     },
     "worst": {
      "assume": "2022형 가격 붕괴",
@@ -3545,7 +4041,7 @@
      "inst": 0.76922995,
      "next_rev": 12486089980,
      "next_eps": 7.14367,
-     "earn": "2027-02-10"
+     "earn": "2027-02-11"
     },
     "ev": {
      "G": 1.2999999999999998,
@@ -3577,7 +4073,7 @@
       "사실"
      ],
      [
-      "반대편: TrendForce는 낸드 계약 가격이 2027년 1분기부터 하락한다고 전망. 총마진 85%는 역사상 비정상적으로 높은 수준이라 평균 회귀 위험이 큼",
+      "반대편: TrendForce(11/19)는 낸드 계약가가 4분기 +8~13%(하향 조정) 뒤 2027년 1분기 −0~5%로 꺾인다고 전망. 11/25에는 중국 클라우드의 2027 기업용 SSD 주문 축소를 이유로 낸드 매출 전망도 낮춤(2027 공급 +25~30%로 공급 과잉). 총마진 85%는 평균 회귀 위험이 큼",
       "사실"
      ]
     ],
@@ -3585,7 +4081,7 @@
      [
       "가격 사이클",
       "회사: 2027 업계 비트 수요 +40%, 가격은 '연중 완만한 상승'",
-      "TrendForce: 2027년 1분기 계약가 하락 전환. 과거 정점 뒤 주가 −50% 이상",
+      "TrendForce: 1분기 계약가 −0~5%, 현물가 −20% 이상, 중국 클라우드 주문 축소. DRAM은 2027 공급 부족이지만 낸드는 공급 과잉 전환",
       "FQ2(1월 말 발표) 가격 기여·FQ3 가이던스가 판정"
      ],
      [
@@ -3603,7 +4099,7 @@
     ],
     "hook": [
      "샌디스크는 1년 사이 분기 매출이 $23억에서 $110억으로, 총마진이 30%에서 85%로 바뀌었습니다. 메모리 역사에서도 드문 속도의 이익 폭증입니다.",
-     "그런데 주가는 액면분할 직후인 11/20 하루 −15%를 기록했고, 시장이 매기는 선행 PER은 약 2배입니다. 시장은 '이 이익이 유지될 리 없다'고 보는 셈입니다.",
+     "그런데 주가는 액면분할 직후인 11/20 하루 −15%를 기록했고 12/4 종가 $102.5로 1년 고점 대비 −65%입니다. 시장은 '이 이익이 유지될 리 없다'고 보는 셈이고, TrendForce의 낸드 가격 하락 전망(11/19·11/25)이 그 근거가 됐습니다.",
      "이 분석표의 질문은 하나입니다 — 이번 사이클은 데이터센터 비중 확대와 장기 계약 때문에 과거와 다르게 끝날 수 있는가, 아니면 과거처럼 가격 하락과 함께 이익이 무너지는가."
     ],
     "tech": [
@@ -3683,14 +4179,19 @@
     ],
     "catalysts": [
      [
+      "12/9",
+      "브로드컴 4분기 실적",
+      "AI 데이터센터 투자 속도 — 스토리지 수요의 선행 지표"
+     ],
+     [
       "12/17",
       "마이크론 FQ1 실적",
-      "메모리 가격·마진 방향의 첫 지표 (마이크론 가이던스 $615억)"
+      "메모리 가격·마진 방향의 첫 지표 (마이크론 가이던스 $615억, 낸드 코멘트 주목)"
      ],
      [
       "12월~1월",
       "2027년 1분기 낸드 계약가 협상",
-      "TrendForce 하락 전망이 맞는지"
+      "TrendForce 전망(−0~5%)보다 나쁜지·좋은지"
      ],
      [
       "2027-01 하순 무렵(추정)",
@@ -3738,9 +4239,15 @@
     "risks": [
      [
       "낸드 계약가 하락 전환",
-      "중~높음",
+      "높음 (TrendForce 기본 전망)",
       "매우 큼",
       "TrendForce·업계 계약가, 마이크론 12/17 실적"
+     ],
+     [
+      "중국 클라우드 주문 축소",
+      "중~높음 (11/25 보도)",
+      "큼",
+      "기업용 SSD 주문·현물가"
      ],
      [
       "업계 설비 투자 경쟁 재개",
@@ -3791,7 +4298,7 @@
     "unknowns": [
      "NBM 계약의 가격 조정 조항",
      "키옥시아 합작 공장의 증설 계획",
-     "TrendForce 하락 전망의 폭",
+     "중국 클라우드 주문 축소가 샌디스크 고객에 미치는 정도(하이퍼스케일러 3곳은 미국)",
      "엔터프라이즈 SSD 점유율 수치(회사가 공개하지 않음)"
     ],
     "concl": [
@@ -3804,12 +4311,18 @@
  "excluded": [
   [
    "SK하이닉스·삼성전자",
-   "HBM·DRAM 핵심 공급사지만 미국 주식 투자 범위 밖 + 이번에 최신 실적 미확인 — 다음 갱신 때 검증",
+   "HBM·DRAM 핵심 공급사지만 미국 주식 투자 범위 밖 + 이번에 최신 실적 미확인",
    "모름",
    "https://247wallst.com/investing/2026/11/20/micron-stock-plunges-13-as-barrons-calls-memory-stocks-agonizingly-cheap-western-digital-sandisk-and-seagate-sink-in-ai-chip-selloff/"
   ],
   [
-   "아스테라랩스(ALAB)·크레도(CRDO)·마벨(MRVL)·모놀리식파워(MPWR)",
+   "루멘텀(LITE)",
+   "마벨의 인수 대상 — 인수 조건이 정리되면 마벨 쪽에서 다룸",
+   "추정",
+   "https://finviz.com/news/429000/marvell-shares-fall-7-as-lumentum-acquisition-concerns-overshadow-record-revenue-and-improved-outlook"
+  ],
+  [
+   "아스테라랩스(ALAB)·크레도(CRDO)·모놀리식파워(MPWR)",
    "인터커넥트·전력 칩(L7) — 이번에 최신 실적을 확인 못 해 제외",
    "모름",
    ""
@@ -3821,10 +4334,10 @@
    ""
   ],
   [
-   "인텔·퀄컴·ARM",
-   "AI 가속기 병목과 거리가 있거나 최신 실적 미확인",
+   "인텔·퀄컴·ARM·세레브라스",
+   "AI 가속기 병목과 거리가 있거나 최신 실적 미확인 (12/4 ARM −10%, 세레브라스 −18%만 확인)",
    "모름",
-   ""
+   "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
   ],
   [
    "웨스턴디지털·씨게이트",
@@ -3838,18 +4351,25 @@
    "핵심 후보(병목 직접)",
    [
     "TSM",
-    "AVGO",
+    "AVGO"
+   ],
+   "첨단 공정·맞춤형 칩. 브로드컴은 12/9 실적이 확인 지점"
+  ],
+  [
+   "관찰 — 거버넌스 조사 결과가 조건",
+   [
     "NVDA"
    ],
-   "첨단 공정·맞춤형 칩·GPU. 엔비디아는 리더십·조사 결과가 조건"
+   "병목 한가운데지만 내부 통제 취약점·SEC·수출 통제 조사 — 결과 전까지 핵심 후보에서 내림"
   ],
   [
    "관찰 — 조건 확인 후 분할",
    [
     "AMD",
-    "ASML"
+    "ASML",
+    "MRVL"
    ],
-   "성장은 확인, 몸값(AMD) 또는 중국 공백(ASML)이 변수"
+   "성장은 확인, 몸값(AMD)·중국 공백(ASML)·루멘텀 인수(MRVL)가 변수"
   ],
   [
    "병목 노출 — 사이클 위치가 관건",
@@ -3857,27 +4377,37 @@
     "MU",
     "SNDK"
    ],
-   "PER 2~3배는 '정점 이익' 가격. 다음 가격 지표(12/17 마이크론, 1분기 계약가)가 판정"
+   "DRAM은 2027 공급 부족 전망, 낸드는 1분기 가격 하락 전망 — 12/17 마이크론 실적이 첫 판정"
   ]
  ],
  "sources": [
+  "https://247wallst.com/cards/marvell-technology-q3-2027-earnings-mrvl-01m8ss1pn82m1rfr39r7bnsxjy",
   "https://247wallst.com/investing/2026/11/20/micron-stock-plunges-13-as-barrons-calls-memory-stocks-agonizingly-cheap-western-digital-sandisk-and-seagate-sink-in-ai-chip-selloff/",
+  "https://247wallst.com/investing/2026/11/27/the-feds-preferred-inflation-gauge-just-hit-a-level-not-seen-since-2023-and-its-bad-news-for-wall-street/",
   "https://finance.yahoo.com/news/asmls-third-quarter-bookings-above-051227435.html",
   "https://finviz.com/news/397277/micron-technology-inc-reports-record-fiscal-fourth-quarter-and-full-year-2026-results",
   "https://finviz.com/news/412099/sandisk-reports-fiscal-first-quarter-2027-financial-results",
+  "https://finviz.com/news/429000/marvell-shares-fall-7-as-lumentum-acquisition-concerns-overshadow-record-revenue-and-improved-outlook",
+  "https://fourweekmba.com/ai-trendforce-nand-prices-turn-down-in-q1-after-an-8-13-rise/",
+  "https://futurumgroup.com/?p=99488",
   "https://futurumgroup.com/insights/tsmc-q3-fy-2026-earnings-beat-and-raise-on-ai-and-hpc-demand/",
+  "https://iconnect007.com/article/152528/chinese-csp-demand-cuts-slow-memory-revenue-growth-outlook-for-2027/152525/aep",
   "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
   "https://seekingalpha.com/pr/20684919",
   "https://singjupost.com/sandisk-sndk-q1-fiscal-year-2027-earnings-call-transcript/",
+  "https://stockmarketwatch.com/bonds/reports/december-2026",
+  "https://stocktitan.net/articles/stock-market-today-live-december-4-2026",
   "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p",
   "https://unite.ai/asml-warns-2027-2028-chip-tool-output-will-fall-short-of-ai-demand",
-  "https://vistapglobal.com/stock-market-today-november-19-2026-anthropic-ipo-pops-wall-street-loses-its-appetite-amd-ant-eprx-insm-jpm-ma-modd-panw-ser-sls-v-wmt/",
+  "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
+  "https://www.axios.com/2026/11/23/nvidia-board-jensen-huang-as-ceo",
+  "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/",
   "https://www.constellationr.com/insights/news/amd-q3-shines-data-center-revenue-nearly-doubles",
   "https://www.constellationr.com/insights/news/nvidia-ceo-huang-resigns-kress-becomes-interim-ceo-looming-questions-abound",
   "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
-  "https://www.mpamag.com/us/mortgage-industry/industry-trends/fed-rate-hike-odds-hit-100-as-waller-floats-bigger-december-move/596880",
   "https://www.nasdaq.com/articles/broadcom-q3-earnings-call-highlights"
  ],
+ "metrics_at": "2026-12-06T05:28+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
@@ -4060,7 +4590,19 @@
   "다년 계약": "multiyear procurement. 여러 해 물량을 한 번에 계약해 단가를 낮추는 방식. 중간에 취소하면 정부가 위약 비용을 냄",
   "배회 탄약": "loitering munition. 목표 상공을 돌다가 찾으면 그대로 돌진하는 자폭 드론형 무기(스위치블레이드 등)",
   "지향성 에너지": "레이저·고출력 마이크로파처럼 에너지 빔으로 드론·미사일을 무력화하는 무기. 한 발 비용이 매우 낮음",
-  "확정 잔고": "funded backlog. 예산이 실제로 배정된 수주 잔고 — 옵션·미배정 계약은 빠짐"
- },
- "metrics_at": "2026-12-05T16:21+00:00"
+  "확정 잔고": "funded backlog. 예산이 실제로 배정된 수주 잔고 — 옵션·미배정 계약은 빠짐",
+  "동일점": "동일 점포 매출(comparable sales). 1년 이상 연 매장만 비교한 매출 증가율 — 새 매장 효과를 뺀 실제 수요",
+  "순매출 유지율": "NRR. 1년 전 고객들이 올해 얼마나 더 쓰는지(이탈·감소 포함). 129% = 기존 고객 매출이 29% 늘었다는 뜻",
+  "사용량 과금": "좌석(사람 수)이 아니라 실제 쓴 연산·데이터·작업량만큼 돈을 받는 방식 — AI 에이전트 시대에 좌석 감소 위험을 피하는 구조",
+  "10-Q": "미국 상장사가 분기마다 SEC에 내는 정식 분기 보고서(감사인 검토). 실적 발표 보도자료보다 자세함",
+  "중대한 취약점": "material weakness. 내부 통제에 구멍이 있어 재무제표 중대 오류를 제때 막지 못할 '합리적 가능성'이 있다는 공식 판정 — 오류가 났다는 뜻은 아님",
+  "교환 비율": "주식 인수에서 피인수 회사 1주를 인수 회사 몇 주로 바꿔 주는지. 인수 회사 주가가 움직이면 실제 인수 가격도 같이 움직임",
+  "S-4": "주식으로 인수·합병할 때 새로 발행할 주식을 SEC에 등록하는 서류 — 거래 조건·위험이 자세히 나옴",
+  "DSP": "디지털 신호 처리 칩. 광 모듈 안에서 고속 신호를 복원·변환하는 핵심 칩(마벨·브로드컴 과점)",
+  "SSO": "single sign-on. 한 번 로그인으로 여러 앱을 쓰게 하는 신원 관리 기능",
+  "플렉스 크레딧": "세일즈포스가 에이전트포스 사용량만큼 차감하는 선불 크레딧 — 좌석이 아닌 사용량 과금",
+  "소버린 클라우드": "특정 국가 안에 데이터와 운영을 두도록 만든 클라우드 — 데이터 주권 규제 대응",
+  "IEEPA": "국제비상경제권한법. 이 법을 근거로 한 관세가 법원에서 다퉈져 환급이 생기면 유통사 이익에 일회성으로 잡힘",
+  "회원비": "회원제 유통(코스트코·샘스클럽)의 연회비 수입 — 원가가 거의 없어 이익 기여가 매출 비중보다 훨씬 큼"
+ }
 }

@@ -50,9 +50,14 @@
     ""
    ],
    [
-    "기준금리 3.75~4.00%. 10월 근원 PCE 전년비 3.3%(11/25 발표, 2023년 말 이후 최고) — 12/8~9 회의 0.25%p 인상 확률 약 99%, 1월 추가 인상 확률 약 67% (11/27)",
+    "기준금리 3.75~4.00%. 10월 근원 PCE 전년비 3.3%(11/25, 2023년 말 이후 최고). 12/8~9 회의 0.25%p 인상 확률 약 93%(12/4 예측시장) — 인상되면 4.00~4.25%",
     "사실",
-    "https://247wallst.com/investing/2026/11/27/the-feds-preferred-inflation-gauge-just-hit-a-level-not-seen-since-2023-and-its-bad-news-for-wall-street/"
+    "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
+   ],
+   [
+    "11월 고용 −6천 명(예상 +8만 안팎), 9~10월 합계 7.8만 명 하향 수정, 실업률 4.0% — 고용은 식는데 물가 때문에 인상이 유력한 조합",
+    "사실",
+    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
    ],
    [
     "10월 회의록: 거의 모든 위원이 추가 인상이 적절할 가능성이 높다고 봄",
@@ -60,9 +65,9 @@
     "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079"
    ],
    [
-    "10년 국채 4.94%(11/27, 10/5 고점 5.31%보다 낮지만 5% 근처). S&P500은 11/23~27 주간 +5.6% 반등했지만 여전히 200일선 아래",
+    "10년 국채 4.93%(11/30 종가) → 12/3 약 5.10% — 재정 적자·기간 프리미엄으로 장기 금리가 다시 5% 위. 30년 모기지 7.21%(12/3, 1년 전 6.19%). 다음: 12/10 CPI, 12/23 PCE",
     "사실",
-    "https://fattail.ai/fattail-retrospective-week-of-nov-23-27-2026/"
+    "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
    ]
   ],
   "liquidity": [
@@ -70,6 +75,11 @@
     "대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 작성자 Claude는 앤트로픽이 만든 AI — 이해관계 있음, 사실만 기록), 스페이스X 상장 등",
     "사실",
     "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p"
+   ],
+   [
+    "12/4 엔비디아 10-Q 지연·내부 통제 '중대한 취약점' 공시 → 나스닥100 −2.6%, 반도체 ETF −6.6%, 코어위브·네비우스 −11~−12%, 오라클 −9% — AI 거래 심리가 여전히 취약",
+    "사실",
+    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
    ],
    [
     "금리 인상기 — 이익이 먼 성장주일수록 더 크게 할인되는 국면",
@@ -271,7 +281,7 @@
     "rsi": 56.8,
     "hi52": 784.99,
     "lo52": 412.96,
-    "mom121": 0.27383352278009077,
+    "mom121": 0.273833608093659,
     "wk": [
      [
       "2025-11-23",
@@ -749,7 +759,7 @@
     "rsi": 58.5,
     "hi52": 380.64,
     "lo52": 272.5,
-    "mom121": 0.14812272983341224,
+    "mom121": 0.14812260772737962,
     "wk": [
      [
       "2025-11-23",
@@ -2066,7 +2076,7 @@
      "emp": 84000,
      "insider": 0.0017200001,
      "inst": 0.94211996,
-     "next_rev": 6513639120,
+     "next_rev": 6513664120,
      "next_eps": 1.21214,
      "earn": "2027-02-03"
     },
@@ -2183,7 +2193,7 @@
     "rsi": 55.2,
     "hi52": 170.2,
     "lo52": 121.95,
-    "mom121": 0.27784883226981205,
+    "mom121": 0.27784897897936167,
     "wk": [
      [
       "2025-11-23",
@@ -2435,25 +2445,6 @@
     "fin": {
      "q": [
       {
-       "q": "2025-06-30",
-       "rev": 4553000000.0,
-       "gp": 2393000000.0,
-       "op": 908000000.0,
-       "ni": 586000000.0,
-       "rnd": null,
-       "ocf": 1070000000.0,
-       "capex": -93000000.0,
-       "fcf": 977000000.0,
-       "sbc": 71000000.0,
-       "cash": 2219000000.0,
-       "debt": 14869000000.0,
-       "sh": 562800000.0,
-       "gm": 0.5255875247089831,
-       "om": 0.19942894794640897,
-       "yoy": null,
-       "sh_yoy": null
-      },
-      {
        "q": "2025-09-30",
        "rev": 4855000000.0,
        "gp": 2519000000.0,
@@ -2511,6 +2502,25 @@
        "sh_yoy": null
       },
       {
+       "q": "2026-06-30",
+       "rev": 4873000000.0,
+       "gp": 2655000000.0,
+       "op": 1108000000.0,
+       "ni": 718000000.0,
+       "rnd": null,
+       "ocf": 1424000000.0,
+       "capex": -102000000.0,
+       "fcf": 1322000000.0,
+       "sbc": 68000000.0,
+       "cash": 2180000000.0,
+       "debt": 13255000000.0,
+       "sh": 557800000.0,
+       "gm": 0.5448389082700595,
+       "om": 0.2273753334701416,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
        "q": "2026-09-30",
        "rev": 5201000000.0,
        "gp": 2740000000.0,
@@ -2530,8 +2540,8 @@
        "sh_yoy": -0.009772565742715011
       }
      ],
-     "ttm_rev": 18964000000.0,
-     "ttm_fcf": 3055000000.0,
+     "ttm_rev": 18982000000.0,
+     "ttm_fcf": 3535000000.0,
      "burn_q": null,
      "runway_q": null
     },
@@ -2616,23 +2626,26 @@
   "https://ca.finance.yahoo.com/quote/EMR",
   "https://ca.finance.yahoo.com/quote/JCI",
   "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-johnson-controls-tops-q4-2026-estimates-as-stock-rises-93CH-4906107",
-  "https://fattail.ai/fattail-retrospective-week-of-nov-23-27-2026/",
   "https://finviz.com/news/415658/emerson-falls-short-of-the-whisper-but-14-order-growth-and-a-725-outlook-strengthen-the-fiscal-2027-case",
   "https://investors.quantaservices.com/",
+  "https://stockmarketwatch.com/bonds/reports/december-2026",
+  "https://stocktitan.net/articles/stock-market-today-live-december-4-2026",
   "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p",
+  "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
   "https://www.fxstreet.com/news/deere-q4-earnings-miss-estimates-on-large-agriculture-weakness-202611260740",
   "https://www.geaerospace.com/news/press-releases",
   "https://www.geaerospace.com/news/press-releases/ge-aerospace-announces-third-quarter-2026-results",
   "https://www.geaerospace.com/news/press-releases/ge-aerospace-defense-systems-leadership-transition",
   "https://www.investing.com/news/transcripts/earnings-call-transcript-deere-q4-2026-revenue-beats-as-eps-misses-forecast-93CH-5051213",
   "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
+  "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://www.sec.gov/Archives/edgar/data/0000032604/000003260426000049/a2026q4release_ex991.htm",
   "https://www.sec.gov/Archives/edgar/data/0000315189/000110465926131741/de-ex99d1.htm",
   "https://www.sec.gov/Archives/edgar/data/0000833444/000083344426000101/q4exh991xq4fy26earningsrel.htm",
   "https://www.sec.gov/Archives/edgar/data/0001067701/000106770126000036/uri-9302026xex991.htm",
   "https://www.zacks.com/stock/news/3018963/pwr-q3-earnings-beat-on-electric-strength-2026-view-raised-stock-up"
  ],
- "metrics_at": "2026-12-05T16:21+00:00",
+ "metrics_at": "2026-12-06T05:29+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
@@ -2815,6 +2828,19 @@
   "다년 계약": "multiyear procurement. 여러 해 물량을 한 번에 계약해 단가를 낮추는 방식. 중간에 취소하면 정부가 위약 비용을 냄",
   "배회 탄약": "loitering munition. 목표 상공을 돌다가 찾으면 그대로 돌진하는 자폭 드론형 무기(스위치블레이드 등)",
   "지향성 에너지": "레이저·고출력 마이크로파처럼 에너지 빔으로 드론·미사일을 무력화하는 무기. 한 발 비용이 매우 낮음",
-  "확정 잔고": "funded backlog. 예산이 실제로 배정된 수주 잔고 — 옵션·미배정 계약은 빠짐"
+  "확정 잔고": "funded backlog. 예산이 실제로 배정된 수주 잔고 — 옵션·미배정 계약은 빠짐",
+  "동일점": "동일 점포 매출(comparable sales). 1년 이상 연 매장만 비교한 매출 증가율 — 새 매장 효과를 뺀 실제 수요",
+  "순매출 유지율": "NRR. 1년 전 고객들이 올해 얼마나 더 쓰는지(이탈·감소 포함). 129% = 기존 고객 매출이 29% 늘었다는 뜻",
+  "사용량 과금": "좌석(사람 수)이 아니라 실제 쓴 연산·데이터·작업량만큼 돈을 받는 방식 — AI 에이전트 시대에 좌석 감소 위험을 피하는 구조",
+  "10-Q": "미국 상장사가 분기마다 SEC에 내는 정식 분기 보고서(감사인 검토). 실적 발표 보도자료보다 자세함",
+  "중대한 취약점": "material weakness. 내부 통제에 구멍이 있어 재무제표 중대 오류를 제때 막지 못할 '합리적 가능성'이 있다는 공식 판정 — 오류가 났다는 뜻은 아님",
+  "교환 비율": "주식 인수에서 피인수 회사 1주를 인수 회사 몇 주로 바꿔 주는지. 인수 회사 주가가 움직이면 실제 인수 가격도 같이 움직임",
+  "S-4": "주식으로 인수·합병할 때 새로 발행할 주식을 SEC에 등록하는 서류 — 거래 조건·위험이 자세히 나옴",
+  "DSP": "디지털 신호 처리 칩. 광 모듈 안에서 고속 신호를 복원·변환하는 핵심 칩(마벨·브로드컴 과점)",
+  "SSO": "single sign-on. 한 번 로그인으로 여러 앱을 쓰게 하는 신원 관리 기능",
+  "플렉스 크레딧": "세일즈포스가 에이전트포스 사용량만큼 차감하는 선불 크레딧 — 좌석이 아닌 사용량 과금",
+  "소버린 클라우드": "특정 국가 안에 데이터와 운영을 두도록 만든 클라우드 — 데이터 주권 규제 대응",
+  "IEEPA": "국제비상경제권한법. 이 법을 근거로 한 관세가 법원에서 다퉈져 환급이 생기면 유통사 이익에 일회성으로 잡힘",
+  "회원비": "회원제 유통(코스트코·샘스클럽)의 연회비 수입 — 원가가 거의 없어 이익 기여가 매출 비중보다 훨씬 큼"
  }
 }
