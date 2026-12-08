@@ -1209,7 +1209,7 @@
     "rsi": 51.5,
     "hi52": 92.23,
     "lo52": 71.93,
-    "mom121": 0.19671521750977106,
+    "mom121": 0.19671509492581385,
     "wk": [
      [
       "2025-11-30",
@@ -1569,7 +1569,7 @@
      "ev": 175768387584,
      "emp": 156000,
      "insider": 0.00201,
-     "inst": 0.90523005,
+     "inst": 0.90521,
      "next_rev": 44878912510,
      "next_eps": 2.49398,
      "earn": "2027-01-27"
@@ -1649,7 +1649,7 @@
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://www.pv-tech.org/nextera-q3-2026-earnings-rise-9-7-shareholders-approve-dominion-merger/"
  ],
- "metrics_at": "2026-12-08T07:20+00:00",
+ "metrics_at": "2026-12-08T08:09+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
