@@ -1438,7 +1438,7 @@
     "rsi": 66.1,
     "hi52": 324.64,
     "lo52": 202.9,
-    "mom121": -0.1813243823332481,
+    "mom121": -0.18132446567755434,
     "wk": [
      [
       "2025-11-30",
@@ -4610,8 +4610,8 @@
      "short": 0.060100004,
      "ev": 49987039232,
      "emp": 51478,
-     "insider": 0.04425,
-     "inst": 0.88348,
+     "insider": 0.0442,
+     "inst": 0.88391995,
      "next_rev": 2644924470,
      "next_eps": 2.40301,
      "earn": "2027-02-03"
@@ -4994,7 +4994,7 @@
      "ev": 621593690112,
      "emp": null,
      "insider": 0.028299998,
-     "inst": 0.38629,
+     "inst": 0.3863,
      "next_rev": 59688000000,
      "next_eps": null,
      "earn": "2027-02-04"
@@ -5949,7 +5949,7 @@
      "ev": 3095169335296,
      "emp": 42000,
      "insider": 0.040359996,
-     "inst": 0.71608,
+     "inst": 0.71612,
      "next_rev": 130267793180,
      "next_eps": 2.86984,
      "earn": "2027-02-24"
@@ -6100,7 +6100,7 @@
   "https://www.stocktitan.net/articles/stock-market-today-live-november-18-2026",
   "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-ushers-in-the-next-frontier-of-quantum-innovation/"
  ],
- "metrics_at": "2026-12-08T08:10+00:00",
+ "metrics_at": "2026-12-08T12:23+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

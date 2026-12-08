@@ -610,8 +610,8 @@
      "short": 0.0126,
      "ev": 803444686848,
      "emp": 34800,
-     "insider": 0.00123,
-     "inst": 0.89703006,
+     "insider": 0.00121,
+     "inst": 0.89705,
      "next_rev": 12196693020,
      "next_eps": 3.62522,
      "earn": "2027-01-26"
@@ -1080,16 +1080,16 @@
      "runway_q": null
     },
     "street": {
-     "target": 182.21278,
-     "n": 36,
+     "target": 184.04742,
+     "n": 35,
      "rec": "buy",
      "short": 0.111099996,
      "ev": 24157237248,
      "emp": 4951,
      "insider": 0.01334,
-     "inst": 0.66566,
+     "inst": 0.66567004,
      "next_rev": 1283470890,
-     "next_eps": -0.079,
+     "next_eps": -0.08805,
      "earn": "2027-02-11"
     },
     "ev": {
@@ -1194,9 +1194,9 @@
     "px": 65.07,
     "cur": "USD",
     "day": "2026-12-07",
-    "mcap": 27701143552,
+    "mcap": 27985588224,
     "adv": 2543244805,
-    "ps": 55.952522,
+    "ps": 56.52706,
     "rev": 495083008,
     "rev_g": -0.025,
     "ma50": 124.42,
@@ -1564,7 +1564,7 @@
      "ev": 41409179648,
      "emp": 1513,
      "insider": 0.00207,
-     "inst": 0.58382,
+     "inst": 0.62656,
      "next_rev": 128286210,
      "next_eps": -0.94,
      "earn": "2027-02-04"
@@ -1638,7 +1638,7 @@
   "https://www.newsbytesapp.com/news/business/coinbase-q3-2026-net-income-rises-66-to-719-million/tldr",
   "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
  ],
- "metrics_at": "2026-12-08T08:09+00:00",
+ "metrics_at": "2026-12-08T12:23+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
