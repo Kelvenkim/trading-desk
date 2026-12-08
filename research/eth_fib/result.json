@@ -1,0 +1,295 @@
+{
+ "ETHUSDT 4h": {
+  "n": 44,
+  "win": 48,
+  "avg": 2.35,
+  "total": 105.9,
+  "mdd": -45.5,
+  "avg_no_top5": 1.76,
+  "long": 23,
+  "short": 21,
+  "random_avg": 0.04,
+  "beat_random_pct": 98,
+  "last_2m": {
+   "n": 1,
+   "win": 100,
+   "avg": 14.9,
+   "total": 14.9,
+   "mdd": 0.0,
+   "avg_no_top5": 14.9,
+   "long": 0,
+   "short": 1
+  },
+  "from": "2023-12-04"
+ },
+ "ETH_4h_trades": [
+  {
+   "t": "2025-12-11 04:00:00",
+   "side": 1,
+   "ret": -0.091,
+   "bars": 28,
+   "open": false
+  },
+  {
+   "t": "2025-12-20 16:00:00",
+   "side": 1,
+   "ret": -0.091,
+   "bars": 243,
+   "open": false
+  },
+  {
+   "t": "2026-02-10 12:00:00",
+   "side": -1,
+   "ret": -0.091,
+   "bars": 134,
+   "open": false
+  },
+  {
+   "t": "2026-03-07 04:00:00",
+   "side": -1,
+   "ret": -0.091,
+   "bars": 39,
+   "open": false
+  },
+  {
+   "t": "2026-03-14 00:00:00",
+   "side": 1,
+   "ret": 0.149,
+   "bars": 190,
+   "open": false
+  },
+  {
+   "t": "2026-04-19 20:00:00",
+   "side": -1,
+   "ret": 0.149,
+   "bars": 263,
+   "open": false
+  },
+  {
+   "t": "2026-06-12 12:00:00",
+   "side": 1,
+   "ret": -0.091,
+   "bars": 82,
+   "open": false
+  },
+  {
+   "t": "2026-07-01 20:00:00",
+   "side": 1,
+   "ret": 0.149,
+   "bars": 77,
+   "open": false
+  },
+  {
+   "t": "2026-07-19 12:00:00",
+   "side": 1,
+   "ret": 0.149,
+   "bars": 189,
+   "open": false
+  },
+  {
+   "t": "2026-08-29 16:00:00",
+   "side": -1,
+   "ret": -0.091,
+   "bars": 78,
+   "open": false
+  },
+  {
+   "t": "2026-09-12 00:00:00",
+   "side": 1,
+   "ret": -0.091,
+   "bars": 256,
+   "open": false
+  },
+  {
+   "t": "2026-11-24 20:00:00",
+   "side": -1,
+   "ret": 0.149,
+   "bars": 61,
+   "open": false
+  }
+ ],
+ "ETHUSDT 1h": {
+  "n": 48,
+  "win": 38,
+  "avg": -0.35,
+  "total": -37.7,
+  "mdd": -58.3,
+  "avg_no_top5": -1.01,
+  "long": 18,
+  "short": 30,
+  "random_avg": -0.22,
+  "beat_random_pct": 50,
+  "last_2m": {
+   "n": 4,
+   "win": 100,
+   "avg": 11.89,
+   "total": 56.0,
+   "mdd": 0.0,
+   "avg_no_top5": 11.89,
+   "long": 1,
+   "short": 3
+  },
+  "from": "2024-12-08"
+ },
+ "ETHUSDT 1d": {
+  "n": 44,
+  "win": 43,
+  "avg": 1.26,
+  "total": 28.9,
+  "mdd": -49.2,
+  "avg_no_top5": 0.61,
+  "long": 18,
+  "short": 26,
+  "random_avg": -0.08,
+  "beat_random_pct": 83,
+  "last_2m": {
+   "n": 1,
+   "win": 100,
+   "avg": 14.9,
+   "total": 14.9,
+   "mdd": 0.0,
+   "avg_no_top5": 14.9,
+   "long": 0,
+   "short": 1
+  },
+  "from": "2020-11-30"
+ },
+ "BTCUSDT 4h": {
+  "n": 32,
+  "win": 38,
+  "avg": -0.1,
+  "total": -21.5,
+  "mdd": -58.3,
+  "avg_no_top5": -0.58,
+  "long": 13,
+  "short": 19,
+  "random_avg": -0.26,
+  "beat_random_pct": 53,
+  "last_2m": {
+   "n": 1,
+   "win": 100,
+   "avg": 14.9,
+   "total": 14.9,
+   "mdd": 0.0,
+   "avg_no_top5": 14.9,
+   "long": 0,
+   "short": 1
+  },
+  "from": "2023-12-04"
+ },
+ "BTCUSDT 1h": {
+  "n": 21,
+  "win": 57,
+  "avg": 4.08,
+  "total": 102.3,
+  "mdd": -17.4,
+  "avg_no_top5": 3.54,
+  "long": 12,
+  "short": 9,
+  "random_avg": -0.14,
+  "beat_random_pct": 98,
+  "last_2m": {
+   "n": 3,
+   "win": 67,
+   "avg": 3.14,
+   "total": 8.2,
+   "mdd": 0.0,
+   "avg_no_top5": 3.14,
+   "long": 2,
+   "short": 1
+  },
+  "from": "2024-12-08"
+ },
+ "BTCUSDT 1d": {
+  "n": 32,
+  "win": 41,
+  "avg": 0.65,
+  "total": -0.7,
+  "mdd": -41.6,
+  "avg_no_top5": 0.19,
+  "long": 12,
+  "short": 20,
+  "random_avg": -0.43,
+  "beat_random_pct": 76,
+  "last_2m": {
+   "n": 1,
+   "win": 100,
+   "avg": 14.9,
+   "total": 14.9,
+   "mdd": 0.0,
+   "avg_no_top5": 14.9,
+   "long": 0,
+   "short": 1
+  },
+  "from": "2020-11-30"
+ },
+ "SOLUSDT 4h": {
+  "n": 69,
+  "win": 33,
+  "avg": -1.1,
+  "total": -69.7,
+  "mdd": -81.5,
+  "avg_no_top5": -1.83,
+  "long": 37,
+  "short": 32,
+  "random_avg": -0.13,
+  "beat_random_pct": 18,
+  "last_2m": {
+   "n": 4,
+   "win": 25,
+   "avg": -3.1,
+   "total": -13.7,
+   "mdd": -17.4,
+   "avg_no_top5": -3.1,
+   "long": 3,
+   "short": 1
+  },
+  "from": "2023-12-04"
+ },
+ "SOLUSDT 1h": {
+  "n": 62,
+  "win": 52,
+  "avg": 3.07,
+  "total": 328.3,
+  "mdd": -47.3,
+  "avg_no_top5": 2.46,
+  "long": 28,
+  "short": 34,
+  "random_avg": -0.1,
+  "beat_random_pct": 100,
+  "last_2m": {
+   "n": 6,
+   "win": 67,
+   "avg": 4.61,
+   "total": 26.8,
+   "mdd": -17.4,
+   "avg_no_top5": 2.55,
+   "long": 2,
+   "short": 4
+  },
+  "from": "2024-12-08"
+ },
+ "SOLUSDT 1d": {
+  "n": 46,
+  "win": 52,
+  "avg": 3.42,
+  "total": 243.6,
+  "mdd": -43.6,
+  "avg_no_top5": 2.9,
+  "long": 25,
+  "short": 21,
+  "random_avg": -0.04,
+  "beat_random_pct": 100,
+  "last_2m": {
+   "n": 1,
+   "win": 100,
+   "avg": 14.9,
+   "total": 14.9,
+   "mdd": 0.0,
+   "avg_no_top5": 14.9,
+   "long": 0,
+   "short": 1
+  },
+  "from": "2020-11-30"
+ }
+}
