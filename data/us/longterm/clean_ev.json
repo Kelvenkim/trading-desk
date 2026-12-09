@@ -243,17 +243,17 @@
     "https://www.pv-tech.org/nextera-q3-2026-earnings-rise-9-7-shareholders-approve-dominion-merger/"
    ],
    "m": {
-    "px": 84.89,
+    "px": 84.91,
     "cur": "USD",
     "day": "2026-12-09",
-    "mcap": 178029838336,
-    "adv": 861674697,
-    "ps": 6.1762304,
+    "mcap": 178082267136,
+    "adv": 895177777,
+    "ps": 6.178049,
     "rev": 28824999936,
     "rev_g": 0.016,
     "ma50": 82.17,
     "ma200": 85.62,
-    "rsi": 51.3,
+    "rsi": 51.4,
     "hi52": 95.74,
     "lo52": 74.94,
     "mom121": 0.10186542248621011,
@@ -476,7 +476,7 @@
      ],
      [
       "2026-12-13",
-      84.89
+      84.91
      ]
     ],
     "formulas": [
@@ -719,17 +719,17 @@
     "http://www.pv-magazine.com/2026/10/30/first-solar-cuts-sales-forecast-as-tariff-uncertainty-slows-orders/"
    ],
    "m": {
-    "px": 145.54,
+    "px": 146.32,
     "cur": "USD",
     "day": "2026-12-09",
-    "mcap": 15643343872,
-    "adv": 415318054,
-    "ps": 3.119839,
+    "mcap": 15726643200,
+    "adv": 427774467,
+    "ps": 3.1364517,
     "rev": 5014151168,
     "rev_g": -0.228,
-    "ma50": 168.91,
+    "ma50": 168.92,
     "ma200": 206.21,
-    "rsi": 37.0,
+    "rsi": 37.9,
     "hi52": 318.25,
     "lo52": 137.59,
     "mom121": -0.2511724364781657,
@@ -952,7 +952,7 @@
      ],
      [
       "2026-12-13",
-      145.54
+      146.32
      ]
     ],
     "formulas": [
@@ -1196,17 +1196,17 @@
     "https://driveteslacanada.ca/?p=124522"
    ],
    "m": {
-    "px": 83.23,
+    "px": 83.08,
     "cur": "USD",
     "day": "2026-12-09",
-    "mcap": 70208110592,
-    "adv": 447923345,
-    "ps": 0.37554082,
+    "mcap": 70082093056,
+    "adv": 460332287,
+    "ps": 0.37486675,
     "rev": 186952007680,
     "rev_g": 0.029,
     "ma50": 83.02,
     "ma200": 80.63,
-    "rsi": 48.9,
+    "rsi": 48.5,
     "hi52": 92.23,
     "lo52": 71.93,
     "mom121": 0.19196016293653373,
@@ -1429,7 +1429,7 @@
      ],
      [
       "2026-12-13",
-      83.23
+      83.08
      ]
     ],
     "formulas": [
@@ -1649,7 +1649,7 @@
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://www.pv-tech.org/nextera-q3-2026-earnings-rise-9-7-shareholders-approve-dominion-merger/"
  ],
- "metrics_at": "2026-12-09T17:22+00:00",
+ "metrics_at": "2026-12-09T22:23+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

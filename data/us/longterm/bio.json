@@ -238,17 +238,17 @@
     "https://247wallst.com/cards/eli-lilly-q3-2026-earnings-lly-01m63nk1x2d2k0eyrf4m78fs52"
    ],
    "m": {
-    "px": 1413.55,
+    "px": 1407.69,
     "cur": "USD",
     "day": "2026-12-09",
-    "mcap": 1259116429312,
-    "adv": 3971250449,
-    "ps": 14.562657,
+    "mcap": 1253892816896,
+    "adv": 4072255818,
+    "ps": 14.502242,
     "rev": 86461997056,
     "rev_g": 0.386,
-    "ma50": 1323.55,
-    "ma200": 1137.37,
-    "rsi": 56.8,
+    "ma50": 1323.44,
+    "ma200": 1137.34,
+    "rsi": 55.5,
     "hi52": 1443.5,
     "lo52": 847.5,
     "mom121": 0.422198832158752,
@@ -471,7 +471,7 @@
      ],
      [
       "2026-12-13",
-      1413.55
+      1407.69
      ]
     ],
     "formulas": [
@@ -714,17 +714,17 @@
     "https://finviz.com/news/415434/novo-nordisk-raises-2026-guidance-as-obesity-drug-sales-rise-22-and-quarterly-earnings-beat-forecasts"
    ],
    "m": {
-    "px": 41.3,
+    "px": 41.51,
     "cur": "USD",
     "day": "2026-12-09",
-    "mcap": 181886926848,
-    "adv": 457498533,
-    "ps": 0.5451429,
+    "mcap": 182811770880,
+    "adv": 472525571,
+    "ps": 0.5479148,
     "rev": 333650001920,
     "rev_g": 0.056,
     "ma50": 39.68,
     "ma200": 42.02,
-    "rsi": 55.1,
+    "rsi": 56.3,
     "hi52": 60.94,
     "lo52": 34.33,
     "mom121": -0.07107618472153998,
@@ -947,14 +947,14 @@
      ],
      [
       "2026-12-13",
-      41.3
+      41.51
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-2%)",
+      "t": "200일선 아래 (-1%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -1080,7 +1080,7 @@
      "runway_q": null
     },
     "street": {
-     "target": 44.765816,
+     "target": 44.86058,
      "n": 13,
      "rec": "hold",
      "short": 0.0128,
@@ -1190,17 +1190,17 @@
     "https://chemxplore.com/news/amgen-third-quarter-2026-financial-results"
    ],
    "m": {
-    "px": 480.39,
+    "px": 481.92,
     "cur": "USD",
     "day": "2026-12-09",
-    "mcap": 259848470528,
-    "adv": 1223522315,
-    "ps": 6.679394,
+    "mcap": 260676075520,
+    "adv": 1257125466,
+    "ps": 6.7006674,
     "rev": 38903001088,
     "rev_g": 0.085,
-    "ma50": 446.91,
-    "ma200": 385.31,
-    "rsi": 60.9,
+    "ma50": 446.94,
+    "ma200": 385.32,
+    "rsi": 61.8,
     "hi52": 485.35,
     "lo52": 305.79,
     "mom121": 0.47791139910089586,
@@ -1423,7 +1423,7 @@
      ],
      [
       "2026-12-13",
-      480.39
+      481.92
      ]
     ],
     "formulas": [
@@ -1623,7 +1623,7 @@
   "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
  ],
- "metrics_at": "2026-12-09T17:22+00:00",
+ "metrics_at": "2026-12-09T22:23+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

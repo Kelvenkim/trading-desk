@@ -239,17 +239,17 @@
     "https://beinsure.com/news/us-banks-report-mixed-q3-2026-earnings-as-trading-results-diverge/"
    ],
    "m": {
-    "px": 312.51,
+    "px": 312.69,
     "cur": "USD",
     "day": "2026-12-09",
-    "mcap": 829904584704,
-    "adv": 2139388030,
-    "ps": 4.351133,
+    "mcap": 830382604288,
+    "adv": 2223104096,
+    "ps": 4.353639,
     "rev": 190732992512,
     "rev_g": 0.102,
-    "ma50": 331.0,
+    "ma50": 331.01,
     "ma200": 323.72,
-    "rsi": 36.3,
+    "rsi": 36.6,
     "hi52": 363.37,
     "lo52": 278.75,
     "mom121": 0.10614626742835487,
@@ -472,7 +472,7 @@
      ],
      [
       "2026-12-13",
-      312.51
+      312.69
      ]
     ],
     "formulas": [
@@ -715,17 +715,17 @@
     "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis"
    ],
    "m": {
-    "px": 46.37,
+    "px": 46.44,
     "cur": "USD",
     "day": "2026-12-09",
-    "mcap": 319950979072,
-    "adv": 1662724962,
-    "ps": 2.78521,
+    "mcap": 320445710336,
+    "adv": 1756021095,
+    "ps": 2.7895164,
     "rev": 114874998784,
     "rev_g": 0.034,
     "ma50": 50.13,
     "ma200": 53.74,
-    "rsi": 31.2,
+    "rsi": 31.6,
     "hi52": 64.05,
     "lo52": 45.93,
     "mom121": -0.04711300409842922,
@@ -948,7 +948,7 @@
      ],
      [
       "2026-12-13",
-      46.37
+      46.44
      ]
     ],
     "formulas": [
@@ -1192,17 +1192,17 @@
     "https://beinsure.com/news/us-banks-report-mixed-q3-2026-earnings-as-trading-results-diverge/"
    ],
    "m": {
-    "px": 814.71,
+    "px": 816.21,
     "cur": "USD",
     "day": "2026-12-09",
-    "mcap": 234990551040,
-    "adv": 2039173958,
-    "ps": 3.3080487,
+    "mcap": 235423203328,
+    "adv": 2089661468,
+    "ps": 3.3141394,
     "rev": 71036002304,
     "rev_g": 0.233,
-    "ma50": 870.29,
+    "ma50": 870.32,
     "ma200": 938.19,
-    "rsi": 42.0,
+    "rsi": 42.4,
     "hi52": 1139.7,
     "lo52": 770.42,
     "mom121": 0.06091621618668808,
@@ -1425,7 +1425,7 @@
      ],
      [
       "2026-12-13",
-      814.71
+      816.21
      ]
     ],
     "formulas": [
@@ -1668,17 +1668,17 @@
     "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis"
    ],
    "m": {
-    "px": 168.75,
+    "px": 168.44,
     "cur": "USD",
     "day": "2026-12-09",
-    "mcap": 263763640320,
-    "adv": 1068637479,
-    "ps": 3.3055573,
+    "mcap": 263279116288,
+    "adv": 1107684658,
+    "ps": 3.299485,
     "rev": 79794003968,
     "rev_g": 0.108,
-    "ma50": 181.41,
+    "ma50": 181.4,
     "ma200": 192.44,
-    "rsi": 39.3,
+    "rsi": 38.8,
     "hi52": 225.92,
     "lo52": 151.78,
     "mom121": 0.08206601794520707,
@@ -1901,7 +1901,7 @@
      ],
      [
       "2026-12-13",
-      168.75
+      168.44
      ]
     ],
     "formulas": [
@@ -2101,7 +2101,7 @@
   "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
  ],
- "metrics_at": "2026-12-09T17:22+00:00",
+ "metrics_at": "2026-12-09T22:23+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
