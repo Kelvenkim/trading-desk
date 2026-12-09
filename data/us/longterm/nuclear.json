@@ -267,17 +267,17 @@
     "https://pulse2.com/constellation-energy-1-8-billion-q3-net-income-raised-2026-guidance-and-5-billion-nuclear-financing-commitment/"
    ],
    "m": {
-    "px": 238.67,
+    "px": 240.12,
     "cur": "USD",
     "day": "2026-12-08",
-    "mcap": 83918405632,
-    "adv": 856362935,
-    "ps": 2.4501724,
+    "mcap": 84428234752,
+    "adv": 872401261,
+    "ps": 2.4650578,
     "rev": 34250000384,
     "rev_g": 0.454,
-    "ma50": 262.76,
-    "ma200": 275.47,
-    "rsi": 42.1,
+    "ma50": 262.79,
+    "ma200": 275.48,
+    "rsi": 42.7,
     "hi52": 376.35,
     "lo52": 235.28,
     "mom121": -0.3022646273178413,
@@ -500,7 +500,7 @@
      ],
      [
       "2026-12-13",
-      238.67
+      240.12
      ]
     ],
     "formulas": [
@@ -637,7 +637,7 @@
      "n": 23,
      "rec": "buy",
      "short": 0.038,
-     "ev": 108632735744,
+     "ev": 107539234816,
      "emp": 15291,
      "insider": 0.00347,
      "inst": 0.85106003,
@@ -743,17 +743,17 @@
     "https://uraniumunleashed.substack.com/p/cameco-realized-us6578lb-in-q3-spot"
    ],
    "m": {
-    "px": 65.32,
+    "px": 65.38,
     "cur": "USD",
     "day": "2026-12-08",
-    "mcap": 28449015808,
-    "adv": 233229709,
-    "ps": 8.177047,
+    "mcap": 28475146240,
+    "adv": 236177553,
+    "ps": 8.184557,
     "rev": 3479130880,
     "rev_g": 0.007,
     "ma50": 75.02,
     "ma200": 97.21,
-    "rsi": 43.1,
+    "rsi": 43.2,
     "hi52": 133.74,
     "lo52": 57.85,
     "mom121": -0.21880123769614324,
@@ -976,7 +976,7 @@
      ],
      [
       "2026-12-13",
-      65.32
+      65.38
      ]
     ],
     "formulas": [
@@ -1109,11 +1109,11 @@
      "runway_q": null
     },
     "street": {
-     "target": 114.056854,
+     "target": 114.085686,
      "n": 9,
      "rec": "buy",
      "short": null,
-     "ev": 28471963648,
+     "ev": 28624400384,
      "emp": null,
      "insider": 0.0014200001,
      "inst": 0.68836,
@@ -1219,17 +1219,17 @@
     "https://finviz.com/news/413784/bwxt-beats-on-margins-and-sets-a-firmer-2027-outlook-but-slowing-revenue-and-a-delayed-new-build-order-keep-the-stock-near-its-lows"
    ],
    "m": {
-    "px": 130.56,
+    "px": 131.35,
     "cur": "USD",
     "day": "2026-12-08",
-    "mcap": 11962586112,
-    "adv": 149124488,
-    "ps": 3.3223352,
+    "mcap": 12034970624,
+    "adv": 153961917,
+    "ps": 3.3424385,
     "rev": 3600655872,
     "rev_g": 0.1,
-    "ma50": 128.74,
-    "ma200": 173.48,
-    "rsi": 57.2,
+    "ma50": 128.76,
+    "ma200": 173.49,
+    "rsi": 58.0,
     "hi52": 237.18,
     "lo52": 108.54,
     "mom121": -0.3251581164911084,
@@ -1452,14 +1452,14 @@
      ],
      [
       "2026-12-13",
-      130.56
+      131.35
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-25%)",
+      "t": "200일선 아래 (-24%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -1589,7 +1589,7 @@
      "n": 15,
      "rec": "buy",
      "short": 0.0496,
-     "ev": 13327006720,
+     "ev": 13488266240,
      "emp": 10400,
      "insider": 0.0035899999,
      "inst": 0.92514,
@@ -1695,17 +1695,17 @@
     "https://zacks.com/stock/news/3025819/centrus-energy-q3-earnings-call-highlights-enrichment-expansion-progress"
    ],
    "m": {
-    "px": 75.85,
+    "px": 76.99,
     "cur": "USD",
     "day": "2026-12-08",
-    "mcap": 1563886720,
-    "adv": 63831858,
-    "ps": 3.4408948,
+    "mcap": 1587414400,
+    "adv": 65624107,
+    "ps": 3.492661,
     "rev": 454500000,
     "rev_g": -0.259,
-    "ma50": 107.9,
-    "ma200": 163.38,
-    "rsi": 34.6,
+    "ma50": 107.92,
+    "ma200": 163.39,
+    "rsi": 35.8,
     "hi52": 337.76,
     "lo52": 74.59,
     "mom121": -0.6071066590629683,
@@ -1928,14 +1928,14 @@
      ],
      [
       "2026-12-13",
-      75.85
+      76.99
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-54%)",
+      "t": "200일선 아래 (-53%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -2061,16 +2061,16 @@
      "runway_q": 30.26869712351946
     },
     "street": {
-     "target": 172.5,
+     "target": 171.7,
      "n": 20,
      "rec": "buy",
      "short": 0.28260002,
-     "ev": 480630176,
+     "ev": 530114464,
      "emp": 467,
      "insider": 0.01056,
      "inst": 0.94311,
-     "next_rev": 169955220,
-     "next_eps": 1.43451,
+     "next_rev": 185617860,
+     "next_eps": 1.45117,
      "earn": "2027-02-10"
     },
     "ev": {
@@ -2171,17 +2171,17 @@
     "https://finviz.com/news/418461/oklo-narrows-its-loss-against-expectations-but-an-aurora-slip-and-pjm-setback-overshadow-construction-progress"
    ],
    "m": {
-    "px": 18.84,
+    "px": 19.08,
     "cur": "USD",
     "day": "2026-12-08",
-    "mcap": 3679256064,
-    "adv": 177839115,
-    "ps": 1198.0645,
+    "mcap": 3726125568,
+    "adv": 181589831,
+    "ps": 1213.3264,
     "rev": 3071000,
     "rev_g": null,
     "ma50": 26.39,
     "ma200": 46.74,
-    "rsi": 36.5,
+    "rsi": 37.4,
     "hi52": 105.31,
     "lo52": 18.52,
     "mom121": -0.7750071687299634,
@@ -2404,14 +2404,14 @@
      ],
      [
       "2026-12-13",
-      18.84
+      19.08
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-60%)",
+      "t": "200일선 아래 (-59%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -2541,7 +2541,7 @@
      "n": 21,
      "rec": "buy",
      "short": 0.2336,
-     "ev": 1119343232,
+     "ev": 1228705408,
      "emp": 215,
      "insider": 0.14581001,
      "inst": 0.49428,
@@ -2627,7 +2627,7 @@
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://zacks.com/stock/news/3025819/centrus-energy-q3-earnings-call-highlights-enrichment-expansion-progress"
  ],
- "metrics_at": "2026-12-08T19:34+00:00",
+ "metrics_at": "2026-12-09T06:11+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
