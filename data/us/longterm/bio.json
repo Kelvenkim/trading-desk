@@ -251,7 +251,7 @@
     "rsi": 59.3,
     "hi52": 1443.5,
     "lo52": 847.5,
-    "mom121": 0.3466573344323587,
+    "mom121": 0.34665725258544344,
     "wk": [
      [
       "2025-11-30",
@@ -1080,7 +1080,7 @@
      "runway_q": null
     },
     "street": {
-     "target": 44.729244,
+     "target": 44.710266,
      "n": 13,
      "rec": "hold",
      "short": 0.0128,
@@ -1203,7 +1203,7 @@
     "rsi": 61.4,
     "hi52": 485.35,
     "lo52": 305.79,
-    "mom121": 0.4242355075350004,
+    "mom121": 0.42423564276116554,
     "wk": [
      [
       "2025-11-30",
@@ -1623,7 +1623,7 @@
   "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
  ],
- "metrics_at": "2026-12-09T06:10+00:00",
+ "metrics_at": "2026-12-09T07:38+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

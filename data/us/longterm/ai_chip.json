@@ -339,7 +339,7 @@
     "rsi": 31.5,
     "hi52": 238.86,
     "lo52": 125.33,
-    "mom121": 0.025583830401759267,
+    "mom121": 0.025583744272404063,
     "wk": [
      [
       "2025-11-30",
@@ -3076,7 +3076,7 @@
      "runway_q": null
     },
     "street": {
-     "target": 2078.8342,
+     "target": 2077.931,
      "n": 16,
      "rec": "strong_buy",
      "short": 0.004,
@@ -4407,7 +4407,7 @@
   "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
   "https://www.nasdaq.com/articles/broadcom-q3-earnings-call-highlights"
  ],
- "metrics_at": "2026-12-09T06:10+00:00",
+ "metrics_at": "2026-12-09T07:38+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

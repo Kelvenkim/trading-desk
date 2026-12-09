@@ -283,7 +283,7 @@
     "rsi": 45.4,
     "hi52": 401.81,
     "lo52": 265.09,
-    "mom121": -0.1112750671394217,
+    "mom121": -0.11127523654983928,
     "wk": [
      [
       "2025-11-30",
@@ -759,7 +759,7 @@
     "rsi": 42.4,
     "hi52": 554.73,
     "lo52": 351.49,
-    "mom121": 0.105174899193067,
+    "mom121": 0.10517482880893358,
     "wk": [
      [
       "2025-11-30",
@@ -1080,7 +1080,7 @@
        "sbc": 3122000000.0,
        "cash": 76651000000.0,
        "debt": 56826000000.0,
-       "sh": 7427000000.0,
+       "sh": 7428434704.0,
        "gm": null,
        "om": null,
        "yoy": null,
@@ -4082,7 +4082,7 @@
   "https://www.thestar.com.my/tech/tech-news/2026/12/03/salesforce-tumbles-snowflake-surges-as-investors-weigh-ai-payoffs",
   "https://www.valuethemarkets.com/news/workday-nasdaq-wday-beats-estimates-sees-q4-slowdown"
  ],
- "metrics_at": "2026-12-09T06:12+00:00",
+ "metrics_at": "2026-12-09T07:39+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

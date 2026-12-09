@@ -1542,6 +1542,25 @@
     "fin": {
      "q": [
       {
+       "q": "2025-06-30",
+       "rev": null,
+       "gp": 2597000000.0,
+       "op": 1256000000.0,
+       "ni": 982000000.0,
+       "rnd": 192000000.0,
+       "ocf": 918000000.0,
+       "capex": -202000000.0,
+       "fcf": 716000000.0,
+       "sbc": null,
+       "cash": 584000000.0,
+       "debt": 11583000000.0,
+       "sh": 389300000.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
        "q": "2025-09-30",
        "rev": null,
        "gp": 2675000000.0,
@@ -1599,25 +1618,6 @@
        "sh_yoy": null
       },
       {
-       "q": "2026-06-30",
-       "rev": null,
-       "gp": 2855000000.0,
-       "op": 1392000000.0,
-       "ni": 821000000.0,
-       "rnd": 227000000.0,
-       "ocf": 1127000000.0,
-       "capex": -253000000.0,
-       "fcf": 874000000.0,
-       "sbc": null,
-       "cash": 695000000.0,
-       "debt": 21326000000.0,
-       "sh": 388400000.0,
-       "gm": null,
-       "om": null,
-       "yoy": null,
-       "sh_yoy": null
-      },
-      {
        "q": "2026-09-30",
        "rev": null,
        "gp": 3105000000.0,
@@ -1638,7 +1638,7 @@
       }
      ],
      "ttm_rev": 0,
-     "ttm_fcf": 3795000000.0,
+     "ttm_fcf": 4094000000.0,
      "burn_q": null,
      "runway_q": null
     },
@@ -4649,7 +4649,7 @@
   "https://www.turbomachinerymag.com/view/ge-vernova-q3-2026-gas-power-backlog-122-gw-trench-acquisition",
   "https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders"
  ],
- "metrics_at": "2026-12-09T06:10+00:00",
+ "metrics_at": "2026-12-09T07:38+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
