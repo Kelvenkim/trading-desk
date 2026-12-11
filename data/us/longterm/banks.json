@@ -252,7 +252,7 @@
     "rsi": 30.2,
     "hi52": 363.37,
     "lo52": 278.75,
-    "mom121": 0.1602214005028857,
+    "mom121": 0.1602215205956541,
     "wk": [
      [
       "2025-11-30",
@@ -1457,25 +1457,6 @@
     "fin": {
      "q": [
       {
-       "q": "2025-06-30",
-       "rev": null,
-       "gp": null,
-       "op": null,
-       "ni": 3723000000.0,
-       "rnd": null,
-       "ocf": 5672000000.0,
-       "capex": -476000000.0,
-       "fcf": 5196000000.0,
-       "sbc": 533000000.0,
-       "cash": null,
-       "debt": 372977000000.0,
-       "sh": null,
-       "gm": null,
-       "om": null,
-       "yoy": null,
-       "sh_yoy": null
-      },
-      {
        "q": "2025-09-30",
        "rev": null,
        "gp": null,
@@ -1533,6 +1514,25 @@
        "sh_yoy": null
       },
       {
+       "q": "2026-06-30",
+       "rev": null,
+       "gp": null,
+       "op": null,
+       "ni": 6628000000.0,
+       "rnd": null,
+       "ocf": 6105000000.0,
+       "capex": -502000000.0,
+       "fcf": 5603000000.0,
+       "sbc": 439000000.0,
+       "cash": null,
+       "debt": 475019000000.0,
+       "sh": 291442353.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
        "q": "2026-09-30",
        "rev": null,
        "gp": null,
@@ -1553,8 +1553,8 @@
       }
      ],
      "ttm_rev": 0,
-     "ttm_fcf": -43462000000.0,
-     "burn_q": 10865500000.0,
+     "ttm_fcf": -39981000000.0,
+     "burn_q": 9995250000.0,
      "runway_q": null
     },
     "street": {
@@ -2101,7 +2101,7 @@
   "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
  ],
- "metrics_at": "2026-12-11T11:09+00:00",
+ "metrics_at": "2026-12-11T12:00+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

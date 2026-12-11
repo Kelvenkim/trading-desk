@@ -3775,7 +3775,7 @@
     "rsi": 42.0,
     "hi52": 89.61,
     "lo52": 34.78,
-    "mom121": 0.02053551550260435,
+    "mom121": 0.02053541769415479,
     "wk": [
      [
       "2025-11-30",
@@ -5575,9 +5575,9 @@
     "px": 125.57,
     "cur": "USD",
     "day": "2026-12-10",
-    "mcap": 3032138645504,
+    "mcap": 3013680037888,
     "adv": 54568905697,
-    "ps": 8.380519,
+    "ps": 8.329501,
     "rev": 361808003072,
     "rev_g": 1.032,
     "ma50": 186.64,
@@ -6096,7 +6096,7 @@
   "https://www.stocktitan.net/articles/stock-market-today-live-november-18-2026",
   "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-ushers-in-the-next-frontier-of-quantum-innovation/"
  ],
- "metrics_at": "2026-12-11T11:10+00:00",
+ "metrics_at": "2026-12-11T12:01+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
