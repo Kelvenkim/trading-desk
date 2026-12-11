@@ -258,17 +258,17 @@
     "https://www.ksat.com/business/2026/10/30/exxonmobil-and-chevron-top-q3-estimates-on-higher-prices-and-strong-output/"
    ],
    "m": {
-    "px": 152.57,
+    "px": 152.94,
     "cur": "USD",
     "day": "2026-12-11",
-    "mcap": 622367014912,
-    "adv": 2129441873,
-    "ps": 1.6030802,
+    "mcap": 623876308992,
+    "adv": 2160211084,
+    "ps": 1.6069678,
     "rev": 388231987200,
     "rev_g": 0.326,
     "ma50": 168.06,
     "ma200": 155.84,
-    "rsi": 30.8,
+    "rsi": 31.2,
     "hi52": 186.08,
     "lo52": 111.72,
     "mom121": 0.4225724989986155,
@@ -487,7 +487,7 @@
      ],
      [
       "2026-12-13",
-      152.57
+      152.94
      ]
     ],
     "formulas": [
@@ -730,17 +730,17 @@
     "https://www.ksat.com/business/2026/10/30/exxonmobil-and-chevron-top-q3-estimates-on-higher-prices-and-strong-output/"
    ],
    "m": {
-    "px": 199.23,
+    "px": 199.18,
     "cur": "USD",
     "day": "2026-12-11",
-    "mcap": 388748247040,
-    "adv": 1602046598,
-    "ps": 1.711198,
+    "mcap": 388650696704,
+    "adv": 1620623800,
+    "ps": 1.7107686,
     "rev": 227179003904,
     "rev_g": 0.348,
     "ma50": 215.07,
     "ma200": 195.59,
-    "rsi": 31.0,
+    "rsi": 30.9,
     "hi52": 233.58,
     "lo52": 141.59,
     "mom121": 0.4479606824583324,
@@ -959,7 +959,7 @@
      ],
      [
       "2026-12-13",
-      199.23
+      199.18
      ]
     ],
     "formulas": [
@@ -1202,12 +1202,12 @@
     "https://grafa.com/en/news/united-states/conocophillips-q3-2026-earnings-4-billion-profit"
    ],
    "m": {
-    "px": 129.04,
+    "px": 129.05,
     "cur": "USD",
     "day": "2026-12-11",
-    "mcap": 152574427136,
-    "adv": 848317286,
-    "ps": 2.2123137,
+    "mcap": 152580341760,
+    "adv": 860984848,
+    "ps": 2.2123995,
     "rev": 68965998592,
     "rev_g": 0.293,
     "ma50": 138.61,
@@ -1431,7 +1431,7 @@
      ],
      [
       "2026-12-13",
-      129.04
+      129.05
      ]
     ],
     "formulas": [
@@ -1633,7 +1633,7 @@
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://www.nationthailand.com/news/world/40073582"
  ],
- "metrics_at": "2026-12-11T17:11+00:00",
+ "metrics_at": "2026-12-11T20:06+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
