@@ -5,3 +5,4 @@ __pycache__/
 portfolio.json
 research/*/data/
 research/kr_season/data/
+research/stack/data/
