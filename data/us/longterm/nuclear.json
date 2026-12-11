@@ -267,20 +267,20 @@
     "https://pulse2.com/constellation-energy-1-8-billion-q3-net-income-raised-2026-guidance-and-5-billion-nuclear-financing-commitment/"
    ],
    "m": {
-    "px": 234.79,
+    "px": 233.16,
     "cur": "USD",
     "day": "2026-12-10",
-    "mcap": 82552406016,
-    "adv": 844639661,
-    "ps": 2.4102893,
+    "mcap": 81981038592,
+    "adv": 868966596,
+    "ps": 2.393607,
     "rev": 34250000384,
     "rev_g": 0.454,
-    "ma50": 261.98,
-    "ma200": 274.69,
-    "rsi": 40.7,
+    "ma50": 261.95,
+    "ma200": 274.68,
+    "rsi": 40.0,
     "hi52": 376.35,
-    "lo52": 234.79,
-    "mom121": -0.25115356055533655,
+    "lo52": 233.16,
+    "mom121": -0.25115362456598034,
     "wk": [
      [
       "2025-11-30",
@@ -500,7 +500,7 @@
      ],
      [
       "2026-12-13",
-      234.79
+      233.16
      ]
     ],
     "formulas": [
@@ -743,17 +743,17 @@
     "https://uraniumunleashed.substack.com/p/cameco-realized-us6578lb-in-q3-spot"
    ],
    "m": {
-    "px": 63.14,
+    "px": 62.6,
     "cur": "USD",
     "day": "2026-12-10",
-    "mcap": 27499552768,
-    "adv": 226377908,
-    "ps": 7.9041443,
+    "mcap": 27264364544,
+    "adv": 231113049,
+    "ps": 7.8365445,
     "rev": 3479130880,
     "rev_g": 0.007,
-    "ma50": 74.14,
+    "ma50": 74.13,
     "ma200": 96.65,
-    "rsi": 39.5,
+    "rsi": 38.7,
     "hi52": 133.74,
     "lo52": 57.85,
     "mom121": -0.21947300005039028,
@@ -976,7 +976,7 @@
      ],
      [
       "2026-12-13",
-      63.14
+      62.6
      ]
     ],
     "formulas": [
@@ -1007,6 +1007,25 @@
     ],
     "fin": {
      "q": [
+      {
+       "q": "2025-06-30",
+       "rev": null,
+       "gp": 257090000.0,
+       "op": 156260000.0,
+       "ni": 320888000.0,
+       "rnd": -708000.0,
+       "ocf": 465200000.0,
+       "capex": -74923000.0,
+       "fcf": 390277000.0,
+       "sbc": 2383000.0,
+       "cash": 716292000.0,
+       "debt": 995965000.0,
+       "sh": 435387448.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
       {
        "q": "2025-09-30",
        "rev": null,
@@ -1065,25 +1084,6 @@
        "sh_yoy": null
       },
       {
-       "q": "2026-06-30",
-       "rev": null,
-       "gp": 190136000.0,
-       "op": 74139000.0,
-       "ni": 25219000.0,
-       "rnd": 9707000.0,
-       "ocf": 131033000.0,
-       "capex": -106494000.0,
-       "fcf": 24539000.0,
-       "sbc": 2942000.0,
-       "cash": 1112718000.0,
-       "debt": 996750000.0,
-       "sh": 435532978.0,
-       "gm": null,
-       "om": null,
-       "yoy": null,
-       "sh_yoy": null
-      },
-      {
        "q": "2026-09-30",
        "rev": null,
        "gp": 122236000.0,
@@ -1104,12 +1104,12 @@
       }
      ],
      "ttm_rev": 0,
-     "ttm_fcf": 358730000.0,
+     "ttm_fcf": 397397000.0,
      "burn_q": null,
      "runway_q": null
     },
     "street": {
-     "target": 112.84801,
+     "target": 112.81745,
      "n": 9,
      "rec": "buy",
      "short": null,
@@ -1219,20 +1219,20 @@
     "https://finviz.com/news/413784/bwxt-beats-on-margins-and-sets-a-firmer-2027-outlook-but-slowing-revenue-and-a-delayed-new-build-order-keep-the-stock-near-its-lows"
    ],
    "m": {
-    "px": 128.18,
+    "px": 126.24,
     "cur": "USD",
     "day": "2026-12-10",
-    "mcap": 11744517120,
-    "adv": 152780772,
-    "ps": 3.2617717,
+    "mcap": 11566765056,
+    "adv": 157244579,
+    "ps": 3.212405,
     "rev": 3600655872,
     "rev_g": 0.1,
-    "ma50": 128.53,
-    "ma200": 172.76,
-    "rsi": 52.5,
+    "ma50": 128.5,
+    "ma200": 172.75,
+    "rsi": 50.5,
     "hi52": 237.18,
     "lo52": 108.54,
-    "mom121": -0.2820911046680288,
+    "mom121": -0.28209116690998737,
     "wk": [
      [
       "2025-11-30",
@@ -1452,14 +1452,14 @@
      ],
      [
       "2026-12-13",
-      128.18
+      126.24
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-26%)",
+      "t": "200일선 아래 (-27%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -1695,19 +1695,19 @@
     "https://zacks.com/stock/news/3025819/centrus-energy-q3-earnings-call-highlights-enrichment-expansion-progress"
    ],
    "m": {
-    "px": 74.64,
+    "px": 74.25,
     "cur": "USD",
     "day": "2026-12-10",
-    "mcap": 1538961152,
-    "adv": 62902713,
-    "ps": 3.386053,
+    "mcap": 1530919936,
+    "adv": 64190276,
+    "ps": 3.3683608,
     "rev": 454500000,
     "rev_g": -0.259,
-    "ma50": 105.46,
+    "ma50": 105.45,
     "ma200": 162.07,
-    "rsi": 35.6,
+    "rsi": 35.4,
     "hi52": 337.76,
-    "lo52": 74.59,
+    "lo52": 74.25,
     "mom121": -0.5849106436466044,
     "wk": [
      [
@@ -1928,7 +1928,7 @@
      ],
      [
       "2026-12-13",
-      74.64
+      74.25
      ]
     ],
     "formulas": [
@@ -2171,19 +2171,19 @@
     "https://finviz.com/news/418461/oklo-narrows-its-loss-against-expectations-but-an-aurora-slip-and-pjm-setback-overshadow-construction-progress"
    ],
    "m": {
-    "px": 18.44,
+    "px": 18.4,
     "cur": "USD",
     "day": "2026-12-10",
-    "mcap": 3602116608,
-    "adv": 166303437,
-    "ps": 1172.9458,
+    "mcap": 3593328640,
+    "adv": 169265701,
+    "ps": 1170.0842,
     "rev": 3071000,
     "rev_g": null,
     "ma50": 25.67,
-    "ma200": 46.28,
-    "rsi": 36.7,
+    "ma200": 46.27,
+    "rsi": 36.6,
     "hi52": 105.31,
-    "lo52": 18.44,
+    "lo52": 18.4,
     "mom121": -0.7585875100652877,
     "wk": [
      [
@@ -2404,7 +2404,7 @@
      ],
      [
       "2026-12-13",
-      18.44
+      18.4
      ]
     ],
     "formulas": [
@@ -2627,7 +2627,7 @@
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://zacks.com/stock/news/3025819/centrus-energy-q3-earnings-call-highlights-enrichment-expansion-progress"
  ],
- "metrics_at": "2026-12-10T18:55+00:00",
+ "metrics_at": "2026-12-11T00:04+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
