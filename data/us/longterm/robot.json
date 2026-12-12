@@ -244,12 +244,12 @@
     "https://247wallst.com/investing/2026/10/21/tesla-and-spacex-just-formed-special-committees-to-weigh-a-merger/"
    ],
    "m": {
-    "px": 349.06,
+    "px": 349.17,
     "cur": "USD",
     "day": "2026-12-11",
-    "mcap": 1379586015232,
-    "adv": 13280079034,
-    "ps": 13.319614,
+    "mcap": 1380184621056,
+    "adv": 13434372828,
+    "ps": 13.326104,
     "rev": 103569997824,
     "rev_g": -0.002,
     "ma50": 382.03,
@@ -473,7 +473,7 @@
      ],
      [
       "2026-12-13",
-      349.06
+      349.17
      ]
     ],
     "formulas": [
@@ -716,17 +716,17 @@
     "https://www.sec.gov/Archives/edgar/data/0001035267/000103526726000067/q326ex-991earningsrelease.htm"
    ],
    "m": {
-    "px": 400.2,
+    "px": 402.67,
     "cur": "USD",
     "day": "2026-12-11",
-    "mcap": 138726817792,
-    "adv": 858480779,
-    "ps": 11.981933,
+    "mcap": 139583029248,
+    "adv": 896096968,
+    "ps": 12.055884,
     "rev": 11578000384,
     "rev_g": 0.217,
-    "ma50": 429.7,
-    "ma200": 422.34,
-    "rsi": 39.1,
+    "ma50": 429.75,
+    "ma200": 422.36,
+    "rsi": 40.5,
     "hi52": 592.85,
     "lo52": 332.02,
     "mom121": -0.19137643438166052,
@@ -945,7 +945,7 @@
      ],
      [
       "2026-12-13",
-      400.2
+      402.67
      ]
     ],
     "formulas": [
@@ -1144,7 +1144,7 @@
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://www.sec.gov/Archives/edgar/data/0001035267/000103526726000067/q326ex-991earningsrelease.htm"
  ],
- "metrics_at": "2026-12-11T20:07+00:00",
+ "metrics_at": "2026-12-12T00:29+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

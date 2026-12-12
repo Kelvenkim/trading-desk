@@ -238,17 +238,17 @@
     "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
    ],
    "m": {
-    "px": 429.73,
+    "px": 429.4,
     "cur": "USD",
     "day": "2026-12-11",
-    "mcap": 801145290752,
-    "adv": 2645599431,
-    "ps": 17.453005,
+    "mcap": 800530038784,
+    "adv": 2712700164,
+    "ps": 17.439602,
     "rev": 45902999552,
     "rev_g": 0.132,
-    "ma50": 411.39,
+    "ma50": 411.38,
     "ma200": 355.7,
-    "rsi": 55.9,
+    "rsi": 55.7,
     "hi52": 439.72,
     "lo52": 293.82,
     "mom121": 0.31672799219127623,
@@ -467,7 +467,7 @@
      ],
      [
       "2026-12-13",
-      429.73
+      429.4
      ]
     ],
     "formulas": [
@@ -710,17 +710,17 @@
     "https://www.newsbytesapp.com/news/business/coinbase-q3-2026-net-income-rises-66-to-719-million/tldr"
    ],
    "m": {
-    "px": 97.95,
+    "px": 97.53,
     "cur": "USD",
     "day": "2026-12-11",
-    "mcap": 25933576192,
-    "adv": 1115541701,
-    "ps": 4.7660117,
+    "mcap": 25822375936,
+    "adv": 1125487142,
+    "ps": 4.745576,
     "rev": 5441357824,
     "rev_g": -0.342,
-    "ma50": 139.53,
+    "ma50": 139.52,
     "ma200": 168.08,
-    "rsi": 37.2,
+    "rsi": 37.0,
     "hi52": 269.02,
     "lo52": 91.32,
     "mom121": -0.504634824651778,
@@ -939,7 +939,7 @@
      ],
      [
       "2026-12-13",
-      97.95
+      97.53
      ]
     ],
     "formulas": [
@@ -1183,19 +1183,19 @@
     "https://decrypt.co/369600/bitcoin-2-month-low-strategy-sells-btc-etfs-flip-negative-year?amp=1"
    ],
    "m": {
-    "px": 60.69,
+    "px": 60.16,
     "cur": "USD",
     "day": "2026-12-11",
-    "mcap": 26101819392,
-    "adv": 2605732097,
-    "ps": 52.722107,
+    "mcap": 25873874944,
+    "adv": 2629346652,
+    "ps": 52.261692,
     "rev": 495083008,
     "rev_g": -0.025,
-    "ma50": 117.11,
-    "ma200": 127.82,
-    "rsi": 27.5,
+    "ma50": 117.1,
+    "ma200": 127.81,
+    "rsi": 27.3,
     "hi52": 195.94,
-    "lo52": 60.69,
+    "lo52": 60.16,
     "mom121": -0.33735919151557114,
     "wk": [
      [
@@ -1412,7 +1412,7 @@
      ],
      [
       "2026-12-13",
-      60.69
+      60.16
      ]
     ],
     "formulas": [
@@ -1626,7 +1626,7 @@
   "https://www.newsbytesapp.com/news/business/coinbase-q3-2026-net-income-rises-66-to-719-million/tldr",
   "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
  ],
- "metrics_at": "2026-12-11T20:06+00:00",
+ "metrics_at": "2026-12-12T00:28+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
