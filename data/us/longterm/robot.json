@@ -610,7 +610,7 @@
      "n": 42,
      "rec": "buy",
      "short": 0.0195,
-     "ev": 1346643951616,
+     "ev": 1351782498304,
      "emp": 134785,
      "insider": 0.17823,
      "inst": 0.44821,
@@ -1082,7 +1082,7 @@
      "n": 31,
      "rec": "buy",
      "short": 0.021300001,
-     "ev": 133235220480,
+     "ev": 135672127488,
      "emp": 17021,
      "insider": 0.0053399997,
      "inst": 0.88803,
@@ -1144,7 +1144,7 @@
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://www.sec.gov/Archives/edgar/data/0001035267/000103526726000067/q326ex-991earningsrelease.htm"
  ],
- "metrics_at": "2026-12-12T18:56+00:00",
+ "metrics_at": "2026-12-12T23:04+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
