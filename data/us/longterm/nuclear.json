@@ -280,7 +280,7 @@
     "rsi": 37.2,
     "hi52": 376.35,
     "lo52": 225.93,
-    "mom121": -0.23785697921314197,
+    "mom121": -0.23785691459130587,
     "wk": [
      [
       "2025-12-07",
@@ -1224,7 +1224,7 @@
     "rsi": 50.0,
     "hi52": 237.18,
     "lo52": 108.54,
-    "mom121": -0.297408191924352,
+    "mom121": -0.2974082519940535,
     "wk": [
      [
       "2025-12-07",
@@ -2607,7 +2607,7 @@
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://zacks.com/stock/news/3025819/centrus-energy-q3-earnings-call-highlights-enrichment-expansion-progress"
  ],
- "metrics_at": "2026-12-12T11:31+00:00",
+ "metrics_at": "2026-12-12T12:19+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
