@@ -1,11 +1,11 @@
 {
  "key": "banks",
  "name": "금융·은행",
- "asof": "2026-11-21",
- "summary": "3분기 실적은 좋았어요(JPM 순이익 $153억·ROTCE 20%, 골드만 순이익 +29%·주식 트레이딩 +72%). 변동성이 커질수록 트레이딩이 돈을 버는 구조. 하지만 JPM CEO는 '금리 5%→6%는 4%→5%보다 차입자에게 훨씬 큰 압박'이라며 대출 기준을 조이고 자사주 매입을 $60억+ → $6.6억으로 줄였어요. 조건은 '금리 인상이 신용 손실로 번지는가'.",
+ "asof": "2026-12-13",
+ "summary": "3분기 실적은 좋았지만(JPM 순이익 $153억·ROTCE 20%, 골드만 순이익 +29%) 주가는 반대로 가요. 12/9 연준 인상과 2027년 추가 인상 시사 뒤 은행주가 급락 — 12월 들어 JPM·BofA·웰스파고 −10.5~−11.9%, 지역 은행 ETF(KRE)는 한 달 −14.3%로 2025년 4월 이후 최악의 달이에요. 이유는 세 가지: ① 장단기 금리 차이가 2024년 이후 가장 좁아(약 0.2%p) 예대마진 압박 ② 금리 인상기의 신용 손실 우려 ③ 비용 증가(JPM 2027 비용 $1,160~1,170억, 예상 $1,140억 상회). 실제 신용 손실이 커졌다는 숫자는 아직 없어요 — 조건은 '금리 인상이 신용 손실로 번지는가'. 웰스파고를 새로 추가했어요.",
  "macro": {
-  "verdict": "중립",
-  "verdict_why": "변동성·금리는 트레이딩과 예대마진에 유리하지만, 금리 인상이 이어지면 신용 손실 위험이 커져요.",
+  "verdict": "비우호",
+  "verdict_why": "인상 사이클이 2027년까지 길어지고 장단기 금리 차이가 평평해져, 은행의 이익 엔진(예대마진)과 신용 둘 다 압박받는 국면 — 11/21 '중립'에서 내림.",
   "good": [
    [
     "3분기 JPM 순이익 $153억(ROTCE 20%), 모건스탠리 ROTCE 22.6%, 골드만 IB 수수료 +21%",
@@ -13,58 +13,68 @@
     "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis"
    ],
    [
-    "BofA 순이자이익 $164억(+8%), 순대손 $13억(전년 $14억) — 소비자 신용 아직 양호",
+    "JPM: 4분기 IB 수수료·트레이딩 매출 전년보다 증가 예상(12/9). BofA: 2026·2027 EPS 성장 목표 재확인",
     "사실",
-    "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis"
+    "https://kalkine.com/news/general-news/bank-executives-at-the-goldman-sachs-conference-become-market-movers-what-they-said"
    ],
    [
-    "블랙록 운용자산 $15.49조, 순유입 약 $2,050억",
+    "JPM 2027 순이자이익(시장 부문 제외) 잠정 약 $1,070억 — 2026 약 $1,062억에서 소폭 증가",
     "사실",
-    "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis"
+    "https://finance.yahoo.com/markets/stocks/articles/dimon-says-jpmorgan-deploy-capital-135436801.html"
    ]
   ],
   "bad": [
    [
-    "JPM CEO: 금리 상승이 '상당한 위험', 기업 대출 기준 강화(약정 약화·PIK 이자 증가), 자사주 매입 $6.6억으로 축소(초과 자본 약 $300억 보유)",
+    "장단기(2년-10년) 금리 차이 0.18%p(12/8) — 2024년 12월 이후 최저. 예금 금리는 단기 금리를 따라 오르고 대출·채권 수익은 덜 올라 예대마진 압박(특히 지역 은행)",
     "사실",
-    "https://beinsure.com/news/us-banks-report-mixed-q3-2026-earnings-as-trading-results-diverge/"
+    "https://247wallst.com/investing/2026/12/09/the-yield-curve-is-the-flattest-since-2024-heres-why-bank-stocks-should-care/"
    ],
    [
-    "웰스파고 충당금 약 +51%, JPM 신용 비용 $27억(적립 $5.39억)",
+    "KRE 12/11 $62.54 — 2025년 11월 이후 최저, 8월 고점 대비 −20%, 주간 −6.3%. 헌팅턴 사이버 사고 보도, 대형 은행주 약세장 근접(블룸버그 12/10)",
     "사실",
-    "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis"
+    "https://marketchameleon.com/articles/b/2026/12/12/kre-s-biggest-put-buyers-up-as-much-as-137-percent-are-holding-on-a-sign-they"
    ],
    [
-    "기준금리 3.75~4.00%. 10월 근원 PCE 전년비 3.3%(11/25, 2023년 말 이후 최고). 12/8~9 회의 0.25%p 인상 확률 약 93%(12/4 예측시장) — 인상되면 4.00~4.25%",
+    "JPM 2027 비용 $1,160~1,170억(예상 $1,140억 상회), 3분기 순 자사주 매입 $6.6억으로 축소 — 다이먼 '재정 적자·끈적한 물가·금리 상승이 수면 아래에서 움직인다'",
+    "사실",
+    "https://finance.yahoo.com/markets/stocks/articles/dimon-says-jpmorgan-deploy-capital-135436801.html"
+   ],
+   [
+    "노던트러스트 2026 매출 성장 가이던스 하향(12/9, 주식 시장 약세·환율) — 주가 2025년 4월 이후 최악의 하루",
+    "사실",
+    "https://kalkine.com/news/general-news/bank-executives-at-the-goldman-sachs-conference-become-market-movers-what-they-said"
+   ],
+   [
+    "12/9 연준 0.25%p 인상 → 기준금리 4.00~4.25%(만장일치 12:0, 9월 이후 두 번째 인상). 점도표 2027년 말 중간값 4.6% — 내년에 두 번 더 인상을 시사(18명 중 17명이 더 높게 봄). 다음 회의 2027-01-27",
+    "사실",
+    "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+   ],
+   [
+    "11월 CPI(12/10): 전년비 3.7%, 전월비 −0.1%(휘발유 −8.6%). 근원 CPI 전년비 2.9%(9월 2.6%), 전월비 +0.2% — 헤드라인은 유가 덕에 꺾였지만 근원은 다시 올라감. 10월 근원 PCE 3.3%(11/25)",
+    "사실",
+    "https://stockanalysis.com/news/cpi-inflation-november-2026/"
+   ],
+   [
+    "11월 고용 −6천 명, 실업률 4.0% — 고용은 식는데 물가 때문에 인상하는 조합(경기 둔화 + 긴축)",
     "사실",
     "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
    ],
    [
-    "11월 고용 −6천 명(예상 +8만 안팎), 9~10월 합계 7.8만 명 하향 수정, 실업률 4.0% — 고용은 식는데 물가 때문에 인상이 유력한 조합",
+    "10년 국채 약 4.95%·2년 약 4.79%(12/10) — 인상 뒤 장기 금리는 거의 안 움직임, 장단기 차이 0.2%p 안팎으로 평평. 30년 모기지 7.21%(12/3)",
     "사실",
-    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
-   ],
-   [
-    "10월 회의록: 거의 모든 위원이 추가 인상이 적절할 가능성이 높다고 봄",
-    "사실",
-    "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079"
-   ],
-   [
-    "10년 국채 4.93%(11/30 종가) → 12/3 약 5.10% — 재정 적자·기간 프리미엄으로 장기 금리가 다시 5% 위. 30년 모기지 7.21%(12/3, 1년 전 6.19%). 다음: 12/10 CPI, 12/23 PCE",
-    "사실",
-    "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
+    "https://www.briefs.co/news/bond-yields-barely-moved-after-fed-hike-as-traders-watch-inf/"
    ]
   ],
   "liquidity": [
    [
-    "대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 작성자 Claude는 앤트로픽이 만든 AI — 이해관계 있음, 사실만 기록), 스페이스X 상장 등",
+    "12/10 S&P500 −2.9%(7,047)·다우 −3.1%: 인상 속도 + AI 설비 투자 의문(엔스케일이 자금 조달 지연으로 웨스트버지니아 데이터센터 공사 중단 — 이 센터의 고객은 앤트로픽. 작성자 Claude는 앤트로픽이 만든 AI라 이해관계 있음, 사실만 기록)",
     "사실",
-    "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p"
+    "https://kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today"
    ],
    [
-    "12/4 엔비디아 10-Q 지연·내부 통제 '중대한 취약점' 공시 → 나스닥100 −2.6%, 반도체 ETF −6.6%, 코어위브·네비우스 −11~−12%, 오라클 −9% — AI 거래 심리가 여전히 취약",
+    "대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 위와 같은 이해관계), 스페이스X 상장 등",
     "사실",
-    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
+    "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p"
    ],
    [
     "금리 인상기 — 이익이 먼 성장주일수록 더 크게 할인되는 국면",
@@ -97,23 +107,24 @@
    ],
    [
     "트렌드",
-    "보통",
-    "AI 인프라 금융·사모 신용 확대, 대출 구조 공격화",
-    "https://beinsure.com/news/us-banks-report-mixed-q3-2026-earnings-as-trading-results-diverge/"
+    "약함",
+    "장단기 금리 평평 → 예대마진 압박, AI 인프라 금융·사모 신용의 대출 구조 공격화",
+    "https://247wallst.com/investing/2026/12/09/the-yield-curve-is-the-flattest-since-2024-heres-why-bank-stocks-should-care/"
    ]
   ],
-  "priced": 50,
+  "priced": 55,
   "priced_why": [
-   "고점 대비 −10~−31% — 신용 위험 일부 반영 (추정)",
+   "52주 고점 대비 −17~−31%, BofA 선행 PER 약 9배 — 신용 악화 상당 부분 반영. 실제 손실 숫자는 아직 안 나옴 (추정)",
    "추정"
   ],
   "up": [
-   "금리 인상 종료 + 연착륙",
+   "금리 인상 종료 + 장단기 금리 차이 확대",
    "IB(상장·인수합병) 회복 지속",
    "자본 규제 완화로 자사주 매입 확대"
   ],
   "down": [
-   "금리 6% 근접 → 기업·상업용 부동산 부실",
+   "2027년 추가 인상 → 기업·상업용 부동산 부실",
+   "4분기 실적(1월 중순)에서 충당금 급증",
    "AI 관련 대출(데이터센터·GPU 담보) 부실",
    "트레이딩 정상화로 이익 감소"
   ]
@@ -165,7 +176,7 @@
    "products": "소비자 금융·카드, 기업 금융, IB, 트레이딩, 자산 관리",
    "customers": "개인·기업·기관",
    "growth": [
-    "3분기 매출 $502억, 순이익 $153억(예상 $163억 하회), EPS $5.57, ROTCE 20%. 주식 트레이딩 +49%",
+    "3분기 매출 $502억, 순이익 $153억(예상 $163억 하회), EPS $5.57, ROTCE 20%. 2026 조정 비용 약 $1,086억, 2027 비용 $1,160~1,170억(예상 상회), 2027 순이자이익(시장 제외) 잠정 약 $1,070억",
     "사실"
    ],
    "v": {
@@ -200,7 +211,7 @@
      "추정"
     ],
     "val": [
-     "시총 약 $8,250억, 선행 PER 약 12배, PBR 2.35배, 고점 대비 −15%",
+     "시총 약 $8,040억, 선행 PER 약 12배, PBR 2.3배, 52주 고점 대비 −17%",
      "사실"
     ]
    },
@@ -227,8 +238,8 @@
     }
    },
    "cls": "관찰 — 신용 사이클 확인",
-   "good_if": "충당금 안정 + 자사주 매입 재개",
-   "break_if": "순대손 급증, 기업 대출 부실",
+   "good_if": "1월 4분기 실적에서 충당금 안정 + 자사주 매입 재개",
+   "break_if": "순대손 급증, 기업 대출 부실, 비용 증가가 매출 증가를 앞섬",
    "ev": {
     "g": 1.6,
     "l": 0.65,
@@ -236,7 +247,8 @@
    },
    "src": [
     "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis",
-    "https://beinsure.com/news/us-banks-report-mixed-q3-2026-earnings-as-trading-results-diverge/"
+    "https://finance.yahoo.com/markets/stocks/articles/dimon-says-jpmorgan-deploy-capital-135436801.html",
+    "https://kalkine.com/news/general-news/bank-executives-at-the-goldman-sachs-conference-become-market-movers-what-they-said"
    ],
    "m": {
     "px": 302.9,
@@ -252,7 +264,7 @@
     "rsi": 30.1,
     "hi52": 363.37,
     "lo52": 278.75,
-    "mom121": 0.12864346275819938,
+    "mom121": 0.1286435759659046,
     "wk": [
      [
       "2025-12-07",
@@ -638,7 +650,7 @@
    "products": "소비자 예금·대출, 기업 금융, 자산 관리(메릴), 트레이딩",
    "customers": "개인·기업",
    "growth": [
-    "3분기 매출 $300억, 순이익 $69억, 조정 EPS $1.08, 순이자이익 $164억(+8%), 순대손 $13억",
+    "3분기 매출 $300억, 순이익 $69억, 조정 EPS $1.08, 순이자이익 $164억(+8%), 순대손 $13억. 12/9: 2026·2027 EPS 성장 목표 재확인, 4분기 IB 매출 전년보다 감소·트레이딩 보합~소폭 증가 예상",
     "사실"
    ],
    "v": {
@@ -673,7 +685,7 @@
      "추정"
     ],
     "val": [
-     "시총 약 $3,250억, 선행 PER 약 9배, PBR 1.2배, 고점 대비 −27%",
+     "시총 약 $3,130억, 선행 PER 약 9배, PBR 1.15배, 52주 고점 대비 −31%",
      "사실"
     ]
    },
@@ -701,14 +713,15 @@
    },
    "cls": "관찰 — 신용 사이클 확인",
    "good_if": "순대손 안정 + NII 성장",
-   "break_if": "소비자 연체율 급등",
+   "break_if": "소비자 연체율 급등, 장단기 금리 역전 재개",
    "ev": {
     "g": 1.7,
     "l": 0.65,
     "pg": 50
    },
    "src": [
-    "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis"
+    "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis",
+    "https://kalkine.com/news/general-news/bank-executives-at-the-goldman-sachs-conference-become-market-movers-what-they-said"
    ],
    "m": {
     "px": 45.33,
@@ -1145,7 +1158,7 @@
      "추정"
     ],
     "val": [
-     "시총 약 $2,280억, 선행 PER 약 11배, 고점 대비 −31%",
+     "시총 약 $2,290억, 선행 PER 약 11배, PBR 2.2배, 52주 고점 대비 −31%",
      "사실"
     ]
    },
@@ -1618,7 +1631,7 @@
      "모름"
     ],
     "val": [
-     "시총 약 $2,590억, 선행 PER 약 12배, 고점 대비 −27%",
+     "시총 약 $2,540억, 선행 PER 약 12배, PBR 2.4배, 52주 고점 대비 −30%",
      "사실"
     ]
    },
@@ -2046,12 +2059,484 @@
     "why": "고액 자산가 자금이 쌓이는 플랫폼 — 수수료가 반복적으로 들어오는 구조.",
     "edge": "ROTCE 22.6%, 주식 시장 수준에 수수료가 연동"
    }
+  },
+  {
+   "t": "WFC",
+   "name": "웰스파고",
+   "exch": "NYSE",
+   "layer": "L1 대형 종합 은행(소매·상업 대출 중심)",
+   "products": "소비자 예금·대출·카드·모기지, 상업 은행, 자산 관리, IB(확대 중)",
+   "customers": "개인·중소기업·기업",
+   "growth": [
+    "3분기 매출 $218.7억(+2%), 순이익 $59.5억(+6%), EPS $1.87(+13%), 순이자이익 $125.2억(+5%), 비용 $137.4억(−1%). 상업은행 충당금 $2.4억(전년 $0.39억). 자사주 $25억, CET1 10.0%(전년 11.0%)",
+    "사실"
+   ],
+   "v": {
+    "pos": [
+     "미국 최대급 예금·지점망 (추정)",
+     "추정"
+    ],
+    "sub": [
+     "다른 대형 은행으로 대체 가능",
+     "추정"
+    ],
+    "grade": "A",
+    "grade_why": "고객 기반",
+    "capa": [
+     "2025년 자산 상한 해제 뒤 대출·IB 확장 중 (추정)",
+     "추정"
+    ],
+    "fin": [
+     "CET1 10.0% — 자사주로 자본을 많이 돌려 완충이 얇아짐",
+     "사실"
+    ],
+    "dil": [
+     "낮음 — 자사주 매입(분기 $25억)",
+     "사실"
+    ],
+    "mgmt": [
+     "CEO 찰리 샤프 — 비용 절감·규제 정리 이력 (추정)",
+     "추정"
+    ],
+    "geo": [
+     "금리·소비자 신용 민감",
+     "추정"
+    ],
+    "val": [
+     "시총 약 $2,270억, 선행 PER 약 9.5배, PBR 1.4배, 52주 고점 대비 −20%",
+     "사실"
+    ]
+   },
+   "sc": {
+    "best": {
+     "assume": "자산 상한 해제 효과로 대출·수수료 성장 + 비용 통제",
+     "evidence": "EPS +13%",
+     "weak": "자본 완충 감소",
+     "rerate": "—",
+     "mult": 1.7
+    },
+    "base": {
+     "assume": "완만한 이익 성장 + 자사주",
+     "evidence": "PER 9.5배",
+     "why_weak": "예대마진 압박",
+     "mult": 1.15
+    },
+    "worst": {
+     "assume": "소비자·상업용 부동산 신용 악화",
+     "risks": "신용",
+     "evidence": "상업 충당금 증가",
+     "loss": "충당금 급증 + 자사주 중단",
+     "mult": 0.6
+    }
+   },
+   "cls": "관찰 — 신용 사이클 확인",
+   "good_if": "상업 충당금 안정 + NII 성장 유지",
+   "break_if": "CET1 10% 아래로 하락, 상업용 부동산 부실",
+   "ev": {
+    "g": 1.7,
+    "l": 0.6,
+    "pg": 48
+   },
+   "src": [
+    "https://vestedfinance.com/blog/us-stocks/wells-fargo-q3-earnings-2026/"
+   ],
+   "m": {
+    "px": 75.61,
+    "cur": "USD",
+    "day": "2026-12-11",
+    "mcap": 226969911296,
+    "adv": 920945714,
+    "ps": 2.7308922,
+    "rev": 83112001536,
+    "rev_g": 0.004,
+    "ma50": 82.07,
+    "ma200": 81.83,
+    "rsi": 28.1,
+    "hi52": 94.27,
+    "lo52": 72.57,
+    "mom121": -0.03264140593623521,
+    "wk": [
+     [
+      "2025-12-07",
+      87.85
+     ],
+     [
+      "2025-12-14",
+      90.72
+     ],
+     [
+      "2025-12-21",
+      90.96
+     ],
+     [
+      "2025-12-28",
+      93.16
+     ],
+     [
+      "2026-01-04",
+      93.11
+     ],
+     [
+      "2026-01-11",
+      93.84
+     ],
+     [
+      "2026-01-18",
+      86.44
+     ],
+     [
+      "2026-01-25",
+      85.05
+     ],
+     [
+      "2026-02-01",
+      88.5
+     ],
+     [
+      "2026-02-08",
+      92.35
+     ],
+     [
+      "2026-02-15",
+      85.48
+     ],
+     [
+      "2026-02-22",
+      87.18
+     ],
+     [
+      "2026-03-01",
+      80.05
+     ],
+     [
+      "2026-03-08",
+      79.04
+     ],
+     [
+      "2026-03-15",
+      72.83
+     ],
+     [
+      "2026-03-22",
+      76.27
+     ],
+     [
+      "2026-03-29",
+      75.86
+     ],
+     [
+      "2026-04-05",
+      79.21
+     ],
+     [
+      "2026-04-12",
+      83.93
+     ],
+     [
+      "2026-04-19",
+      80.01
+     ],
+     [
+      "2026-04-26",
+      78.05
+     ],
+     [
+      "2026-05-03",
+      79.42
+     ],
+     [
+      "2026-05-10",
+      74.76
+     ],
+     [
+      "2026-05-17",
+      72.57
+     ],
+     [
+      "2026-05-24",
+      75.52
+     ],
+     [
+      "2026-05-31",
+      76.64
+     ],
+     [
+      "2026-06-07",
+      80.99
+     ],
+     [
+      "2026-06-14",
+      82.76
+     ],
+     [
+      "2026-06-21",
+      81.25
+     ],
+     [
+      "2026-06-28",
+      82.89
+     ],
+     [
+      "2026-07-05",
+      84.52
+     ],
+     [
+      "2026-07-12",
+      86.15
+     ],
+     [
+      "2026-07-19",
+      86.5
+     ],
+     [
+      "2026-07-26",
+      85.31
+     ],
+     [
+      "2026-08-02",
+      85.45
+     ],
+     [
+      "2026-08-09",
+      86.74
+     ],
+     [
+      "2026-08-16",
+      88.3
+     ],
+     [
+      "2026-08-23",
+      83.35
+     ],
+     [
+      "2026-08-30",
+      86.18
+     ],
+     [
+      "2026-09-06",
+      89.44
+     ],
+     [
+      "2026-09-13",
+      89.76
+     ],
+     [
+      "2026-09-20",
+      85.61
+     ],
+     [
+      "2026-09-27",
+      82.48
+     ],
+     [
+      "2026-10-04",
+      79.98
+     ],
+     [
+      "2026-10-11",
+      83.06
+     ],
+     [
+      "2026-10-18",
+      83.38
+     ],
+     [
+      "2026-10-25",
+      81.9
+     ],
+     [
+      "2026-11-01",
+      82.91
+     ],
+     [
+      "2026-11-08",
+      83.94
+     ],
+     [
+      "2026-11-15",
+      86.05
+     ],
+     [
+      "2026-11-22",
+      78.62
+     ],
+     [
+      "2026-11-29",
+      82.28
+     ],
+     [
+      "2026-12-06",
+      80.59
+     ],
+     [
+      "2026-12-13",
+      75.61
+     ]
+    ],
+    "formulas": [
+     {
+      "k": "trend200",
+      "ok": false,
+      "t": "200일선 아래 (-8%)",
+      "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
+     },
+     {
+      "k": "overheat",
+      "ok": true,
+      "t": "이미 많이 오른 자리 아님",
+      "why": "주식 5만 건(2015~2026): 50일선 +8%↑ & RSI 65↑ 자리는 평균 +0.07R로 최하위"
+     },
+     {
+      "k": "calm",
+      "ok": false,
+      "t": "덜 오른 자리(50일선 0~5% 위·RSI≤65·MACD↑) 아님",
+      "why": "같은 5만 건: 세 조건을 모두 갖춘 자리 +0.19R vs 나머지 +0.14R, 앞·뒤 기간 모두 같음"
+     },
+     {
+      "k": "mom",
+      "ok": false,
+      "t": "12-1 모멘텀 -3%",
+      "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
+     }
+    ],
+    "fin": {
+     "q": [
+      {
+       "q": "2025-09-30",
+       "rev": null,
+       "gp": null,
+       "op": null,
+       "ni": 5589000000.0,
+       "rnd": null,
+       "ocf": -869000000.0,
+       "capex": null,
+       "fcf": -869000000.0,
+       "sbc": null,
+       "cash": null,
+       "debt": 214182000000.0,
+       "sh": 3148936681.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
+       "q": "2025-12-31",
+       "rev": null,
+       "gp": null,
+       "op": null,
+       "ni": 5361000000.0,
+       "rnd": null,
+       "ocf": 4121000000.0,
+       "capex": null,
+       "fcf": 4121000000.0,
+       "sbc": null,
+       "cash": null,
+       "debt": 193035000000.0,
+       "sh": 3092618850.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
+       "q": "2026-03-31",
+       "rev": null,
+       "gp": null,
+       "op": null,
+       "ni": 5253000000.0,
+       "rnd": null,
+       "ocf": 9143000000.0,
+       "capex": null,
+       "fcf": 9143000000.0,
+       "sbc": null,
+       "cash": null,
+       "debt": 216223000000.0,
+       "sh": 3064340053.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
+       "q": "2026-06-30",
+       "rev": null,
+       "gp": null,
+       "op": null,
+       "ni": 6407000000.0,
+       "rnd": null,
+       "ocf": 6775000000.0,
+       "capex": null,
+       "fcf": 6775000000.0,
+       "sbc": null,
+       "cash": null,
+       "debt": 207307000000.0,
+       "sh": 3028515336.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
+       "q": "2026-09-30",
+       "rev": null,
+       "gp": null,
+       "op": null,
+       "ni": 5951000000.0,
+       "rnd": null,
+       "ocf": 8867000000.0,
+       "capex": null,
+       "fcf": 8867000000.0,
+       "sbc": null,
+       "cash": null,
+       "debt": 221043000000.0,
+       "sh": 3001638935.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": -0.04677697931773683
+      }
+     ],
+     "ttm_rev": 0,
+     "ttm_fcf": 28906000000.0,
+     "burn_q": null,
+     "runway_q": null
+    },
+    "street": {
+     "target": 96.8,
+     "n": 25,
+     "rec": "buy",
+     "short": 0.0,
+     "ev": 248246894592,
+     "emp": 194369,
+     "insider": 0.00177,
+     "inst": 0.78995,
+     "next_rev": 22358285710,
+     "next_eps": 1.83067,
+     "earn": "2027-01-14"
+    },
+    "ev": {
+     "G": 0.7,
+     "L": -0.4,
+     "pG": 0.48,
+     "value": 0.12799999999999995,
+     "ratio": 1.7499999999999998,
+     "be": 0.36363636363636365,
+     "ideal": false
+    }
+   },
+   "about": {
+    "what": "미국 4대 은행 중 소매·중소기업 대출 비중이 가장 큰 은행. 2025년 자산 상한 해제 뒤 확장 국면.",
+    "makes": "순이자이익(예금·대출), 카드·모기지·자산 관리·IB 수수료.",
+    "why": "미국 가계·중소기업 금융의 핵심 창구 — 예금 기반이 넓어 조달 비용이 낮음.",
+    "edge": "EPS +13%·자사주 분기 $25억 — 대가는 CET1 10%로 얇아진 완충"
+   }
   }
  ],
  "excluded": [
   [
-   "웰스파고·씨티·찰스슈왑·블랙록",
-   "웰스파고·씨티·블랙록은 3분기 숫자 일부만 확인 — 이번엔 대표 4곳만 깊게. 찰스슈왑은 실적 미확인",
+   "씨티·찰스슈왑·블랙록·지역 은행(헌팅턴 등)",
+   "씨티·블랙록은 3분기 숫자 일부만 확인, 찰스슈왑·지역 은행은 실적 미확인 — 다음 갱신 때 검증",
    "모름",
    "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis"
   ]
@@ -2061,9 +2546,10 @@
    "관찰 — 신용 사이클 확인",
    [
     "JPM",
-    "BAC"
+    "BAC",
+    "WFC"
    ],
-   "실적은 좋지만 JPM 스스로 금리 위험 경고. 충당금 추이가 조건"
+   "실적은 좋지만 금리 인상·평평한 금리 곡선·비용 증가. 1월 중순 4분기 실적의 충당금이 조건"
   ],
   [
    "관찰 — 조건 확인 후 분할",
@@ -2071,21 +2557,28 @@
     "GS",
     "MS"
    ],
-   "IB·트레이딩·자산 관리 호황, 시장 하락에 민감"
+   "IB·트레이딩·자산 관리 호황이었지만 고점 대비 −30% — 주식 시장 하락에 가장 민감"
   ]
  ],
  "sources": [
   "https://247wallst.com/investing/2026/11/27/the-feds-preferred-inflation-gauge-just-hit-a-level-not-seen-since-2023-and-its-bad-news-for-wall-street/",
+  "https://247wallst.com/investing/2026/12/09/the-yield-curve-is-the-flattest-since-2024-heres-why-bank-stocks-should-care/",
   "https://beinsure.com/news/us-banks-report-mixed-q3-2026-earnings-as-trading-results-diverge/",
-  "https://stockmarketwatch.com/bonds/reports/december-2026",
-  "https://stocktitan.net/articles/stock-market-today-live-december-4-2026",
+  "https://finance.yahoo.com/markets/stocks/articles/dimon-says-jpmorgan-deploy-capital-135436801.html",
+  "https://kalkine.com/news/general-news/bank-executives-at-the-goldman-sachs-conference-become-market-movers-what-they-said",
+  "https://kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today",
+  "https://marketchameleon.com/articles/b/2026/12/12/kre-s-biggest-put-buyers-up-as-much-as-137-percent-are-holding-on-a-sign-they",
+  "https://stockanalysis.com/news/cpi-inflation-november-2026/",
+  "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+  "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
   "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p",
   "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
+  "https://vestedfinance.com/blog/us-stocks/wells-fargo-q3-earnings-2026/",
+  "https://www.briefs.co/news/bond-yields-barely-moved-after-fed-hike-as-traders-watch-inf/",
   "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis",
-  "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
  ],
- "metrics_at": "2026-12-12T23:03+00:00",
+ "metrics_at": "2026-12-13T05:26+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
@@ -2281,6 +2774,14 @@
   "플렉스 크레딧": "세일즈포스가 에이전트포스 사용량만큼 차감하는 선불 크레딧 — 좌석이 아닌 사용량 과금",
   "소버린 클라우드": "특정 국가 안에 데이터와 운영을 두도록 만든 클라우드 — 데이터 주권 규제 대응",
   "IEEPA": "국제비상경제권한법. 이 법을 근거로 한 관세가 법원에서 다퉈져 환급이 생기면 유통사 이익에 일회성으로 잡힘",
-  "회원비": "회원제 유통(코스트코·샘스클럽)의 연회비 수입 — 원가가 거의 없어 이익 기여가 매출 비중보다 훨씬 큼"
+  "회원비": "회원제 유통(코스트코·샘스클럽)의 연회비 수입 — 원가가 거의 없어 이익 기여가 매출 비중보다 훨씬 큼",
+  "mNAV": "시가총액 ÷ 보유 비트코인 가치. 1보다 높아야 증자로 주당 비트코인을 늘릴 수 있음 — 1 근처면 그 구조가 멈춤",
+  "양자 내성 암호": "양자컴퓨터로도 풀기 어렵게 설계한 새 암호(격자 기반 등). 비트코인 서명 방식(타원곡선)은 아직 해당 안 됨",
+  "예측 시장": "선거·경기 결과 등에 거는 계약을 사고파는 시장. 로빈후드의 새 거래 매출원",
+  "예대마진": "대출 이자율 − 예금 이자율. 은행 이익의 가장 큰 축",
+  "장단기 금리 차이": "10년 국채 금리 − 2년 국채 금리. 좁을수록(평평할수록) 은행이 짧게 빌려 길게 빌려주는 이익이 줄어듦",
+  "CET1": "보통주 자본 비율. 위험가중자산 대비 손실을 흡수할 최우선 자본 — 낮아지면 자사주 여력이 줄어듦",
+  "캐스케이드": "원심분리기 여러 대를 직렬로 이은 농축 단위. 개수가 곧 농축 능력",
+  "트레인": "LNG 액화 설비 한 줄(생산 라인). 트레인이 늘면 수출 능력이 늘어남"
  }
 }

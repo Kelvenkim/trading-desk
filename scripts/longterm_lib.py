@@ -17,24 +17,26 @@ THEMES = ["industrial", "consumer", "software", "cyber", "defense", "bio", "bank
 # ---- 1단계 공통 매크로 (모든 산업이 같이 쓰는 사실, 산업별로 good/bad를 더 붙여요) ----
 MS = {
     "pce": "https://247wallst.com/investing/2026/11/27/the-feds-preferred-inflation-gauge-just-hit-a-level-not-seen-since-2023-and-its-bad-news-for-wall-street/",
-    "minutes": "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
     "wsr1119": "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p",
     "jobs1204": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
-    "mkt1204": "https://stocktitan.net/articles/stock-market-today-live-december-4-2026",
-    "ust1130": "https://stockmarketwatch.com/bonds/reports/december-2026",
     "mort1203": "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
+    "fed1209": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+    "cpi1210": "https://stockanalysis.com/news/cpi-inflation-november-2026/",
+    "ust1210": "https://www.briefs.co/news/bond-yields-barely-moved-after-fed-hike-as-traders-watch-inf/",
+    "mkt1210": "https://kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today",
+    "nscale": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
 }
-# 12/6 갱신: 11월 고용(12/4)·12/4 시장·11월 말 국채 반영
+# 12/13 갱신: 12/9 연준 인상·11월 CPI(12/10)·12/10 급락 반영
 MACRO_BASE = {
     "rates": [
-        ("기준금리 3.75~4.00%. 10월 근원 PCE 전년비 3.3%(11/25, 2023년 말 이후 최고). 12/8~9 회의 0.25%p 인상 확률 약 93%(12/4 예측시장) — 인상되면 4.00~4.25%", F, MS["jobs1204"]),
-        ("11월 고용 −6천 명(예상 +8만 안팎), 9~10월 합계 7.8만 명 하향 수정, 실업률 4.0% — 고용은 식는데 물가 때문에 인상이 유력한 조합", F, MS["mkt1204"]),
-        ("10월 회의록: 거의 모든 위원이 추가 인상이 적절할 가능성이 높다고 봄", F, MS["minutes"]),
-        ("10년 국채 4.93%(11/30 종가) → 12/3 약 5.10% — 재정 적자·기간 프리미엄으로 장기 금리가 다시 5% 위. 30년 모기지 7.21%(12/3, 1년 전 6.19%). 다음: 12/10 CPI, 12/23 PCE", F, MS["mort1203"]),
+        ("12/9 연준 0.25%p 인상 → 기준금리 4.00~4.25%(만장일치 12:0, 9월 이후 두 번째 인상). 점도표 2027년 말 중간값 4.6% — 내년에 두 번 더 인상을 시사(18명 중 17명이 더 높게 봄). 다음 회의 2027-01-27", F, MS["fed1209"]),
+        ("11월 CPI(12/10): 전년비 3.7%, 전월비 −0.1%(휘발유 −8.6%). 근원 CPI 전년비 2.9%(9월 2.6%), 전월비 +0.2% — 헤드라인은 유가 덕에 꺾였지만 근원은 다시 올라감. 10월 근원 PCE 3.3%(11/25)", F, MS["cpi1210"]),
+        ("11월 고용 −6천 명, 실업률 4.0% — 고용은 식는데 물가 때문에 인상하는 조합(경기 둔화 + 긴축)", F, MS["jobs1204"]),
+        ("10년 국채 약 4.95%·2년 약 4.79%(12/10) — 인상 뒤 장기 금리는 거의 안 움직임, 장단기 차이 0.2%p 안팎으로 평평. 30년 모기지 7.21%(12/3)", F, MS["ust1210"]),
     ],
     "liquidity": [
-        ("대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 작성자 Claude는 앤트로픽이 만든 AI — 이해관계 있음, 사실만 기록), 스페이스X 상장 등", F, MS["wsr1119"]),
-        ("12/4 엔비디아 10-Q 지연·내부 통제 '중대한 취약점' 공시 → 나스닥100 −2.6%, 반도체 ETF −6.6%, 코어위브·네비우스 −11~−12%, 오라클 −9% — AI 거래 심리가 여전히 취약", F, MS["mkt1204"]),
+        ("12/10 S&P500 −2.9%(7,047)·다우 −3.1%: 인상 속도 + AI 설비 투자 의문(엔스케일이 자금 조달 지연으로 웨스트버지니아 데이터센터 공사 중단 — 이 센터의 고객은 앤트로픽. 작성자 Claude는 앤트로픽이 만든 AI라 이해관계 있음, 사실만 기록)", F, MS["mkt1210"]),
+        ("대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 위와 같은 이해관계), 스페이스X 상장 등", F, MS["wsr1119"]),
         ("금리 인상기 — 이익이 먼 성장주일수록 더 크게 할인되는 국면", E, ""),
     ],
 }

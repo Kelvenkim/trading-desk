@@ -1,70 +1,75 @@
 {
  "key": "crypto",
  "name": "핀테크·가상자산",
- "asof": "2026-11-21",
- "summary": "비트코인은 고점 약 $96,900에서 약 $56,100(−42%)까지 밀렸어요. 10월 CPI +0.4%로 12월 금리 인상 확률 94%, 현물 ETF 연속 유출, 스트래티지의 MSCI 지수 제외(11/30) 결정이 겹쳤어요. 가상자산 거래 플랫폼(코인베이스 −63%, 로빈후드 −55%)은 가격과 거래량에 연동돼 크게 빠졌고, 결제망(비자 −8%)은 소비가 받쳐 방어. 조건은 '금리 정점'과 '현물 ETF 자금 흐름이 다시 유입으로 돌아서는가'.",
+ "asof": "2026-12-13",
+ "summary": "비트코인은 고점 약 $96,900에서 12/12 약 $47,700(약 −51%) — 12월 초 한때 약 $40,800까지 밀렸다는 보도도 있어요. 9주 연속 하락(−46%)으로 2022년 기록과 같아요. 새 악재는 '양자 암호 위험': 12/2 NSA가 양자 내성 암호 전환을 서두르라고 권고(앤트로픽·오픈AI의 암호 연구 공개 뒤)하면서 비트코인이 $50,000 아래로. 결제망(비자, 올해 +23%·52주 고점 근처)과 가상자산 플랫폼(코인베이스 −64%, 스트래티지 −69%)의 차이가 더 벌어졌어요. 스트래티지는 '비트코인 $50,000 아래'라는 가설 붕괴 조건에 닿아 분류를 '부적합'으로 내려요. 조건은 '금리 정점'과 'ETF 자금이 유입으로 돌아서는가'.",
  "macro": {
   "verdict": "비우호",
-  "verdict_why": "가상자산은 금리·달러·유동성에 가장 민감한 자산 — 금리 인상기와 ETF 유출이 정면으로 겹쳤어요.",
+  "verdict_why": "가상자산은 금리·유동성에 가장 민감한 자산 — 12/9 인상 + 2027년 추가 인상 시사 + ETF 유출 + 양자 암호 우려가 겹쳤어요.",
   "good": [
    [
-    "비자 회계 4분기 순매출 $121억(+13%), 결제액 $4.1조(+9%), 해외 결제 +14% — 소비는 견조",
+    "비자: 미국 결제액 약 +10%·해외 결제 약 +14%가 블랙프라이데이 포함 11/28까지 유지(CFO, 12/1). 주가 올해 약 +23%",
     "사실",
-    "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
+    "https://www.tikr.com/blog/visa-cfo-trust-is-the-unlock-for-agentic-commerce-the-stock-is-already-up-23-this-year"
    ],
    [
-    "코인베이스 3분기 순이익 $7.19억(+66%)",
+    "비트코인 현물 ETF 12/7~11 주간 $5.7억 순유입으로 6주 연속 유출을 끊음 — 다만 목·금(12/10~11) 다시 $2.4억 유출",
     "사실",
-    "https://www.newsbytesapp.com/news/business/coinbase-q3-2026-net-income-rises-66-to-719-million/tldr"
+    "https://wisevoter.com/world/us/2026/12/12/us-spot-bitcoin-etfs-weekly-inflows-december-2026"
+   ],
+   [
+    "NSA 권고 같은 날 정부: 최근 AI 성과가 지금 당장 기존 암호에 광범위한 위협은 아님. 앤트로픽도 '현재 실질 위협 아님'이라고 밝힘",
+    "사실",
+    "https://theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534"
    ]
   ],
   "bad": [
    [
-    "10월 CPI +0.4%(예상 0.3%) → 12월 25bp 인상 확률 약 94%, 2년물 약 4.8%",
+    "비트코인 9주 연속 하락(−46%), 12/5 주간 −22%(이번 하락장 최대). 11월 ETF 유출 $62억(사상 최대), 12월도 약 $8억 유출 중",
     "사실",
-    "https://www.forklog.com/en/news/bitcoin-slides-toward-71000-as-nvidia-shakeup-and-msci-exclusion-of-strategy-weigh"
+    "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
    ],
    [
-    "비트코인 현물 ETF 11/5~11 약 $14.4억 유출(5거래일 연속), 연간 순유출 전환 보도",
+    "12/2 NSA가 국가 안보 시스템에 양자 내성 암호 전환 가속 권고 → 비트코인 서명 방식의 장기 위험이 가격 요인으로 등장. 비트코인 자체 암호가 뚫렸다는 공개 증거는 없음",
     "사실",
-    "https://www.forklog.com/en/news/bitcoin-slides-toward-71000-as-nvidia-shakeup-and-msci-exclusion-of-strategy-weigh"
+    "https://theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534"
    ],
    [
-    "MSCI, 스트래티지(MSTR)를 11/30 장 마감 뒤 글로벌 지수에서 제외 — 패시브 매도, 스트래티지 비트코인 매도 보도",
+    "코인베이스 3분기 매출 약 $12억(전년비 약 −35%), 거래 매출 −44% — 순이익 $7.19억은 거래 외 항목 영향이 큼",
     "사실",
-    "https://decrypt.co/369600/bitcoin-2-month-low-strategy-sells-btc-etfs-flip-negative-year?amp=1"
+    "https://techflowpost.com/en-US/newsletter/141952"
    ],
    [
-    "기준금리 3.75~4.00%. 10월 근원 PCE 전년비 3.3%(11/25, 2023년 말 이후 최고). 12/8~9 회의 0.25%p 인상 확률 약 93%(12/4 예측시장) — 인상되면 4.00~4.25%",
+    "12/9 연준 0.25%p 인상 → 기준금리 4.00~4.25%(만장일치 12:0, 9월 이후 두 번째 인상). 점도표 2027년 말 중간값 4.6% — 내년에 두 번 더 인상을 시사(18명 중 17명이 더 높게 봄). 다음 회의 2027-01-27",
+    "사실",
+    "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+   ],
+   [
+    "11월 CPI(12/10): 전년비 3.7%, 전월비 −0.1%(휘발유 −8.6%). 근원 CPI 전년비 2.9%(9월 2.6%), 전월비 +0.2% — 헤드라인은 유가 덕에 꺾였지만 근원은 다시 올라감. 10월 근원 PCE 3.3%(11/25)",
+    "사실",
+    "https://stockanalysis.com/news/cpi-inflation-november-2026/"
+   ],
+   [
+    "11월 고용 −6천 명, 실업률 4.0% — 고용은 식는데 물가 때문에 인상하는 조합(경기 둔화 + 긴축)",
     "사실",
     "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
    ],
    [
-    "11월 고용 −6천 명(예상 +8만 안팎), 9~10월 합계 7.8만 명 하향 수정, 실업률 4.0% — 고용은 식는데 물가 때문에 인상이 유력한 조합",
+    "10년 국채 약 4.95%·2년 약 4.79%(12/10) — 인상 뒤 장기 금리는 거의 안 움직임, 장단기 차이 0.2%p 안팎으로 평평. 30년 모기지 7.21%(12/3)",
     "사실",
-    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
-   ],
-   [
-    "10월 회의록: 거의 모든 위원이 추가 인상이 적절할 가능성이 높다고 봄",
-    "사실",
-    "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079"
-   ],
-   [
-    "10년 국채 4.93%(11/30 종가) → 12/3 약 5.10% — 재정 적자·기간 프리미엄으로 장기 금리가 다시 5% 위. 30년 모기지 7.21%(12/3, 1년 전 6.19%). 다음: 12/10 CPI, 12/23 PCE",
-    "사실",
-    "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
+    "https://www.briefs.co/news/bond-yields-barely-moved-after-fed-hike-as-traders-watch-inf/"
    ]
   ],
   "liquidity": [
    [
-    "대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 작성자 Claude는 앤트로픽이 만든 AI — 이해관계 있음, 사실만 기록), 스페이스X 상장 등",
+    "12/10 S&P500 −2.9%(7,047)·다우 −3.1%: 인상 속도 + AI 설비 투자 의문(엔스케일이 자금 조달 지연으로 웨스트버지니아 데이터센터 공사 중단 — 이 센터의 고객은 앤트로픽. 작성자 Claude는 앤트로픽이 만든 AI라 이해관계 있음, 사실만 기록)",
     "사실",
-    "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p"
+    "https://kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today"
    ],
    [
-    "12/4 엔비디아 10-Q 지연·내부 통제 '중대한 취약점' 공시 → 나스닥100 −2.6%, 반도체 ETF −6.6%, 코어위브·네비우스 −11~−12%, 오라클 −9% — AI 거래 심리가 여전히 취약",
+    "대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 위와 같은 이해관계), 스페이스X 상장 등",
     "사실",
-    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
+    "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p"
    ],
    [
     "금리 인상기 — 이익이 먼 성장주일수록 더 크게 할인되는 국면",
@@ -74,48 +79,48 @@
   ],
   "geo": [
    [
-    "엔비디아 CEO 사임 등 기술주 충격이 위험 자산 전반으로 전이(11/12)",
+    "작성자 Claude는 앤트로픽이 만든 AI — 앤트로픽의 암호 연구가 언급된 부분은 이해관계가 있어 사실만 기록",
     "사실",
-    "https://www.forklog.com/en/news/bitcoin-slides-toward-71000-as-nvidia-shakeup-and-msci-exclusion-of-strategy-weigh"
+    "https://theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534"
    ]
   ]
  },
  "narrative": {
-  "mega": "디지털 결제는 구조적 성장(결제망), 가상자산은 유동성 자산 — 둘을 같은 '핀테크'로 묶으면 안 된다.",
+  "mega": "디지털 결제는 구조적 성장(결제망), 가상자산은 유동성 자산 — 둘을 같은 '핀테크'로 묶으면 안 된다. 이번 하락장에서 그 차이가 숫자로 확인됐다.",
   "axes": [
    [
     "사실",
     "보통",
-    "결제망 성장 견조 vs 가상자산 가격 −42%",
-    "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
+    "결제망 성장 유지(비자 +10%) vs 비트코인 고점 대비 약 −51%",
+    "https://www.tikr.com/blog/visa-cfo-trust-is-the-unlock-for-agentic-commerce-the-stock-is-already-up-23-this-year"
    ],
    [
     "정책",
-    "보통",
-    "현물 ETF·스테이블코인 제도화는 진전, 금리는 역풍 (추정)",
-    ""
+    "약함",
+    "금리 인상 지속 + 양자 내성 암호 전환 압박 — 비트코인은 프로토콜 변경(합의)이 느린 구조 (추정)",
+    "https://theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534"
    ],
    [
     "트렌드",
     "약함",
-    "ETF 유출·레버리지 청산 — 투기 수요 후퇴",
-    "https://www.forklog.com/en/news/bitcoin-slides-toward-71000-as-nvidia-shakeup-and-msci-exclusion-of-strategy-weigh"
+    "11월 ETF 사상 최대 유출, 12/12 반등은 파생상품 주도(현물은 순매도)",
+    "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
    ]
   ],
-  "priced": 25,
+  "priced": 30,
   "priced_why": [
-   "가상자산 관련주 −55~−63% — 비관 상당 반영 (추정)",
+   "가상자산 관련주 −46~−69% — 비관 상당 반영. 다만 양자 위험은 '얼마나 반영됐는지' 측정 불가 (추정)",
    "추정"
   ],
   "up": [
-   "연준 인상 종료 → 유동성 회복",
+   "연준 인상 종료 신호 → 유동성 회복",
    "ETF 순유입 전환",
-   "스테이블코인 규제 정비로 결제 확대"
+   "비트코인 양자 내성 서명 전환 로드맵 합의"
   ],
   "down": [
-   "추가 금리 인상",
-   "스트래티지 등 대량 보유자의 추가 매도",
-   "거래소 사고·규제 강화"
+   "2027년 두 번 추가 인상 현실화",
+   "양자 관련 추가 연구·경고",
+   "대량 보유자(스트래티지 등)의 비트코인 매도"
   ]
  },
  "chain": [
@@ -126,21 +131,21 @@
    "when": "지금",
    "dur": "장기",
    "why": [
-    "양강 네트워크 효과 — 결제액 $4.1조/분기",
+    "양강 네트워크 효과 — 분기 결제액 $4.1조, 연말 소비 시즌에도 성장 유지",
     "사실",
-    "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
+    "https://www.tikr.com/blog/visa-cfo-trust-is-the-unlock-for-agentic-commerce-the-stock-is-already-up-23-this-year"
    ]
   },
   {
-   "layer": "L2 가상자산 거래·보관",
-   "desc": "거래소·수탁·스테이블코인",
+   "layer": "L2 가상자산 거래·보관·증권 앱",
+   "desc": "거래소·수탁·스테이블코인·리테일 증권",
    "neck": "보통",
    "when": "—",
    "dur": "—",
    "why": [
-    "코인베이스 미국 최대 — 이익이 가격·거래량에 연동",
+    "코인베이스·로빈후드 — 이익이 가격·거래량에 연동. 로빈후드는 옵션·예측 시장으로 분산",
     "사실",
-    "https://www.newsbytesapp.com/news/business/coinbase-q3-2026-net-income-rises-66-to-719-million/tldr"
+    "https://fxnewsgroup.com/forex-news/retail-forex/robinhood-revenues-tick-up-9-to-record-1-42-billion-in-q3-2026-profits-fall/"
    ]
   },
   {
@@ -150,9 +155,9 @@
    "when": "—",
    "dur": "—",
    "why": [
-    "스트래티지 MSCI 제외 — 레버리지 비트코인 대리 투자의 위험 노출",
+    "스트래티지 평균 단가 약 $75,400 vs 비트코인 약 $48,000 — 약 36% 평가손. 12월 초 비트코인 한때 약 $40,800(보도)",
     "사실",
-    "https://www.forklog.com/en/news/bitcoin-slides-toward-71000-as-nvidia-shakeup-and-msci-exclusion-of-strategy-weigh"
+    "https://airdropalert.com/blogs/is-strategy-in-trouble/"
    ]
   }
  ],
@@ -165,7 +170,7 @@
    "products": "결제 처리 네트워크, 해외 결제, 부가 서비스",
    "customers": "카드 발급 은행·가맹점",
    "growth": [
-    "회계 4분기 순매출 $121억(+13%), 조정 EPS $3.48(+17%), 결제액 $4.1조(+9%), 해외 결제 +14%. FY27 매출·EPS 두 자릿수 초반 성장 가이던스",
+    "회계 4분기 순매출 $121억(+13%), 조정 EPS $3.48(+17%). FY27 매출 두 자릿수 초반·EPS 두 자릿수 초반~10%대 초반 성장 가이던스(회계 2분기가 저점). 4분기 들어 미국 결제 약 +10%·해외 약 +14% 유지(12/1)",
     "사실"
    ],
    "v": {
@@ -174,7 +179,7 @@
      "추정"
     ],
     "sub": [
-     "마스터카드·실시간 결제·스테이블코인이 잠재 대안",
+     "마스터카드·실시간 결제·스테이블코인·AI 에이전트 결제가 잠재 대안이자 기회",
      "추정"
     ],
     "grade": "A",
@@ -192,50 +197,51 @@
      "추정"
     ],
     "mgmt": [
-     "모름",
-     "모름"
+     "CFO 크리스 서 — 'AI 에이전트 결제의 열쇠는 신뢰'(12/1)",
+     "사실"
     ],
     "geo": [
      "수수료 규제(미국·EU) (추정)",
      "추정"
     ],
     "val": [
-     "시총 약 $7,500억, 선행 PER 약 23배, 고점 대비 −8%",
+     "시총 약 $8,000억, 선행 PER 약 25배(1년 중 높은 편), 52주 고점 대비 −3%",
      "사실"
     ]
    },
    "sc": {
     "best": {
-     "assume": "디지털 결제 확대 + 부가 서비스 성장",
-     "evidence": "매출 +13%",
+     "assume": "디지털·AI 에이전트 결제 확대 + 부가 서비스 성장",
+     "evidence": "결제액 +10%",
      "weak": "규제",
      "rerate": "—",
-     "mult": 1.6
+     "mult": 1.5
     },
     "base": {
-     "assume": "두 자릿수 초반 성장",
+     "assume": "두 자릿수 초반 성장, PER 유지",
      "evidence": "FY27 가이던스",
-     "why_weak": "PER 23배",
-     "mult": 1.2
+     "why_weak": "PER 25배 — 하락장에서 오른 '안전 자산'이라 기대가 높음",
+     "mult": 1.15
     },
     "worst": {
-     "assume": "수수료 규제 + 소비 둔화",
+     "assume": "수수료 규제 + 소비 둔화 + PER 정상화",
      "risks": "규제·경기",
      "evidence": "—",
-     "loss": "성장 둔화",
-     "mult": 0.75
+     "loss": "성장 둔화 + 몸값 축소",
+     "mult": 0.72
     }
    },
    "cls": "핵심 후보(병목 직접)",
-   "good_if": "결제액 성장 8%+ 유지",
-   "break_if": "미국 수수료 상한 규제 통과",
+   "good_if": "결제액 성장 8%+ 유지, 1월 말 실적에서 가이던스 유지",
+   "break_if": "미국 수수료 상한 규제 통과, 결제액 성장 한 자릿수 중반 아래",
    "ev": {
-    "g": 1.6,
-    "l": 0.75,
+    "g": 1.5,
+    "l": 0.72,
     "pg": 55
    },
    "src": [
-    "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
+    "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes",
+    "https://www.tikr.com/blog/visa-cfo-trust-is-the-unlock-for-agentic-commerce-the-stock-is-already-up-23-this-year"
    ],
    "m": {
     "px": 429.4,
@@ -610,15 +616,15 @@
      "inst": 0.89842004,
      "next_rev": 12198225640,
      "next_eps": 3.62574,
-     "earn": "2027-01-26"
+     "earn": "2027-01-27"
     },
     "ev": {
-     "G": 0.6000000000000001,
-     "L": -0.25,
+     "G": 0.5,
+     "L": -0.28,
      "pG": 0.55,
-     "value": 0.21750000000000008,
-     "ratio": 2.4000000000000004,
-     "be": 0.2941176470588235,
+     "value": 0.14900000000000002,
+     "ratio": 1.7857142857142856,
+     "be": 0.358974358974359,
      "ideal": false
     }
    },
@@ -630,6 +636,478 @@
    }
   },
   {
+   "t": "HOOD",
+   "name": "로빈후드",
+   "exch": "Nasdaq",
+   "layer": "L2 리테일 증권·가상자산·예측 시장",
+   "products": "옵션·주식·가상자산 거래, 예측 시장, 순이자 수익, 골드 구독",
+   "customers": "개인 투자자(자금 있는 고객 2,870만 명)",
+   "growth": [
+    "3분기 매출 $14.2억(+12%, 사상 최대), 순이익 $4.76억(−14%), EPS $0.51. 거래 매출 $8.67억(+19%: 옵션 $3.99억·예측 시장 $1.73억·주식 $1.21억·가상자산 $1.2억), 순이자 $4.15억(−9%). 플랫폼 자산 $3,960억(+19%)",
+    "사실"
+   ],
+   "v": {
+    "pos": [
+     "젊은 리테일 투자자 기반 + 신상품 속도 (추정)",
+     "추정"
+    ],
+    "sub": [
+     "다른 증권사·거래소로 쉽게 옮길 수 있음",
+     "추정"
+    ],
+    "grade": "B",
+    "grade_why": "개인 고객 — 분기 순입금 $157억",
+    "capa": [
+     "—",
+     "추정"
+    ],
+    "fin": [
+     "모름 — 이번에 확인 못 함",
+     "모름"
+    ],
+    "dil": [
+     "중간 — 주식 보상 (추정)",
+     "추정"
+    ],
+    "mgmt": [
+     "CEO 블라드 테네브 (확인 못 한 최근 발언)",
+     "모름"
+    ],
+    "geo": [
+     "예측 시장·가상자산 규제 의존",
+     "추정"
+    ],
+    "val": [
+     "시총 약 $600억, 선행 PER 약 20배, 52주 고점 대비 −46%",
+     "사실"
+    ]
+   },
+   "sc": {
+    "best": {
+     "assume": "거래 회복 + 예측 시장·해외 확장",
+     "evidence": "매출 사상 최대",
+     "weak": "거래 의존",
+     "rerate": "가상자산 반등",
+     "mult": 2.2
+    },
+    "base": {
+     "assume": "매출 정체, 금리 수익 감소",
+     "evidence": "순이자 −9%",
+     "why_weak": "이익 감소 추세",
+     "mult": 1.0
+    },
+    "worst": {
+     "assume": "리테일 거래 급감 + 예측 시장 규제",
+     "risks": "거래량·규제",
+     "evidence": "가상자산 매출 절반",
+     "loss": "이익 급감",
+     "mult": 0.5
+    }
+   },
+   "cls": "관찰 — 거래 사이클",
+   "good_if": "4분기 거래 매출 유지 + 순입금 지속",
+   "break_if": "옵션·예측 시장 거래 급감, 예측 시장 규제",
+   "ev": {
+    "g": 2.2,
+    "l": 0.5,
+    "pg": 40
+   },
+   "src": [
+    "https://fxnewsgroup.com/forex-news/retail-forex/robinhood-revenues-tick-up-9-to-record-1-42-billion-in-q3-2026-profits-fall/"
+   ],
+   "m": {
+    "px": 67.13,
+    "cur": "USD",
+    "day": "2026-12-11",
+    "mcap": 60449976320,
+    "adv": 1442785358,
+    "ps": 11.894918,
+    "rev": 5081999872,
+    "rev_g": 0.118,
+    "ma50": 85.49,
+    "ma200": 90.43,
+    "rsi": 39.2,
+    "hi52": 124.72,
+    "lo52": 62.17,
+    "mom121": -0.3765295625251529,
+    "wk": [
+     [
+      "2025-12-07",
+      131.95
+     ],
+     [
+      "2025-12-14",
+      119.5
+     ],
+     [
+      "2025-12-21",
+      121.35
+     ],
+     [
+      "2025-12-28",
+      118.13
+     ],
+     [
+      "2026-01-04",
+      115.21
+     ],
+     [
+      "2026-01-11",
+      115.27
+     ],
+     [
+      "2026-01-18",
+      108.74
+     ],
+     [
+      "2026-01-25",
+      106.99
+     ],
+     [
+      "2026-02-01",
+      99.48
+     ],
+     [
+      "2026-02-08",
+      82.82
+     ],
+     [
+      "2026-02-15",
+      75.97
+     ],
+     [
+      "2026-02-22",
+      76.11
+     ],
+     [
+      "2026-03-01",
+      75.85
+     ],
+     [
+      "2026-03-08",
+      77.09
+     ],
+     [
+      "2026-03-15",
+      73.39
+     ],
+     [
+      "2026-03-22",
+      70.89
+     ],
+     [
+      "2026-03-29",
+      66.02
+     ],
+     [
+      "2026-04-05",
+      68.9
+     ],
+     [
+      "2026-04-12",
+      69.19
+     ],
+     [
+      "2026-04-19",
+      90.75
+     ],
+     [
+      "2026-04-26",
+      84.71
+     ],
+     [
+      "2026-05-03",
+      73.66
+     ],
+     [
+      "2026-05-10",
+      77.03
+     ],
+     [
+      "2026-05-17",
+      77.14
+     ],
+     [
+      "2026-05-24",
+      73.64
+     ],
+     [
+      "2026-05-31",
+      94.3
+     ],
+     [
+      "2026-06-07",
+      82.47
+     ],
+     [
+      "2026-06-14",
+      93.19
+     ],
+     [
+      "2026-06-21",
+      108.15
+     ],
+     [
+      "2026-06-28",
+      98.69
+     ],
+     [
+      "2026-07-05",
+      112.73
+     ],
+     [
+      "2026-07-12",
+      111.97
+     ],
+     [
+      "2026-07-19",
+      99.96
+     ],
+     [
+      "2026-07-26",
+      94.91
+     ],
+     [
+      "2026-08-02",
+      86.56
+     ],
+     [
+      "2026-08-09",
+      93.29
+     ],
+     [
+      "2026-08-16",
+      95.56
+     ],
+     [
+      "2026-08-23",
+      108.13
+     ],
+     [
+      "2026-08-30",
+      104.26
+     ],
+     [
+      "2026-09-06",
+      122.11
+     ],
+     [
+      "2026-09-13",
+      112.57
+     ],
+     [
+      "2026-09-20",
+      119.82
+     ],
+     [
+      "2026-09-27",
+      119.4
+     ],
+     [
+      "2026-10-04",
+      112.74
+     ],
+     [
+      "2026-10-11",
+      109.02
+     ],
+     [
+      "2026-10-18",
+      98.87
+     ],
+     [
+      "2026-10-25",
+      95.07
+     ],
+     [
+      "2026-11-01",
+      84.99
+     ],
+     [
+      "2026-11-08",
+      80.91
+     ],
+     [
+      "2026-11-15",
+      77.86
+     ],
+     [
+      "2026-11-22",
+      62.17
+     ],
+     [
+      "2026-11-29",
+      67.92
+     ],
+     [
+      "2026-12-06",
+      69.06
+     ],
+     [
+      "2026-12-13",
+      67.13
+     ]
+    ],
+    "formulas": [
+     {
+      "k": "trend200",
+      "ok": false,
+      "t": "200일선 아래 (-26%)",
+      "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
+     },
+     {
+      "k": "overheat",
+      "ok": true,
+      "t": "이미 많이 오른 자리 아님",
+      "why": "주식 5만 건(2015~2026): 50일선 +8%↑ & RSI 65↑ 자리는 평균 +0.07R로 최하위"
+     },
+     {
+      "k": "calm",
+      "ok": false,
+      "t": "덜 오른 자리(50일선 0~5% 위·RSI≤65·MACD↑) 아님",
+      "why": "같은 5만 건: 세 조건을 모두 갖춘 자리 +0.19R vs 나머지 +0.14R, 앞·뒤 기간 모두 같음"
+     },
+     {
+      "k": "mom",
+      "ok": false,
+      "t": "12-1 모멘텀 -38%",
+      "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
+     }
+    ],
+    "fin": {
+     "q": [
+      {
+       "q": "2025-09-30",
+       "rev": null,
+       "gp": 1067000000.0,
+       "op": 635000000.0,
+       "ni": 556000000.0,
+       "rnd": 237000000.0,
+       "ocf": -1576000000.0,
+       "capex": -12000000.0,
+       "fcf": -1588000000.0,
+       "sbc": 78000000.0,
+       "cash": 14609000000.0,
+       "debt": 15666000000.0,
+       "sh": 898668362.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
+       "q": "2025-12-31",
+       "rev": null,
+       "gp": 982000000.0,
+       "op": 650000000.0,
+       "ni": 605000000.0,
+       "rnd": 232000000.0,
+       "ocf": -937000000.0,
+       "capex": -13000000.0,
+       "fcf": -950000000.0,
+       "sbc": 76000000.0,
+       "cash": 10451000000.0,
+       "debt": 11626000000.0,
+       "sh": 901328432.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
+       "q": "2026-03-31",
+       "rev": null,
+       "gp": 860000000.0,
+       "op": 411000000.0,
+       "ni": 350000000.0,
+       "rnd": 241000000.0,
+       "ocf": 2038000000.0,
+       "capex": -18000000.0,
+       "fcf": 2020000000.0,
+       "sbc": 92000000.0,
+       "cash": 12186000000.0,
+       "debt": 13387000000.0,
+       "sh": 901218559.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
+       "q": "2026-06-30",
+       "rev": null,
+       "gp": 1072000000.0,
+       "op": 574000000.0,
+       "ni": 561000000.0,
+       "rnd": 256000000.0,
+       "ocf": 720000000.0,
+       "capex": -24000000.0,
+       "fcf": 696000000.0,
+       "sbc": 105000000.0,
+       "cash": 16162000000.0,
+       "debt": 22706000000.0,
+       "sh": 899000000.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
+       "q": "2026-09-30",
+       "rev": null,
+       "gp": 1225000000.0,
+       "op": 685000000.0,
+       "ni": 468000000.0,
+       "rnd": 254000000.0,
+       "ocf": 1225000000.0,
+       "capex": -21000000.0,
+       "fcf": 1204000000.0,
+       "sbc": 80000000.0,
+       "cash": 15733000000.0,
+       "debt": 22140000000.0,
+       "sh": 901452039.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": 0.0030975575837619562
+      }
+     ],
+     "ttm_rev": 0,
+     "ttm_fcf": 2970000000.0,
+     "burn_q": null,
+     "runway_q": null
+    },
+    "street": {
+     "target": 121.00226,
+     "n": 31,
+     "rec": "buy",
+     "short": 0.051999997,
+     "ev": 58249977856,
+     "emp": 2900,
+     "insider": 0.0074199997,
+     "inst": 0.81153,
+     "next_rev": 1516088890,
+     "next_eps": 0.64672,
+     "earn": "2027-02-11"
+    },
+    "ev": {
+     "G": 1.2000000000000002,
+     "L": -0.5,
+     "pG": 0.4,
+     "value": 0.1800000000000001,
+     "ratio": 2.4000000000000004,
+     "be": 0.2941176470588235,
+     "ideal": false
+    }
+   },
+   "about": {
+    "what": "모바일 중심 리테일 증권사. 주식·옵션·가상자산 거래에 예측 시장·구독(골드)·은행형 서비스를 붙여 '개인 금융 앱'으로 확장 중.",
+    "makes": "거래 매출(옵션 최대, 예측 시장·주식·가상자산), 고객 현금·증거금의 순이자 수익, 골드 구독료.",
+    "why": "젊은 개인 투자자의 주 거래 창구 — 신상품(예측 시장 등)을 가장 빨리 붙이는 플랫폼.",
+    "edge": "플랫폼 자산 +19%·매출 사상 최대 vs 이익 감소·거래 사이클 의존"
+   }
+  },
+  {
    "t": "COIN",
    "name": "코인베이스",
    "exch": "Nasdaq",
@@ -637,7 +1115,7 @@
    "products": "가상자산 거래, 수탁, USDC 이자 수익, 파생상품",
    "customers": "개인·기관·ETF 운용사(수탁)",
    "growth": [
-    "3분기 매출 $12.0억(예상 소폭 하회), 순이익 $7.19억(+66%), EPS $2.51",
+    "3분기 매출 약 $12억(전년비 약 −35%), 거래 매출 $5.9억(−44%, 순매출의 약 절반), 순이익 $7.19억. 현금 $86억, 자사주 매입 잔여 $20억. 2026 조정 EPS 컨센서스 −$0.26(적자)",
     "사실"
    ],
    "v": {
@@ -652,12 +1130,12 @@
     "grade": "A",
     "grade_why": "ETF 운용사 수탁 계약 (추정)",
     "capa": [
-     "—",
-     "추정"
+     "CEO가 양자 내성 보호 '코드 레드' 선언(12/5) — 비용은 연 비용 가이던스 $42~44.5억 대비 작다는 평가",
+     "사실"
     ],
     "fin": [
-     "모름",
-     "모름"
+     "현금 $86억",
+     "사실"
     ],
     "dil": [
      "중간 (추정)",
@@ -672,14 +1150,14 @@
      "추정"
     ],
     "val": [
-     "시총 약 $270억, 선행 PER 약 42배, 고점 대비 −63%",
+     "시총 약 $260억, 52주 고점 대비 −64%, 주가순자산 약 1.9배",
      "사실"
     ]
    },
    "sc": {
     "best": {
      "assume": "가상자산 강세장 복귀",
-     "evidence": "수탁·USDC 다각화",
+     "evidence": "수탁·USDC 다각화, 현금 $86억",
      "weak": "가격 의존",
      "rerate": "ETF 유입 전환",
      "mult": 3.0
@@ -687,27 +1165,28 @@
     "base": {
      "assume": "가격 횡보, 거래량 감소",
      "evidence": "—",
-     "why_weak": "거래 수수료 감소",
-     "mult": 1.0
+     "why_weak": "거래 수수료 −44%",
+     "mult": 0.9
     },
     "worst": {
-     "assume": "장기 약세장",
-     "risks": "가격·규제",
-     "evidence": "비트코인 −42%",
-     "loss": "매출 급감",
+     "assume": "장기 약세장 + 양자 우려 지속",
+     "risks": "가격·규제·양자",
+     "evidence": "비트코인 고점 대비 약 −51%",
+     "loss": "매출 추가 급감",
      "mult": 0.4
     }
    },
    "cls": "투기 — 가격 사이클",
    "good_if": "비트코인 추세 회복(50일선 위) + ETF 순유입",
-   "break_if": "추가 하락·규제 악재",
+   "break_if": "추가 하락, 4분기 거래 매출 추가 감소",
    "ev": {
     "g": 3.0,
     "l": 0.4,
-    "pg": 35
+    "pg": 33
    },
    "src": [
-    "https://www.newsbytesapp.com/news/business/coinbase-q3-2026-net-income-rises-66-to-719-million/tldr"
+    "https://techflowpost.com/en-US/newsletter/141952",
+    "https://www.tikr.com/blog/coinbase-sinks-15-in-a-week-to-a-52-week-low-but-its-ceo-says-no-immediate-threat-time-to-buy"
    ],
    "m": {
     "px": 97.53,
@@ -1082,13 +1561,13 @@
      "inst": 0.66573,
      "next_rev": 1282679220,
      "next_eps": -0.09433,
-     "earn": "2027-02-11"
+     "earn": "2027-02-12"
     },
     "ev": {
      "G": 2.0,
      "L": -0.6,
-     "pG": 0.35,
-     "value": 0.30999999999999994,
+     "pG": 0.33,
+     "value": 0.25800000000000006,
      "ratio": 3.3333333333333335,
      "be": 0.23076923076923075,
      "ideal": false
@@ -1098,7 +1577,7 @@
     "what": "미국 최대 규제 가상자산 거래소. 현물 ETF 수탁, USDC 이자 수익으로 다각화.",
     "makes": "거래 수수료(개인·기관), 구독·서비스(USDC 이자·스테이킹·수탁), 파생상품.",
     "why": "미국에서 기관·ETF가 가상자산을 보관·거래하는 대표 인프라.",
-    "edge": "이익은 비트코인 가격·거래량에 크게 연동 — 고점 대비 −63%"
+    "edge": "이익은 비트코인 가격·거래량에 크게 연동 — 3분기 거래 매출 −44%, 양자 암호 우려까지"
    }
   },
   {
@@ -1109,7 +1588,7 @@
    "products": "비트코인 보유(부채·우선주로 매입), 기업용 소프트웨어(소규모)",
    "customers": "—",
    "growth": [
-    "MSCI 글로벌 지수 제외 결정(11/30 장 마감 뒤), MSCI 추종 펀드 보유 약 3.1%. 비트코인 매도 보도",
+    "비트코인 853,000개(12/6, 평균 단가 약 $75,400) — 약 36% 평가손. 부채 $67억(전환사채, 가격 연동 강제 청산 구조 아님)·우선주 $119억, 연 이자·배당 $13.4억. 달러 자산 $45억(약 3년분). mNAV 1.03(12/4). 12/1 MSCI 미국 지수 제외",
     "사실"
    ],
    "v": {
@@ -1128,15 +1607,15 @@
      "추정"
     ],
     "fin": [
-     "부채·우선주로 비트코인 매입 — 하락기 압박 (추정)",
-     "추정"
+     "우선주 STRC가 액면 $100 대신 약 $87에 거래 — 조달 비용 상승",
+     "사실"
     ],
     "dil": [
-     "매우 높음 — 증자·전환사채 (추정)",
-     "추정"
+     "매우 높음 — 12/1~6에만 신주 약 440만 주($3.2억) 발행해 우선주 되사기",
+     "사실"
     ],
     "mgmt": [
-     "회장 마이클 세일러",
+     "회장 마이클 세일러 — 매도 없이 보유 유지, 'BTC 수익화 프로그램'(최대 $12.5억) 이사회 승인",
      "사실"
     ],
     "geo": [
@@ -1144,7 +1623,7 @@
      "모름"
     ],
     "val": [
-     "시총 약 $330억, 고점 대비 −60%",
+     "시총 약 $260억, 52주 고점 대비 −69%",
      "사실"
     ]
    },
@@ -1157,30 +1636,30 @@
      "mult": 3.0
     },
     "base": {
-     "assume": "비트코인 횡보",
-     "evidence": "—",
-     "why_weak": "지수 제외 매물",
-     "mult": 0.9
+     "assume": "비트코인 횡보, 배당을 위해 계속 증자",
+     "evidence": "현금 3년분",
+     "why_weak": "mNAV 1 근처 — 증자해도 주당 비트코인이 안 늘어남",
+     "mult": 0.8
     },
     "worst": {
-     "assume": "비트코인 추가 하락 + 강제 매도",
-     "risks": "레버리지",
-     "evidence": "보유분 매도 보도",
+     "assume": "비트코인 추가 하락 + mNAV 1 아래 + 비트코인 매도",
+     "risks": "레버리지·희석",
+     "evidence": "평가손 36%",
      "loss": "순자산 할인 확대",
-     "mult": 0.25
+     "mult": 0.2
     }
    },
-   "cls": "투기 — 조건 부족",
-   "good_if": "비트코인 추세 회복 + 추가 매도 없음",
-   "break_if": "비트코인 $50,000 아래, 추가 매도",
+   "cls": "부적합 — 가설 붕괴 조건 충족",
+   "good_if": "비트코인 $60,000 위 회복 + mNAV 1 이상 유지 + 비트코인 매도 없음",
+   "break_if": "이미 충족: 비트코인 $50,000 아래(11/21 기준 설정). 추가: mNAV 1 아래 고착, 배당 위해 비트코인 매도",
    "ev": {
     "g": 3.0,
-    "l": 0.25,
-    "pg": 25
+    "l": 0.2,
+    "pg": 20
    },
    "src": [
-    "https://www.forklog.com/en/news/bitcoin-slides-toward-71000-as-nvidia-shakeup-and-msci-exclusion-of-strategy-weigh",
-    "https://decrypt.co/369600/bitcoin-2-month-low-strategy-sells-btc-etfs-flip-negative-year?amp=1"
+    "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt36fbde4f9ee6bd70/6b1634a880e5414d9047dfdc/MSTR_Investor_Briefing_As_of_2026-12-06.pdf",
+    "https://airdropalert.com/blogs/is-strategy-in-trouble/"
    ],
    "m": {
     "px": 60.16,
@@ -1555,15 +2034,15 @@
      "inst": 0.62626,
      "next_rev": 128286210,
      "next_eps": -0.94,
-     "earn": "2027-02-04"
+     "earn": "2027-02-05"
     },
     "ev": {
      "G": 2.0,
-     "L": -0.75,
-     "pG": 0.25,
-     "value": -0.0625,
-     "ratio": 2.6666666666666665,
-     "be": 0.2727272727272727,
+     "L": -0.8,
+     "pG": 0.2,
+     "value": -0.2400000000000001,
+     "ratio": 2.5,
+     "be": 0.28571428571428575,
      "ideal": false
     }
    },
@@ -1571,20 +2050,14 @@
     "what": "기업용 소프트웨어 회사에서 비트코인을 재무 자산으로 대량 보유하는 회사로 전환(사명 스트래티지).",
     "makes": "실질 가치는 보유 비트코인 — 부채·우선주·증자로 매입 자금 조달.",
     "why": "주식으로 비트코인 레버리지 노출을 원하는 투자자의 대리 수단 — 현물 ETF로 대체 가능.",
-    "edge": "MSCI 지수 제외·보유분 매도 보도, 레버리지의 반대편"
+    "edge": "평균 단가 약 $75,400 vs 비트코인 약 $48,000, mNAV 1 근처 — 레버리지의 반대편"
    }
   }
  ],
  "excluded": [
   [
-   "로빈후드(HOOD)",
-   "3분기 '플랫폼 자산 $3,960억(+19%), 가상자산 매출 절반' 보도 제목만 확인 — 본문 미확인이라 제외",
-   "모름",
-   "https://cryptobriefing.com/robinhood-q3-platform-assets-396-billion/"
-  ],
-  [
    "마스터카드·페이팔·블록·소파이·어펌·인터랙티브브로커스",
-   "이번에 2026년 3분기 실적을 확인 못 해 제외",
+   "이번에 2026년 3분기 실적을 확인 못 해 제외 — 다음 갱신 때 검증",
    "모름",
    ""
   ]
@@ -1595,38 +2068,53 @@
    [
     "V"
    ],
-   "결제망 양강, 소비 견조"
+   "결제망 양강, 연말 소비 시즌에도 성장 유지. 대신 몸값(PER 25배)이 1년 중 높은 편"
+  ],
+  [
+   "관찰 — 거래 사이클",
+   [
+    "HOOD"
+   ],
+   "매출은 사상 최대지만 이익 감소, 가상자산 매출 절반"
   ],
   [
    "투기 — 가격 사이클",
    [
     "COIN"
    ],
-   "이익이 비트코인 가격·거래량에 연동"
+   "이익이 비트코인 가격·거래량에 연동 — 양자 우려까지 추가"
   ],
   [
-   "투기 — 조건 부족",
+   "부적합 — 가설 붕괴 조건 충족",
    [
     "MSTR"
    ],
-   "레버리지 비트코인 대리 — 지수 제외·매도 압력"
+   "11/21에 정한 붕괴 조건(비트코인 $50,000 아래) 발생. mNAV 1 근처라 증자로 비트코인을 늘리는 구조가 멈춤"
   ]
  ],
  "sources": [
   "https://247wallst.com/investing/2026/11/27/the-feds-preferred-inflation-gauge-just-hit-a-level-not-seen-since-2023-and-its-bad-news-for-wall-street/",
-  "https://cryptobriefing.com/robinhood-q3-platform-assets-396-billion/",
-  "https://decrypt.co/369600/bitcoin-2-month-low-strategy-sells-btc-etfs-flip-negative-year?amp=1",
-  "https://stockmarketwatch.com/bonds/reports/december-2026",
-  "https://stocktitan.net/articles/stock-market-today-live-december-4-2026",
+  "https://airdropalert.com/blogs/is-strategy-in-trouble/",
+  "https://assets.contentstack.io/v3/assets/bltf8d808d9b8cebd37/blt36fbde4f9ee6bd70/6b1634a880e5414d9047dfdc/MSTR_Investor_Briefing_As_of_2026-12-06.pdf",
+  "https://en.coin-turk.com/strategy-stock-falls-13yuzde-coinbase-drops-8yuzde-as-bitcoin-hits-two-year-low/",
+  "https://fxnewsgroup.com/forex-news/retail-forex/robinhood-revenues-tick-up-9-to-record-1-42-billion-in-q3-2026-profits-fall/",
+  "https://kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today",
+  "https://stockanalysis.com/news/cpi-inflation-november-2026/",
+  "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+  "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
+  "https://techflowpost.com/en-US/newsletter/141952",
+  "https://theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
   "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p",
   "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
-  "https://www.forklog.com/en/news/bitcoin-slides-toward-71000-as-nvidia-shakeup-and-msci-exclusion-of-strategy-weigh",
-  "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
+  "https://wisevoter.com/world/us/2026/12/12/us-spot-bitcoin-etfs-weekly-inflows-december-2026",
+  "https://www.briefs.co/news/bond-yields-barely-moved-after-fed-hike-as-traders-watch-inf/",
+  "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
-  "https://www.newsbytesapp.com/news/business/coinbase-q3-2026-net-income-rises-66-to-719-million/tldr",
+  "https://www.tikr.com/blog/coinbase-sinks-15-in-a-week-to-a-52-week-low-but-its-ceo-says-no-immediate-threat-time-to-buy",
+  "https://www.tikr.com/blog/visa-cfo-trust-is-the-unlock-for-agentic-commerce-the-stock-is-already-up-23-this-year",
   "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
  ],
- "metrics_at": "2026-12-12T23:03+00:00",
+ "metrics_at": "2026-12-13T05:27+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
@@ -1822,6 +2310,14 @@
   "플렉스 크레딧": "세일즈포스가 에이전트포스 사용량만큼 차감하는 선불 크레딧 — 좌석이 아닌 사용량 과금",
   "소버린 클라우드": "특정 국가 안에 데이터와 운영을 두도록 만든 클라우드 — 데이터 주권 규제 대응",
   "IEEPA": "국제비상경제권한법. 이 법을 근거로 한 관세가 법원에서 다퉈져 환급이 생기면 유통사 이익에 일회성으로 잡힘",
-  "회원비": "회원제 유통(코스트코·샘스클럽)의 연회비 수입 — 원가가 거의 없어 이익 기여가 매출 비중보다 훨씬 큼"
+  "회원비": "회원제 유통(코스트코·샘스클럽)의 연회비 수입 — 원가가 거의 없어 이익 기여가 매출 비중보다 훨씬 큼",
+  "mNAV": "시가총액 ÷ 보유 비트코인 가치. 1보다 높아야 증자로 주당 비트코인을 늘릴 수 있음 — 1 근처면 그 구조가 멈춤",
+  "양자 내성 암호": "양자컴퓨터로도 풀기 어렵게 설계한 새 암호(격자 기반 등). 비트코인 서명 방식(타원곡선)은 아직 해당 안 됨",
+  "예측 시장": "선거·경기 결과 등에 거는 계약을 사고파는 시장. 로빈후드의 새 거래 매출원",
+  "예대마진": "대출 이자율 − 예금 이자율. 은행 이익의 가장 큰 축",
+  "장단기 금리 차이": "10년 국채 금리 − 2년 국채 금리. 좁을수록(평평할수록) 은행이 짧게 빌려 길게 빌려주는 이익이 줄어듦",
+  "CET1": "보통주 자본 비율. 위험가중자산 대비 손실을 흡수할 최우선 자본 — 낮아지면 자사주 여력이 줄어듦",
+  "캐스케이드": "원심분리기 여러 대를 직렬로 이은 농축 단위. 개수가 곧 농축 능력",
+  "트레인": "LNG 액화 설비 한 줄(생산 라인). 트레인이 늘면 수출 능력이 늘어남"
  }
 }
