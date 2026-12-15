@@ -274,17 +274,17 @@
     "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11"
    ],
    "m": {
-    "px": 242.64,
+    "px": 242.28,
     "cur": "USD",
     "day": "2026-12-15",
-    "mcap": 85314289664,
-    "adv": 933262634,
-    "ps": 2.4909282,
+    "mcap": 85187706880,
+    "adv": 943578322,
+    "ps": 2.4872322,
     "rev": 34250000384,
     "rev_g": 0.454,
-    "ma50": 260.38,
+    "ma50": 260.37,
     "ma200": 273.33,
-    "rsi": 46.8,
+    "rsi": 46.6,
     "hi52": 364.08,
     "lo52": 225.93,
     "mom121": -0.20039943387078163,
@@ -507,7 +507,7 @@
      ],
      [
       "2026-12-20",
-      242.64
+      242.28
      ]
     ],
     "formulas": [
@@ -644,7 +644,7 @@
      "n": 23,
      "rec": "buy",
      "short": 0.0366,
-     "ev": 105985122304,
+     "ev": 108298706944,
      "emp": 15291,
      "insider": 0.00347,
      "inst": 0.85144997,
@@ -751,17 +751,17 @@
     "https://fnarena.com/2026/12/08/uranium-week-2026-disappoints-macro-shines/"
    ],
    "m": {
-    "px": 63.9,
+    "px": 63.81,
     "cur": "USD",
     "day": "2026-12-15",
-    "mcap": 27830558720,
-    "adv": 213150223,
-    "ps": 7.9992847,
+    "mcap": 27791360000,
+    "adv": 214290961,
+    "ps": 7.988018,
     "rev": 3479130880,
     "rev_g": 0.007,
     "ma50": 72.79,
     "ma200": 95.8,
-    "rsi": 42.0,
+    "rsi": 41.8,
     "hi52": 133.74,
     "lo52": 57.85,
     "mom121": -0.22690999645158927,
@@ -984,7 +984,7 @@
      ],
      [
       "2026-12-20",
-      63.9
+      63.81
      ]
     ],
     "formulas": [
@@ -1117,7 +1117,7 @@
      "runway_q": null
     },
     "street": {
-     "target": 112.72744,
+     "target": 112.64693,
      "n": 9,
      "rec": "buy",
      "short": null,
@@ -1227,17 +1227,17 @@
     "https://finviz.com/news/413784/bwxt-beats-on-margins-and-sets-a-firmer-2027-outlook-but-slowing-revenue-and-a-delayed-new-build-order-keep-the-stock-near-its-lows"
    ],
    "m": {
-    "px": 126.5,
+    "px": 126.27,
     "cur": "USD",
     "day": "2026-12-15",
-    "mcap": 11591046144,
-    "adv": 151934782,
-    "ps": 3.2191486,
+    "mcap": 11569513472,
+    "adv": 153945747,
+    "ps": 3.2131684,
     "rev": 3600655872,
     "rev_g": 0.1,
     "ma50": 127.98,
     "ma200": 171.52,
-    "rsi": 50.6,
+    "rsi": 50.3,
     "hi52": 237.18,
     "lo52": 108.54,
     "mom121": -0.29441256778452163,
@@ -1460,7 +1460,7 @@
      ],
      [
       "2026-12-20",
-      126.5
+      126.27
      ]
     ],
     "formulas": [
@@ -1705,19 +1705,19 @@
     "https://www.credenceresearch.com/news/centrus-energy-acquires-westerman-centrifuge-supplier"
    ],
    "m": {
-    "px": 70.09,
+    "px": 69.77,
     "cur": "USD",
     "day": "2026-12-15",
-    "mcap": 1445147136,
-    "adv": 64660118,
-    "ps": 3.1796417,
+    "mcap": 1438549248,
+    "adv": 65150306,
+    "ps": 3.165125,
     "rev": 454500000,
     "rev_g": -0.259,
-    "ma50": 101.31,
-    "ma200": 160.03,
-    "rsi": 33.3,
+    "ma50": 101.3,
+    "ma200": 160.02,
+    "rsi": 33.1,
     "hi52": 337.76,
-    "lo52": 70.09,
+    "lo52": 69.77,
     "mom121": -0.5832295848813898,
     "wk": [
      [
@@ -1938,7 +1938,7 @@
      ],
      [
       "2026-12-20",
-      70.09
+      69.77
      ]
     ],
     "formulas": [
@@ -2182,17 +2182,17 @@
     "https://stocktwits.com/news-articles/markets/equity/oklo-signs-multi-million-dollar-deals-with-zeno-power-a-look-at-the-key-highlights/cN5WkKjR9ML"
    ],
    "m": {
-    "px": 18.27,
+    "px": 18.23,
     "cur": "USD",
     "day": "2026-12-15",
-    "mcap": 3568917248,
-    "adv": 164553201,
-    "ps": 1162.1353,
+    "mcap": 3560129280,
+    "adv": 166115424,
+    "ps": 1159.2736,
     "rev": 3071000,
     "rev_g": null,
     "ma50": 24.61,
     "ma200": 45.57,
-    "rsi": 36.8,
+    "rsi": 36.7,
     "hi52": 105.31,
     "lo52": 18.13,
     "mom121": -0.726378396507549,
@@ -2415,7 +2415,7 @@
      ],
      [
       "2026-12-20",
-      18.27
+      18.23
      ]
     ],
     "formulas": [
@@ -2552,7 +2552,7 @@
      "n": 23,
      "rec": "buy",
      "short": 0.2079,
-     "ev": 1097861376,
+     "ev": 1062709312,
      "emp": 215,
      "insider": 0.14581001,
      "inst": 0.49446,
@@ -2658,20 +2658,20 @@
     "https://pulse2.com/vistra-q3-net-income-rises-to-1-14-billion-and-2027-guidance-is-initiated/"
    ],
    "m": {
-    "px": 129.32,
+    "px": 129.42,
     "cur": "USD",
     "day": "2026-12-15",
-    "mcap": 43890524160,
-    "adv": 575546418,
-    "ps": 2.13185,
+    "mcap": 43924459520,
+    "adv": 583979116,
+    "ps": 2.1334982,
     "rev": 20587999232,
     "rev_g": 0.277,
     "ma50": 136.92,
     "ma200": 147.89,
-    "rsi": 48.8,
+    "rsi": 48.9,
     "hi52": 179.39,
     "lo52": 112.89,
-    "mom121": -0.2135058982029796,
+    "mom121": -0.2135057562786642,
     "wk": [
      [
       "2025-12-07",
@@ -2891,14 +2891,14 @@
      ],
      [
       "2026-12-20",
-      129.32
+      129.42
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-13%)",
+      "t": "200일선 아래 (-12%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -3123,7 +3123,7 @@
   "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11",
   "https://zacks.com/stock/news/3025819/centrus-energy-q3-earnings-call-highlights-enrichment-expansion-progress"
  ],
- "metrics_at": "2026-12-15T20:56+00:00",
+ "metrics_at": "2026-12-15T23:48+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
