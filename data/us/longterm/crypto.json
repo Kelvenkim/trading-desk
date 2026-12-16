@@ -257,7 +257,7 @@
     "rsi": 55.0,
     "hi52": 439.72,
     "lo52": 293.82,
-    "mom121": 0.2256359924504332,
+    "mom121": 0.22563621058948935,
     "wk": [
      [
       "2025-12-07",
@@ -617,7 +617,7 @@
      "ev": 773224923136,
      "emp": 34800,
      "insider": 0.00122,
-     "inst": 0.89852,
+     "inst": 0.89853996,
      "next_rev": 12198225640,
      "next_eps": 3.62574,
      "earn": "2027-01-26"
@@ -1086,16 +1086,16 @@
      "runway_q": null
     },
     "street": {
-     "target": 120.26032,
+     "target": 119.29258,
      "n": 31,
      "rec": "buy",
      "short": 0.051999997,
      "ev": 55368409088,
      "emp": 2900,
      "insider": 0.0074199997,
-     "inst": 0.81128997,
+     "inst": 0.81131,
      "next_rev": 1505244110,
-     "next_eps": 0.61672,
+     "next_eps": 0.54048,
      "earn": "2027-02-10"
     },
     "ev": {
@@ -1563,16 +1563,16 @@
      "runway_q": null
     },
     "street": {
-     "target": 177.276,
+     "target": 175.276,
      "n": 35,
      "rec": "buy",
      "short": 0.1267,
      "ev": 21972938752,
      "emp": 4951,
      "insider": 0.01334,
-     "inst": 0.66576,
+     "inst": 0.66568,
      "next_rev": 1277387560,
-     "next_eps": -0.10767,
+     "next_eps": -0.10609,
      "earn": "2027-02-11"
     },
     "ev": {
@@ -2047,7 +2047,7 @@
      "ev": 37899411456,
      "emp": 1513,
      "insider": 0.00208,
-     "inst": 0.62629,
+     "inst": 0.62626,
      "next_rev": 128286210,
      "next_eps": -0.94,
      "earn": "2027-02-04"
@@ -2130,7 +2130,7 @@
   "https://www.tikr.com/blog/visa-cfo-trust-is-the-unlock-for-agentic-commerce-the-stock-is-already-up-23-this-year",
   "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
  ],
- "metrics_at": "2026-12-16T02:56+00:00",
+ "metrics_at": "2026-12-16T09:39+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

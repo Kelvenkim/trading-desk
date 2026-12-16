@@ -611,7 +611,7 @@
      "ev": 1244879126528,
      "emp": 50000,
      "insider": 0.0019400001,
-     "inst": 0.85764,
+     "inst": 0.85766,
      "next_rev": 24766839150,
      "next_eps": 11.25324,
      "earn": "2027-02-03"
@@ -727,7 +727,7 @@
     "rsi": 43.6,
     "hi52": 60.94,
     "lo52": 34.33,
-    "mom121": -0.15133576673029436,
+    "mom121": -0.1513358343185559,
     "wk": [
      [
       "2025-12-07",
@@ -1080,7 +1080,7 @@
      "runway_q": null
     },
     "street": {
-     "target": 44.647224,
+     "target": 44.678757,
      "n": 13,
      "rec": "hold",
      "short": 0.0117999995,
@@ -1563,7 +1563,7 @@
      "ev": 291843211264,
      "emp": 31500,
      "insider": 0.00239,
-     "inst": 0.85129,
+     "inst": 0.85132,
      "next_rev": 10471237210,
      "next_eps": 5.60859,
      "earn": "2027-02-02"
@@ -1623,7 +1623,7 @@
   "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
  ],
- "metrics_at": "2026-12-16T02:56+00:00",
+ "metrics_at": "2026-12-16T09:38+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

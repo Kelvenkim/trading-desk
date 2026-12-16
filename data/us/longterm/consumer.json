@@ -632,7 +632,7 @@
      "ev": 2903306928128,
      "emp": 1638000,
      "insider": 0.088599995,
-     "inst": 0.6915,
+     "inst": 0.69152,
      "next_rev": 244964608360,
      "next_eps": 2.49111,
      "earn": "2027-02-04"
@@ -1108,7 +1108,7 @@
      "ev": 389633507328,
      "emp": 470000,
      "insider": 0.00092,
-     "inst": 0.76481,
+     "inst": 0.76483,
      "next_rev": 39092684690,
      "next_eps": 2.76619,
      "earn": "2027-02-23"
@@ -1591,7 +1591,7 @@
      "ev": 1028707057664,
      "emp": 2100000,
      "insider": 0.44354,
-     "inst": 0.37972,
+     "inst": 0.37974,
      "next_rev": 200292307640,
      "next_eps": 0.77686,
      "earn": "2027-02-18"
@@ -2067,7 +2067,7 @@
      "ev": 434345279488,
      "emp": 355000,
      "insider": 0.00092,
-     "inst": 0.74482,
+     "inst": 0.74483,
      "next_rev": 75015550110,
      "next_eps": 4.93238,
      "earn": "2027-03-04"
@@ -2543,7 +2543,7 @@
      "ev": 159889522688,
      "emp": 300000,
      "insider": 0.0023999999,
-     "inst": 0.8126,
+     "inst": 0.81262,
      "next_rev": 20735277100,
      "next_eps": 1.72916,
      "earn": "2027-02-24"
@@ -2612,7 +2612,7 @@
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
  ],
- "metrics_at": "2026-12-16T02:56+00:00",
+ "metrics_at": "2026-12-16T09:38+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
