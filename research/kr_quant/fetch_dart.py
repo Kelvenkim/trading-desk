@@ -6,7 +6,7 @@
     companies.csv : 종목코드, 회사명, 시장(Y=코스피, K=코스닥), 업종코드
     fin.csv       : 사업보고서 기준 연간 재무 (당기순이익, 자산총계, 매출액, 영업이익, 공시일)
     shares.csv    : 사업보고서 기준 보통주 발행주식수, 자기주식수, 공시일
-- 이미 받은 파일이 있으면 이어서 받음 (하루 호출 한도 2만 회 대비).
+- 이미 받은 파일이 있으면 이어서 받음 (하루 호출 한도 2만 회 대비). 12/17: 주식수 이어받기 실행.
 """
 import os, io, sys, time, json, zipfile, csv, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
