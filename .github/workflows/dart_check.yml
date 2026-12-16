@@ -1,0 +1,12 @@
+name: dart-check
+on:
+  push:
+    paths: [".github/workflows/dart_check.yml", "scripts/dart_check.py"]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/dart_check.py
+        env:
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
