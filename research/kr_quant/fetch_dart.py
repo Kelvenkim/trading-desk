@@ -97,7 +97,7 @@ print("코스피+코스닥:", len(listed), flush=True)
 # 3) 연간 재무 (다중회사 주요계정, 100개씩)
 want = {"당기순이익": "net_income", "자산총계": "total_assets", "매출액": "revenue", "영업이익": "op_income", "자본총계": "equity", "부채총계": "liabilities"}
 fin = {(r["corp_code"], r["year"], r["fs_div"]): r for r in read_csv("fin.csv")}
-done_years = {r["year"] for r in fin.values()}
+done_years = {r["year"] for r in fin.values() if r.get("net_income") not in (None, "")}  # 12/17: 순이익 계정명이 '당기순이익(손실)'이라 빠졌던 것 다시 받기
 codes = [r["corp_code"] for r in listed]
 for y in YEARS:
     if str(y) in done_years:
@@ -107,7 +107,8 @@ for y in YEARS:
         for it in d.get("list", []) or []:
             key = (it["corp_code"], str(y), it.get("fs_div", ""))
             row = fin.setdefault(key, {"corp_code": it["corp_code"], "stock_code": it.get("stock_code", ""), "year": str(y), "fs_div": it.get("fs_div", ""), "rcept_date": it.get("rcept_no", "")[:8]})
-            col = want.get(it.get("account_nm", "").strip())
+            nm = it.get("account_nm", "").replace(" ", "").strip()
+            col = want.get(nm) or ("net_income" if nm.startswith("당기순이익") else None)
             if col and row.get(col) in (None, ""):
                 row[col] = num(it.get("thstrm_amount"))
     print("  재무", y, "완료 · 누적 행", len(fin), flush=True)
