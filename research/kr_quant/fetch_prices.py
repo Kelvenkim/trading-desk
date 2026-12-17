@@ -9,7 +9,7 @@ DATA = os.path.join(HERE, "data"); os.makedirs(DATA, exist_ok=True)
 comp = pd.read_csv(os.path.join(HERE, "dart", "companies.csv"), dtype=str)
 comp = comp[comp.corp_cls.isin(["Y", "K"])]
 tick = [s + (".KS" if c == "Y" else ".KQ") for s, c in zip(comp.stock_code, comp.corp_cls)]
-START = "2022-11-01"
+START = "2015-06-01"
 
 closes, vols, splits = [], [], []
 for k in range(0, len(tick), 150):

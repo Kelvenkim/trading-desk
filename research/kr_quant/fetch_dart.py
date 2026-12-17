@@ -17,7 +17,8 @@ if not KEY:
 BASE = "https://opendart.fss.or.kr/api/"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dart")
 os.makedirs(OUT, exist_ok=True)
-YEARS = [2022, 2023, 2024, 2025]
+YEARS = list(range(2015, 2026))  # 12/17: 2015년부터로 확장
+MAX_CALLS = int(os.environ.get("MAX_CALLS", "16000"))  # 하루 한도 2만 회 안쪽에서 끊고 다음 날 이어받기
 CALLS = 0
 
 
@@ -102,6 +103,8 @@ codes = [r["corp_code"] for r in listed]
 for y in YEARS:
     if str(y) in done_years:
         continue
+    if CALLS >= MAX_CALLS:
+        break
     for k in range(0, len(codes), 100):
         d = getj("fnlttMultiAcnt.json", corp_code=",".join(codes[k:k + 100]), bsns_year=y, reprt_code="11011")
         for it in d.get("list", []) or []:
@@ -120,6 +123,9 @@ has_fin = {(r["corp_code"], r["year"]) for r in fin.values()}
 todo = [(c, str(y)) for c in codes for y in YEARS if (c, str(y)) in has_fin and (c, str(y)) not in sh]
 print("주식수 받을 건수:", len(todo), flush=True)
 for i, (c, y) in enumerate(todo):
+    if CALLS >= MAX_CALLS:
+        print("오늘 호출 한도에서 멈춤 · 남은 건수", len(todo) - i, flush=True)
+        break
     d = getj("stockTotqySttus.json", corp_code=c, bsns_year=y, reprt_code="11011")
     row = {"corp_code": c, "year": y, "common": "", "treasury": "", "rcept_date": ""}
     for it in d.get("list", []) or []:
