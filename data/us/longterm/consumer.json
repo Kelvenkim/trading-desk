@@ -632,7 +632,7 @@
      "ev": 2897035395072,
      "emp": 1638000,
      "insider": 0.088599995,
-     "inst": 0.69152,
+     "inst": 0.6913,
      "next_rev": 244964608360,
      "next_eps": 2.49111,
      "earn": "2027-02-04"
@@ -748,7 +748,7 @@
     "rsi": 37.4,
     "hi52": 380.24,
     "lo52": 279.31,
-    "mom121": -0.005421290751443597,
+    "mom121": -0.0054212033114326985,
     "wk": [
      [
       "2025-12-07",
@@ -1108,7 +1108,7 @@
      "ev": 387837362176,
      "emp": 470000,
      "insider": 0.00092,
-     "inst": 0.76483,
+     "inst": 0.7647,
      "next_rev": 39092684690,
      "next_eps": 2.76619,
      "earn": "2027-02-23"
@@ -2067,7 +2067,7 @@
      "ev": 435099762688,
      "emp": 355000,
      "insider": 0.00092,
-     "inst": 0.74483,
+     "inst": 0.74472,
      "next_rev": 75015550110,
      "next_eps": 4.93238,
      "earn": "2027-03-04"
@@ -2612,7 +2612,7 @@
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
  ],
- "metrics_at": "2026-12-17T07:46+00:00",
+ "metrics_at": "2026-12-17T10:30+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
