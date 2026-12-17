@@ -1117,7 +1117,7 @@
      "runway_q": null
     },
     "street": {
-     "target": 112.41235,
+     "target": 112.40068,
      "n": 9,
      "rec": "buy",
      "short": null,
@@ -2671,7 +2671,7 @@
     "rsi": 49.8,
     "hi52": 179.39,
     "lo52": 112.89,
-    "mom121": -0.2218952766222484,
+    "mom121": -0.22189534759940233,
     "wk": [
      [
       "2025-12-07",
@@ -3123,7 +3123,7 @@
   "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11",
   "https://zacks.com/stock/news/3025819/centrus-energy-q3-earnings-call-highlights-enrichment-expansion-progress"
  ],
- "metrics_at": "2026-12-17T10:31+00:00",
+ "metrics_at": "2026-12-17T14:18+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
