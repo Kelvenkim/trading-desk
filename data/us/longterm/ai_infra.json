@@ -337,7 +337,7 @@
     "rsi": 50.0,
     "hi52": 1174.17,
     "lo52": 612.7,
-    "mom121": 0.12340577806812547,
+    "mom121": 0.12340587894800259,
     "wk": [
      [
       "2025-12-07",
@@ -2244,7 +2244,7 @@
     "rsi": 49.0,
     "hi52": 2063.66,
     "lo52": 881.77,
-    "mom121": 0.09460707501901777,
+    "mom121": 0.09460714416107141,
     "wk": [
      [
       "2025-12-07",
@@ -4649,7 +4649,7 @@
   "https://www.turbomachinerymag.com/view/ge-vernova-q3-2026-gas-power-backlog-122-gw-trench-acquisition",
   "https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders"
  ],
- "metrics_at": "2026-12-17T03:13+00:00",
+ "metrics_at": "2026-12-17T07:46+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

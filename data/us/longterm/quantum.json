@@ -4723,17 +4723,17 @@
     "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261110/20261109570000.pdf"
    ],
    "m": {
-    "px": 2254.0,
+    "px": 2252.5,
     "cur": "JPY",
     "day": "2026-12-17",
-    "mcap": 649602007040,
-    "adv": 4494579485,
-    "ps": 2.6693046,
+    "mcap": 649169731584,
+    "adv": 4602449555,
+    "ps": 2.6675284,
     "rev": 243360006144,
     "rev_g": 0.243,
-    "ma50": 2141.33,
+    "ma50": 2141.3,
     "ma200": 2255.4,
-    "rsi": 57.6,
+    "rsi": 57.5,
     "hi52": 2947.7,
     "lo52": 1612.31,
     "mom121": 0.3182953811528757,
@@ -4964,7 +4964,7 @@
      ],
      [
       "2026-12-20",
-      2254.0
+      2252.5
      ]
     ],
     "formulas": [
@@ -6108,7 +6108,7 @@
   "https://www.stocktitan.net/articles/stock-market-today-live-november-18-2026",
   "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-ushers-in-the-next-frontier-of-quantum-innovation/"
  ],
- "metrics_at": "2026-12-17T03:15+00:00",
+ "metrics_at": "2026-12-17T07:47+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

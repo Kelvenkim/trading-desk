@@ -748,7 +748,7 @@
     "rsi": 37.4,
     "hi52": 380.24,
     "lo52": 279.31,
-    "mom121": -0.0054212033114326985,
+    "mom121": -0.005421290751443597,
     "wk": [
      [
       "2025-12-07",
@@ -1231,7 +1231,7 @@
     "rsi": 34.1,
     "hi52": 133.61,
     "lo52": 102.43,
-    "mom121": 0.10649648463015438,
+    "mom121": 0.10649655751822218,
     "wk": [
      [
       "2025-12-07",
@@ -2612,7 +2612,7 @@
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
  ],
- "metrics_at": "2026-12-17T03:14+00:00",
+ "metrics_at": "2026-12-17T07:46+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
