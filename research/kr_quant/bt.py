@@ -53,7 +53,8 @@ fin = fin[fin.corp_code.isin(tk_of)]
 fin["tk"] = fin.corp_code.map(tk_of)
 
 month_ends = C.index.to_series().groupby(C.index.to_period("M")).max()
-rebal = [d for d in month_ends if pd.Timestamp("2023-11-30") <= d <= pd.Timestamp("2026-11-30")]
+BT_START = pd.Timestamp(os.environ.get("BT_START", "2023-11-30"))
+rebal = [d for d in month_ends if BT_START <= d <= pd.Timestamp("2026-11-30")]
 END = C.index.max()
 
 
@@ -118,7 +119,8 @@ below = (kq < ma20).shift(1).fillna(False)  # 어제 종가가 20일선 아래�
 summer = pd.Series(C.index.month.isin([5, 6, 7, 8, 9, 10]), index=C.index)
 s1y = {t: picks["S1"][t] for t in rebal if t.month == 12 or t == rebal[0]}
 
-out = {"기간": f"{rebal[0].date()} ~ {END.date()}", "월별": info, "결과": {}}
+out = {"기간": f"{rebal[0].date()} ~ {END.date()}", "월별": info, "결과": {}, "구간별(비용 1%)": {}}
+PERIODS = [("2016~2020 (책과 겹침)", "2016-01-01", "2020-12-31"), ("2021~2026", "2021-01-01", "2026-12-31")]
 for c in [0.005, 0.01, 0.02]:
     res = {
         "S0 소형주 전체": stats(run(picks["S0"], c)),
@@ -128,6 +130,12 @@ for c in [0.005, 0.01, 0.02]:
         "S3 S1 + 11~4월만": stats(run(picks["S1"], c, summer)),
     }
     out["결과"][f"왕복비용 {c*100:.1f}%"] = res
+    if c == 0.01:
+        series = {"S0 소형주 전체": run(picks["S0"], c), "S1 저PER 20 · 매월": run(picks["S1"], c), "S1y 저PER 20 · 1년 보유": run(s1y, c),
+                  "S2 S1 + 코스닥 20일선": run(picks["S1"], c, below), "S3 S1 + 11~4월만": run(picks["S1"], c, summer),
+                  "코스닥": IDX["^KQ11"].pct_change(), "코스피": IDX["^KS11"].pct_change()}
+        for pn, a, b in PERIODS:
+            out["구간별(비용 1%)"][pn] = {k: stats(v.loc[max(pd.Timestamp(a), rebal[0]):b].dropna().iloc[1:]) for k, v in series.items()}
 bench = {}
 for nm, col in [("코스닥", "^KQ11"), ("코스피", "^KS11")]:
     r = IDX[col].loc[rebal[0]:].pct_change().dropna(); bench[nm] = stats(r)

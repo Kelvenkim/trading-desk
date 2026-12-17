@@ -1,382 +1,1116 @@
 {
- "기간": "2023-11-30 ~ 2026-12-16",
+ "기간": "2016-03-31 ~ 2026-12-17",
  "월별": [
   {
-   "date": "2023-11-30",
-   "universe": 1922,
-   "small": 385,
-   "cap_cut_억": 547,
+   "date": "2016-03-31",
+   "universe": 949,
+   "small": 190,
+   "cap_cut_억": 513,
+   "median_per_pick": 5.21
+  },
+  {
+   "date": "2016-04-29",
+   "universe": 967,
+   "small": 194,
+   "cap_cut_억": 532,
+   "median_per_pick": 4.73
+  },
+  {
+   "date": "2016-05-31",
+   "universe": 1254,
+   "small": 251,
+   "cap_cut_억": 515,
+   "median_per_pick": 2.55
+  },
+  {
+   "date": "2016-06-30",
+   "universe": 1266,
+   "small": 254,
+   "cap_cut_억": 501,
+   "median_per_pick": 2.74
+  },
+  {
+   "date": "2016-07-29",
+   "universe": 1265,
+   "small": 253,
+   "cap_cut_억": 539,
+   "median_per_pick": 2.63
+  },
+  {
+   "date": "2016-08-31",
+   "universe": 1269,
+   "small": 254,
+   "cap_cut_억": 531,
+   "median_per_pick": 2.64
+  },
+  {
+   "date": "2016-09-30",
+   "universe": 1273,
+   "small": 255,
+   "cap_cut_억": 550,
+   "median_per_pick": 2.43
+  },
+  {
+   "date": "2016-10-31",
+   "universe": 1273,
+   "small": 255,
+   "cap_cut_억": 503,
+   "median_per_pick": 2.35
+  },
+  {
+   "date": "2016-11-30",
+   "universe": 1280,
+   "small": 256,
+   "cap_cut_억": 486,
+   "median_per_pick": 2.1
+  },
+  {
+   "date": "2016-12-29",
+   "universe": 1280,
+   "small": 256,
+   "cap_cut_억": 510,
+   "median_per_pick": 2.05
+  },
+  {
+   "date": "2017-01-31",
+   "universe": 1283,
+   "small": 257,
+   "cap_cut_억": 503,
+   "median_per_pick": 1.75
+  },
+  {
+   "date": "2017-02-28",
+   "universe": 1289,
+   "small": 258,
+   "cap_cut_억": 486,
+   "median_per_pick": 1.89
+  },
+  {
+   "date": "2017-03-31",
+   "universe": 1311,
+   "small": 263,
+   "cap_cut_억": 504,
+   "median_per_pick": 2.39
+  },
+  {
+   "date": "2017-04-28",
+   "universe": 1376,
+   "small": 276,
+   "cap_cut_억": 544,
+   "median_per_pick": 5.12
+  },
+  {
+   "date": "2017-05-31",
+   "universe": 1400,
+   "small": 280,
+   "cap_cut_억": 534,
+   "median_per_pick": 3.02
+  },
+  {
+   "date": "2017-06-30",
+   "universe": 1405,
+   "small": 281,
+   "cap_cut_억": 549,
+   "median_per_pick": 2.85
+  },
+  {
+   "date": "2017-07-31",
+   "universe": 1409,
+   "small": 282,
+   "cap_cut_억": 520,
+   "median_per_pick": 2.55
+  },
+  {
+   "date": "2017-08-31",
+   "universe": 1409,
+   "small": 282,
+   "cap_cut_억": 509,
+   "median_per_pick": 2.56
+  },
+  {
+   "date": "2017-09-29",
+   "universe": 1416,
+   "small": 284,
+   "cap_cut_억": 467,
+   "median_per_pick": 2.17
+  },
+  {
+   "date": "2017-10-31",
+   "universe": 1416,
+   "small": 284,
+   "cap_cut_억": 467,
+   "median_per_pick": 2.12
+  },
+  {
+   "date": "2017-11-30",
+   "universe": 1415,
+   "small": 283,
+   "cap_cut_억": 479,
+   "median_per_pick": 2.27
+  },
+  {
+   "date": "2017-12-28",
+   "universe": 1424,
+   "small": 285,
+   "cap_cut_억": 470,
+   "median_per_pick": 2.01
+  },
+  {
+   "date": "2018-01-31",
+   "universe": 1442,
+   "small": 289,
+   "cap_cut_억": 510,
+   "median_per_pick": 2.56
+  },
+  {
+   "date": "2018-02-28",
+   "universe": 1442,
+   "small": 289,
+   "cap_cut_억": 516,
+   "median_per_pick": 2.62
+  },
+  {
+   "date": "2018-03-30",
+   "universe": 1441,
+   "small": 289,
+   "cap_cut_억": 516,
+   "median_per_pick": 2.49
+  },
+  {
+   "date": "2018-04-30",
+   "universe": 1494,
+   "small": 299,
+   "cap_cut_억": 587,
+   "median_per_pick": 5.1
+  },
+  {
+   "date": "2018-05-31",
+   "universe": 1508,
+   "small": 302,
+   "cap_cut_억": 590,
+   "median_per_pick": 4.6
+  },
+  {
+   "date": "2018-06-29",
+   "universe": 1526,
+   "small": 306,
+   "cap_cut_억": 543,
+   "median_per_pick": 3.71
+  },
+  {
+   "date": "2018-07-31",
+   "universe": 1532,
+   "small": 307,
+   "cap_cut_억": 520,
+   "median_per_pick": 3.23
+  },
+  {
+   "date": "2018-08-31",
+   "universe": 1537,
+   "small": 308,
+   "cap_cut_억": 545,
+   "median_per_pick": 3.42
+  },
+  {
+   "date": "2018-09-28",
+   "universe": 1541,
+   "small": 309,
+   "cap_cut_억": 535,
+   "median_per_pick": 3.23
+  },
+  {
+   "date": "2018-10-31",
+   "universe": 1541,
+   "small": 309,
+   "cap_cut_억": 421,
+   "median_per_pick": 2.33
+  },
+  {
+   "date": "2018-11-30",
+   "universe": 1544,
+   "small": 309,
+   "cap_cut_억": 458,
+   "median_per_pick": 2.42
+  },
+  {
+   "date": "2018-12-28",
+   "universe": 1541,
+   "small": 309,
+   "cap_cut_억": 442,
+   "median_per_pick": 2.43
+  },
+  {
+   "date": "2019-01-31",
+   "universe": 1543,
+   "small": 309,
+   "cap_cut_억": 495,
+   "median_per_pick": 2.52
+  },
+  {
+   "date": "2019-02-28",
+   "universe": 1542,
+   "small": 309,
+   "cap_cut_억": 488,
+   "median_per_pick": 2.49
+  },
+  {
+   "date": "2019-03-29",
+   "universe": 1533,
+   "small": 307,
+   "cap_cut_억": 487,
+   "median_per_pick": 2.45
+  },
+  {
+   "date": "2019-04-30",
+   "universe": 1587,
+   "small": 318,
+   "cap_cut_억": 565,
+   "median_per_pick": 3.36
+  },
+  {
+   "date": "2019-05-31",
+   "universe": 1606,
+   "small": 322,
+   "cap_cut_억": 513,
+   "median_per_pick": 2.94
+  },
+  {
+   "date": "2019-06-28",
+   "universe": 1607,
+   "small": 322,
+   "cap_cut_억": 526,
+   "median_per_pick": 3.01
+  },
+  {
+   "date": "2019-07-31",
+   "universe": 1605,
+   "small": 321,
+   "cap_cut_억": 484,
+   "median_per_pick": 3.12
+  },
+  {
+   "date": "2019-08-30",
+   "universe": 1607,
+   "small": 322,
+   "cap_cut_억": 469,
+   "median_per_pick": 2.83
+  },
+  {
+   "date": "2019-09-30",
+   "universe": 1608,
+   "small": 322,
+   "cap_cut_억": 493,
+   "median_per_pick": 3.09
+  },
+  {
+   "date": "2019-10-31",
+   "universe": 1612,
+   "small": 323,
+   "cap_cut_억": 495,
+   "median_per_pick": 3.03
+  },
+  {
+   "date": "2019-11-29",
+   "universe": 1609,
+   "small": 322,
+   "cap_cut_억": 493,
+   "median_per_pick": 2.85
+  },
+  {
+   "date": "2019-12-30",
+   "universe": 1614,
+   "small": 323,
+   "cap_cut_억": 510,
+   "median_per_pick": 2.64
+  },
+  {
+   "date": "2020-01-31",
+   "universe": 1614,
+   "small": 323,
+   "cap_cut_억": 490,
+   "median_per_pick": 2.48
+  },
+  {
+   "date": "2020-02-28",
+   "universe": 1609,
+   "small": 322,
+   "cap_cut_억": 444,
+   "median_per_pick": 1.93
+  },
+  {
+   "date": "2020-03-31",
+   "universe": 1657,
+   "small": 332,
+   "cap_cut_억": 389,
+   "median_per_pick": 3.0
+  },
+  {
+   "date": "2020-04-29",
+   "universe": 1666,
+   "small": 334,
+   "cap_cut_억": 468,
+   "median_per_pick": 3.68
+  },
+  {
+   "date": "2020-05-29",
+   "universe": 1674,
+   "small": 335,
+   "cap_cut_억": 506,
+   "median_per_pick": 3.62
+  },
+  {
+   "date": "2020-06-30",
+   "universe": 1676,
+   "small": 336,
+   "cap_cut_억": 497,
+   "median_per_pick": 2.91
+  },
+  {
+   "date": "2020-07-31",
+   "universe": 1677,
+   "small": 336,
+   "cap_cut_억": 538,
+   "median_per_pick": 3.92
+  },
+  {
+   "date": "2020-08-31",
+   "universe": 1674,
+   "small": 335,
+   "cap_cut_억": 534,
+   "median_per_pick": 3.73
+  },
+  {
+   "date": "2020-09-29",
+   "universe": 1678,
+   "small": 336,
+   "cap_cut_억": 565,
+   "median_per_pick": 3.58
+  },
+  {
+   "date": "2020-10-30",
+   "universe": 1680,
+   "small": 336,
+   "cap_cut_억": 556,
+   "median_per_pick": 3.12
+  },
+  {
+   "date": "2020-11-30",
+   "universe": 1683,
+   "small": 337,
+   "cap_cut_억": 606,
+   "median_per_pick": 3.61
+  },
+  {
+   "date": "2020-12-30",
+   "universe": 1682,
+   "small": 337,
+   "cap_cut_억": 622,
+   "median_per_pick": 3.8
+  },
+  {
+   "date": "2021-01-29",
+   "universe": 1683,
+   "small": 337,
+   "cap_cut_억": 643,
+   "median_per_pick": 3.7
+  },
+  {
+   "date": "2021-02-26",
+   "universe": 1679,
+   "small": 336,
+   "cap_cut_억": 649,
+   "median_per_pick": 4.07
+  },
+  {
+   "date": "2021-03-31",
+   "universe": 1735,
+   "small": 347,
+   "cap_cut_억": 752,
+   "median_per_pick": 4.89
+  },
+  {
+   "date": "2021-04-30",
+   "universe": 1746,
+   "small": 350,
+   "cap_cut_억": 814,
+   "median_per_pick": 5.01
+  },
+  {
+   "date": "2021-05-31",
+   "universe": 1751,
+   "small": 351,
+   "cap_cut_억": 833,
+   "median_per_pick": 5.56
+  },
+  {
+   "date": "2021-06-30",
+   "universe": 1771,
+   "small": 355,
+   "cap_cut_억": 890,
+   "median_per_pick": 5.61
+  },
+  {
+   "date": "2021-07-30",
+   "universe": 1778,
+   "small": 356,
+   "cap_cut_억": 859,
+   "median_per_pick": 5.37
+  },
+  {
+   "date": "2021-08-31",
+   "universe": 1784,
+   "small": 357,
+   "cap_cut_억": 806,
+   "median_per_pick": 4.37
+  },
+  {
+   "date": "2021-09-30",
+   "universe": 1789,
+   "small": 358,
+   "cap_cut_억": 797,
+   "median_per_pick": 3.67
+  },
+  {
+   "date": "2021-10-29",
+   "universe": 1788,
+   "small": 358,
+   "cap_cut_억": 782,
+   "median_per_pick": 3.68
+  },
+  {
+   "date": "2021-11-30",
+   "universe": 1790,
+   "small": 358,
+   "cap_cut_억": 672,
+   "median_per_pick": 3.53
+  },
+  {
+   "date": "2021-12-30",
+   "universe": 1795,
+   "small": 359,
+   "cap_cut_억": 742,
+   "median_per_pick": 3.69
+  },
+  {
+   "date": "2022-01-28",
+   "universe": 1733,
+   "small": 347,
+   "cap_cut_억": 655,
+   "median_per_pick": 2.94
+  },
+  {
+   "date": "2022-02-28",
+   "universe": 19,
+   "small": 4,
+   "cap_cut_억": 879,
+   "median_per_pick": 9.32
+  },
+  {
+   "date": "2022-03-31",
+   "universe": 1840,
+   "small": 368,
+   "cap_cut_억": 781,
+   "median_per_pick": 3.96
+  },
+  {
+   "date": "2022-04-29",
+   "universe": 1846,
+   "small": 370,
+   "cap_cut_억": 780,
+   "median_per_pick": 3.21
+  },
+  {
+   "date": "2022-05-31",
+   "universe": 1860,
+   "small": 372,
+   "cap_cut_억": 745,
+   "median_per_pick": 2.82
+  },
+  {
+   "date": "2022-06-30",
+   "universe": 1860,
+   "small": 372,
+   "cap_cut_억": 624,
+   "median_per_pick": 2.13
+  },
+  {
+   "date": "2022-07-29",
+   "universe": 1866,
+   "small": 374,
+   "cap_cut_억": 673,
+   "median_per_pick": 1.94
+  },
+  {
+   "date": "2022-08-31",
+   "universe": 1874,
+   "small": 375,
+   "cap_cut_억": 657,
+   "median_per_pick": 2.08
+  },
+  {
+   "date": "2022-09-30",
+   "universe": 1881,
+   "small": 377,
+   "cap_cut_억": 541,
+   "median_per_pick": 1.35
+  },
+  {
+   "date": "2022-10-31",
+   "universe": 1883,
+   "small": 377,
+   "cap_cut_억": 549,
+   "median_per_pick": 1.14
+  },
+  {
+   "date": "2022-11-30",
+   "universe": 1884,
+   "small": 377,
+   "cap_cut_억": 598,
+   "median_per_pick": 1.11
+  },
+  {
+   "date": "2022-12-29",
+   "universe": 1889,
+   "small": 378,
+   "cap_cut_억": 542,
+   "median_per_pick": 0.92
+  },
+  {
+   "date": "2023-01-31",
+   "universe": 1889,
+   "small": 378,
+   "cap_cut_억": 607,
+   "median_per_pick": 0.98
+  },
+  {
+   "date": "2023-02-28",
+   "universe": 1892,
+   "small": 379,
+   "cap_cut_억": 604,
+   "median_per_pick": 0.99
+  },
+  {
+   "date": "2023-03-31",
+   "universe": 1962,
+   "small": 393,
+   "cap_cut_억": 632,
+   "median_per_pick": 2.38
+  },
+  {
+   "date": "2023-04-28",
+   "universe": 1957,
+   "small": 392,
+   "cap_cut_억": 624,
+   "median_per_pick": 1.92
+  },
+  {
+   "date": "2023-05-31",
+   "universe": 1966,
+   "small": 394,
+   "cap_cut_억": 656,
+   "median_per_pick": 1.9
+  },
+  {
+   "date": "2023-06-30",
+   "universe": 1967,
+   "small": 394,
+   "cap_cut_억": 649,
+   "median_per_pick": 1.88
+  },
+  {
+   "date": "2023-07-31",
+   "universe": 1983,
+   "small": 397,
+   "cap_cut_억": 591,
+   "median_per_pick": 1.62
+  },
+  {
+   "date": "2023-08-31",
+   "universe": 1983,
+   "small": 397,
+   "cap_cut_억": 593,
+   "median_per_pick": 1.38
+  },
+  {
+   "date": "2023-09-27",
+   "universe": 1987,
+   "small": 398,
+   "cap_cut_억": 553,
+   "median_per_pick": 0.99
+  },
+  {
+   "date": "2023-10-31",
+   "universe": 1988,
+   "small": 398,
+   "cap_cut_억": 501,
    "median_per_pick": 1.09
   },
   {
+   "date": "2023-11-30",
+   "universe": 1995,
+   "small": 399,
+   "cap_cut_억": 538,
+   "median_per_pick": 1.0
+  },
+  {
    "date": "2023-12-28",
-   "universe": 1945,
-   "small": 389,
-   "cap_cut_억": 553,
+   "universe": 1999,
+   "small": 400,
+   "cap_cut_억": 546,
    "median_per_pick": 1.07
   },
   {
    "date": "2024-01-31",
-   "universe": 1946,
-   "small": 390,
-   "cap_cut_억": 538,
+   "universe": 1995,
+   "small": 399,
+   "cap_cut_억": 530,
    "median_per_pick": 1.02
   },
   {
    "date": "2024-02-29",
-   "universe": 1952,
-   "small": 391,
-   "cap_cut_억": 541,
-   "median_per_pick": 0.97
+   "universe": 2000,
+   "small": 400,
+   "cap_cut_억": 534,
+   "median_per_pick": 1.3
   },
   {
    "date": "2024-03-29",
-   "universe": 2067,
-   "small": 414,
-   "cap_cut_억": 578,
-   "median_per_pick": 2.81
+   "universe": 2092,
+   "small": 419,
+   "cap_cut_억": 571,
+   "median_per_pick": 2.66
   },
   {
    "date": "2024-04-30",
-   "universe": 2058,
-   "small": 412,
-   "cap_cut_억": 559,
-   "median_per_pick": 2.62
+   "universe": 2080,
+   "small": 416,
+   "cap_cut_억": 554,
+   "median_per_pick": 2.57
   },
   {
    "date": "2024-05-31",
-   "universe": 2074,
-   "small": 415,
-   "cap_cut_억": 566,
-   "median_per_pick": 2.8
+   "universe": 2095,
+   "small": 419,
+   "cap_cut_억": 564,
+   "median_per_pick": 2.53
   },
   {
    "date": "2024-06-28",
-   "universe": 2074,
-   "small": 415,
-   "cap_cut_억": 547,
-   "median_per_pick": 2.64
+   "universe": 2095,
+   "small": 419,
+   "cap_cut_억": 545,
+   "median_per_pick": 2.47
   },
   {
    "date": "2024-07-31",
-   "universe": 2080,
-   "small": 416,
-   "cap_cut_억": 529,
-   "median_per_pick": 2.78
+   "universe": 2101,
+   "small": 421,
+   "cap_cut_억": 528,
+   "median_per_pick": 2.67
   },
   {
    "date": "2024-08-30",
-   "universe": 2082,
-   "small": 417,
-   "cap_cut_억": 502,
-   "median_per_pick": 2.77
+   "universe": 2099,
+   "small": 420,
+   "cap_cut_억": 500,
+   "median_per_pick": 2.6
   },
   {
    "date": "2024-09-30",
-   "universe": 2085,
-   "small": 417,
+   "universe": 2102,
+   "small": 421,
    "cap_cut_억": 496,
-   "median_per_pick": 2.55
+   "median_per_pick": 2.39
   },
   {
    "date": "2024-10-31",
-   "universe": 2087,
-   "small": 418,
-   "cap_cut_억": 478,
-   "median_per_pick": 2.74
+   "universe": 2103,
+   "small": 421,
+   "cap_cut_억": 476,
+   "median_per_pick": 2.65
   },
   {
    "date": "2024-11-29",
-   "universe": 2088,
-   "small": 418,
+   "universe": 2102,
+   "small": 421,
    "cap_cut_억": 439,
-   "median_per_pick": 2.29
-  },
-  {
-   "date": "2024-12-30",
-   "universe": 2089,
-   "small": 418,
-   "cap_cut_억": 429,
    "median_per_pick": 2.45
   },
   {
+   "date": "2024-12-30",
+   "universe": 2104,
+   "small": 421,
+   "cap_cut_억": 429,
+   "median_per_pick": 2.64
+  },
+  {
    "date": "2025-01-31",
-   "universe": 2093,
-   "small": 419,
+   "universe": 2108,
+   "small": 422,
    "cap_cut_억": 452,
-   "median_per_pick": 2.36
+   "median_per_pick": 2.65
   },
   {
    "date": "2025-02-28",
-   "universe": 2096,
-   "small": 420,
-   "cap_cut_억": 443,
-   "median_per_pick": 2.3
+   "universe": 2111,
+   "small": 423,
+   "cap_cut_억": 444,
+   "median_per_pick": 2.5
   },
   {
    "date": "2025-03-31",
-   "universe": 2173,
-   "small": 435,
+   "universe": 2181,
+   "small": 437,
    "cap_cut_억": 434,
    "median_per_pick": 3.37
   },
   {
    "date": "2025-04-30",
-   "universe": 2165,
-   "small": 433,
-   "cap_cut_억": 480,
-   "median_per_pick": 3.32
+   "universe": 2174,
+   "small": 435,
+   "cap_cut_억": 481,
+   "median_per_pick": 3.49
   },
   {
    "date": "2025-05-30",
-   "universe": 2183,
-   "small": 437,
+   "universe": 2193,
+   "small": 439,
    "cap_cut_억": 478,
    "median_per_pick": 3.26
   },
   {
    "date": "2025-06-30",
-   "universe": 2179,
-   "small": 436,
-   "cap_cut_억": 495,
+   "universe": 2189,
+   "small": 438,
+   "cap_cut_억": 497,
    "median_per_pick": 3.22
   },
   {
    "date": "2025-07-31",
-   "universe": 2181,
-   "small": 437,
+   "universe": 2191,
+   "small": 439,
    "cap_cut_억": 500,
    "median_per_pick": 3.16
   },
   {
    "date": "2025-08-29",
-   "universe": 2181,
-   "small": 437,
-   "cap_cut_억": 484,
+   "universe": 2191,
+   "small": 439,
+   "cap_cut_억": 485,
    "median_per_pick": 3.24
   },
   {
    "date": "2025-09-30",
-   "universe": 2180,
-   "small": 436,
-   "cap_cut_억": 474,
+   "universe": 2190,
+   "small": 438,
+   "cap_cut_억": 478,
    "median_per_pick": 3.17
   },
   {
    "date": "2025-10-31",
-   "universe": 2175,
-   "small": 435,
-   "cap_cut_억": 455,
+   "universe": 2184,
+   "small": 437,
+   "cap_cut_억": 457,
    "median_per_pick": 3.11
   },
   {
    "date": "2025-11-28",
-   "universe": 2178,
-   "small": 436,
-   "cap_cut_억": 449,
+   "universe": 2187,
+   "small": 438,
+   "cap_cut_억": 450,
    "median_per_pick": 2.97
   },
   {
    "date": "2025-12-30",
-   "universe": 2181,
-   "small": 437,
+   "universe": 2188,
+   "small": 438,
    "cap_cut_억": 447,
    "median_per_pick": 3.22
   },
   {
    "date": "2026-01-30",
-   "universe": 2181,
-   "small": 437,
+   "universe": 2188,
+   "small": 438,
    "cap_cut_억": 468,
    "median_per_pick": 2.98
   },
   {
    "date": "2026-02-27",
-   "universe": 2181,
-   "small": 437,
-   "cap_cut_억": 459,
+   "universe": 2187,
+   "small": 438,
+   "cap_cut_억": 460,
    "median_per_pick": 3.0
   },
   {
    "date": "2026-03-31",
-   "universe": 2231,
+   "universe": 2233,
    "small": 447,
    "cap_cut_억": 461,
    "median_per_pick": 3.66
   },
   {
    "date": "2026-04-30",
-   "universe": 2128,
+   "universe": 2129,
    "small": 426,
    "cap_cut_억": 569,
    "median_per_pick": 3.2
   },
   {
    "date": "2026-05-29",
-   "universe": 2229,
-   "small": 446,
-   "cap_cut_억": 487,
+   "universe": 2231,
+   "small": 447,
+   "cap_cut_억": 489,
    "median_per_pick": 2.14
   },
   {
    "date": "2026-06-30",
-   "universe": 2222,
+   "universe": 2224,
    "small": 445,
    "cap_cut_억": 425,
    "median_per_pick": 1.96
   },
   {
    "date": "2026-07-31",
-   "universe": 2216,
+   "universe": 2218,
    "small": 444,
-   "cap_cut_억": 405,
+   "cap_cut_억": 403,
    "median_per_pick": 2.68
   },
   {
    "date": "2026-08-31",
-   "universe": 2207,
+   "universe": 2208,
    "small": 442,
-   "cap_cut_억": 458,
+   "cap_cut_억": 456,
    "median_per_pick": 2.22
   },
   {
    "date": "2026-09-30",
-   "universe": 2216,
+   "universe": 2217,
    "small": 444,
-   "cap_cut_억": 471,
+   "cap_cut_억": 469,
    "median_per_pick": 2.33
   },
   {
    "date": "2026-10-30",
-   "universe": 2212,
+   "universe": 2213,
    "small": 443,
-   "cap_cut_억": 435,
+   "cap_cut_억": 434,
    "median_per_pick": 2.26
   },
   {
    "date": "2026-11-30",
-   "universe": 2209,
+   "universe": 2210,
    "small": 442,
-   "cap_cut_억": 422,
+   "cap_cut_억": 421,
    "median_per_pick": 1.86
   }
  ],
  "결과": {
   "왕복비용 0.5%": {
    "S0 소형주 전체": {
-    "누적%": 20.6,
-    "연환산%": 6.4,
-    "MDD%": -32.3,
-    "샤프": 0.41
+    "누적%": 490.2,
+    "연환산%": 18.0,
+    "MDD%": -42.4,
+    "샤프": 0.89
    },
    "S1 저PER 20 · 매월": {
-    "누적%": 26.2,
-    "연환산%": 8.0,
-    "MDD%": -27.5,
-    "샤프": 0.38
+    "누적%": 248.0,
+    "연환산%": 12.3,
+    "MDD%": -54.8,
+    "샤프": 0.56
    },
    "S1y 저PER 20 · 1년 보유": {
-    "누적%": -16.2,
-    "연환산%": -5.7,
-    "MDD%": -50.6,
-    "샤프": -0.02
+    "누적%": 112.8,
+    "연환산%": 7.3,
+    "MDD%": -55.3,
+    "샤프": 0.39
    },
    "S2 S1 + 코스닥 20일선": {
-    "누적%": -6.4,
-    "연환산%": -2.2,
-    "MDD%": -26.3,
-    "샤프": -0.11
+    "누적%": 190.3,
+    "연환산%": 10.5,
+    "MDD%": -40.0,
+    "샤프": 0.75
    },
    "S3 S1 + 11~4월만": {
-    "누적%": 13.7,
-    "연환산%": 4.4,
-    "MDD%": -25.7,
-    "샤프": 0.36
+    "누적%": 536.2,
+    "연환산%": 18.9,
+    "MDD%": -41.9,
+    "샤프": 1.1
    }
   },
   "왕복비용 1.0%": {
    "S0 소형주 전체": {
-    "누적%": 17.4,
-    "연환산%": 5.5,
-    "MDD%": -32.7,
-    "샤프": 0.37
+    "누적%": 435.2,
+    "연환산%": 17.0,
+    "MDD%": -42.5,
+    "샤프": 0.85
    },
    "S1 저PER 20 · 매월": {
-    "누적%": 20.5,
-    "연환산%": 6.4,
-    "MDD%": -28.0,
-    "샤프": 0.33
+    "누적%": 197.5,
+    "연환산%": 10.7,
+    "MDD%": -56.8,
+    "샤프": 0.5
    },
    "S1y 저PER 20 · 1년 보유": {
-    "누적%": -17.2,
-    "연환산%": -6.1,
-    "MDD%": -50.6,
-    "샤프": -0.03
+    "누적%": 103.3,
+    "연환산%": 6.8,
+    "MDD%": -56.3,
+    "샤프": 0.37
    },
    "S2 S1 + 코스닥 20일선": {
-    "누적%": -23.5,
-    "연환산%": -8.5,
-    "MDD%": -36.8,
-    "샤프": -0.62
+    "누적%": 48.5,
+    "연환산%": 3.8,
+    "MDD%": -51.2,
+    "샤프": 0.32
    },
    "S3 S1 + 11~4월만": {
-    "누적%": 9.0,
-    "연환산%": 2.9,
-    "MDD%": -26.7,
-    "샤프": 0.26
+    "누적%": 456.8,
+    "연환산%": 17.4,
+    "MDD%": -42.0,
+    "샤프": 1.03
    }
   },
   "왕복비용 2.0%": {
    "S0 소형주 전체": {
-    "누적%": 11.3,
-    "연환산%": 3.6,
-    "MDD%": -33.5,
-    "샤프": 0.28
+    "누적%": 339.9,
+    "연환산%": 14.8,
+    "MDD%": -42.6,
+    "샤프": 0.76
    },
    "S1 저PER 20 · 매월": {
-    "누적%": 9.7,
-    "연환산%": 3.1,
-    "MDD%": -29.2,
-    "샤프": 0.24
+    "누적%": 117.3,
+    "연환산%": 7.5,
+    "MDD%": -60.7,
+    "샤프": 0.4
    },
    "S1y 저PER 20 · 1년 보유": {
-    "누적%": -19.3,
-    "연환산%": -6.8,
-    "MDD%": -50.6,
-    "샤프": -0.06
+    "누적%": 85.5,
+    "연환산%": 5.9,
+    "MDD%": -58.2,
+    "샤프": 0.34
    },
    "S2 S1 + 코스닥 20일선": {
-    "누적%": -48.9,
-    "연환산%": -20.0,
-    "MDD%": -55.0,
-    "샤프": -1.59
+    "누적%": -61.4,
+    "연환산%": -8.5,
+    "MDD%": -74.8,
+    "샤프": -0.51
    },
    "S3 S1 + 11~4월만": {
-    "누적%": -0.0,
-    "연환산%": -0.0,
-    "MDD%": -28.6,
+    "누적%": 326.0,
+    "연환산%": 14.5,
+    "MDD%": -42.1,
+    "샤프": 0.88
+   }
+  }
+ },
+ "구간별(비용 1%)": {
+  "2016~2020 (책과 겹침)": {
+   "S0 소형주 전체": {
+    "누적%": 212.3,
+    "연환산%": 27.1,
+    "MDD%": -42.5,
+    "샤프": 1.21
+   },
+   "S1 저PER 20 · 매월": {
+    "누적%": 132.9,
+    "연환산%": 19.5,
+    "MDD%": -43.5,
+    "샤프": 0.84
+   },
+   "S1y 저PER 20 · 1년 보유": {
+    "누적%": 131.1,
+    "연환산%": 19.3,
+    "MDD%": -48.4,
+    "샤프": 0.8
+   },
+   "S2 S1 + 코스닥 20일선": {
+    "누적%": 86.2,
+    "연환산%": 14.0,
+    "MDD%": -33.0,
+    "샤프": 0.9
+   },
+   "S3 S1 + 11~4월만": {
+    "누적%": 189.3,
+    "연환산%": 25.1,
+    "MDD%": -42.0,
+    "샤프": 1.3
+   },
+   "코스닥": {
+    "누적%": 40.7,
+    "연환산%": 7.4,
+    "MDD%": -53.8,
+    "샤프": 0.43
+   },
+   "코스피": {
+    "누적%": 44.0,
+    "연환산%": 8.0,
+    "MDD%": -43.9,
+    "샤프": 0.54
+   }
+  },
+  "2021~2026": {
+   "S0 소형주 전체": {
+    "누적%": 70.2,
+    "연환산%": 9.3,
+    "MDD%": -32.8,
+    "샤프": 0.54
+   },
+   "S1 저PER 20 · 매월": {
+    "누적%": 27.4,
+    "연환산%": 4.2,
+    "MDD%": -56.8,
+    "샤프": 0.27
+   },
+   "S1y 저PER 20 · 1년 보유": {
+    "누적%": -11.6,
+    "연환산%": -2.1,
+    "MDD%": -56.3,
     "샤프": 0.07
+   },
+   "S2 S1 + 코스닥 20일선": {
+    "누적%": -20.5,
+    "연환산%": -3.8,
+    "MDD%": -51.2,
+    "샤프": -0.22
+   },
+   "S3 S1 + 11~4월만": {
+    "누적%": 92.0,
+    "연환산%": 11.6,
+    "MDD%": -18.5,
+    "샤프": 0.78
+   },
+   "코스닥": {
+    "누적%": -24.0,
+    "연환산%": -4.5,
+    "MDD%": -48.2,
+    "샤프": -0.0
+   },
+   "코스피": {
+    "누적%": 75.0,
+    "연환산%": 9.9,
+    "MDD%": -48.5,
+    "샤프": 0.47
    }
   }
  },
  "지수": {
   "코스닥": {
-   "누적%": -11.0,
-   "연환산%": -3.8,
-   "MDD%": -48.2,
-   "샤프": 0.07
+   "누적%": 8.0,
+   "연환산%": 0.7,
+   "MDD%": -53.8,
+   "샤프": 0.16
   },
   "코스피": {
-   "누적%": 97.6,
-   "연환산%": 25.3,
+   "누적%": 158.2,
+   "연환산%": 9.3,
    "MDD%": -48.5,
-   "샤프": 0.79
+   "샤프": 0.49
   }
  },
  "무작위 20종목 (비용 1%)": {
-  "중앙값 누적%": -21.3,
-  "상위 5% 경계": 64.57499999999993,
-  "S1보다 좋은 비율%": 15.3
+  "중앙값 누적%": 66.95,
+  "상위 5% 경계": 323.35499999999996,
+  "S1보다 좋은 비율%": 14.9
  },
  "데이터": {
   "가격 있는 종목": 2657,
