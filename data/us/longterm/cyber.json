@@ -632,8 +632,8 @@
      "runway_q": null
     },
     "street": {
-     "target": 428.80334,
-     "n": 51,
+     "target": 431.20697,
+     "n": 53,
      "rec": "buy",
      "short": 0.029000001,
      "ev": 382234787840,
@@ -1129,8 +1129,8 @@
      "runway_q": null
     },
     "street": {
-     "target": 256.16382,
-     "n": 47,
+     "target": 255.61874,
+     "n": 48,
      "rec": "buy",
      "short": 0.0293,
      "ev": 243974602752,
@@ -2689,7 +2689,7 @@
   "https://www.tikr.com/blog/zscaler-soars-23-on-43-9-billion-crowdstrike-buyout-safety-is-required-to-let-ai-in",
   "https://www.webull.com/news/15973514111873024"
  ],
- "metrics_at": "2026-12-18T10:02+00:00",
+ "metrics_at": "2026-12-18T13:49+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
