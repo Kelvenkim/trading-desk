@@ -631,7 +631,7 @@
      "ev": 105745915904,
      "emp": 17500,
      "insider": 0.00337,
-     "inst": 0.81848,
+     "inst": 0.81848997,
      "next_rev": 6181920770,
      "next_eps": 1.8715,
      "earn": "2027-02-18"
@@ -1107,7 +1107,7 @@
      "ev": 91102920704,
      "emp": 29000,
      "insider": 0.0071799997,
-     "inst": 0.89108,
+     "inst": 0.89109004,
      "next_rev": 8948347000,
      "next_eps": 0.97273,
      "earn": "2027-01-21"
@@ -2060,7 +2060,7 @@
      "ev": 12361421824,
      "emp": 7800,
      "insider": 0.00204,
-     "inst": 1.02233,
+     "inst": 1.0219,
      "next_rev": 1354927600,
      "next_eps": 1.22617,
      "earn": "2027-02-10"
@@ -2130,7 +2130,7 @@
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://www.webull.com/news/15900780878557184"
  ],
- "metrics_at": "2026-12-18T07:14+00:00",
+ "metrics_at": "2026-12-18T10:03+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
