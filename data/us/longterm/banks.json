@@ -264,7 +264,7 @@
     "rsi": 26.0,
     "hi52": 363.37,
     "lo52": 278.75,
-    "mom121": 0.07719464096282125,
+    "mom121": 0.07719474566411333,
     "wk": [
      [
       "2025-12-07",
@@ -1237,7 +1237,7 @@
     "rsi": 40.9,
     "hi52": 1139.7,
     "lo52": 770.42,
-    "mom121": 0.0168622607023039,
+    "mom121": 0.016862331910287853,
     "wk": [
      [
       "2025-12-07",
@@ -2617,7 +2617,7 @@
   "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis",
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
  ],
- "metrics_at": "2026-12-18T01:04+00:00",
+ "metrics_at": "2026-12-18T02:07+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
