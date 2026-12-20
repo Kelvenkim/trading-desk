@@ -65,36 +65,46 @@
     "https://finance.yahoo.com/markets/stocks/articles/europe-defense-stocks-slide-russia-182944735.html"
    ],
    [
-    "기준금리 3.75~4.00%. 10월 근원 PCE 전년비 3.3%(11/25, 2023년 말 이후 최고). 12/8~9 회의 0.25%p 인상 확률 약 93%(12/4 예측시장) — 인상되면 4.00~4.25%",
+    "12/9 연준 0.25%p 인상 → 기준금리 4.00~4.25%(만장일치 12:0, 9월 이후 두 번째 인상). 점도표 2027년 말 중간값 4.6% — 내년에 두 번 더 인상을 시사(18명 중 17명이 더 높게 봄). 다음 회의 2027-01-27",
+    "사실",
+    "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+   ],
+   [
+    "11월 CPI(12/10): 전년비 3.7%, 전월비 −0.1%(휘발유 −8.6%). 근원 CPI 전년비 2.9%(9월 2.6%), 전월비 +0.2% — 헤드라인은 유가 덕에 꺾였지만 근원은 다시 올라감. 10월 근원 PCE 3.3%(11/25)",
+    "사실",
+    "https://stockanalysis.com/news/cpi-inflation-november-2026/"
+   ],
+   [
+    "11월 고용 −6천 명, 실업률 4.0% — 고용은 식는데 물가 때문에 인상하는 조합(경기 둔화 + 긴축)",
     "사실",
     "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
    ],
    [
-    "11월 고용 −6천 명(예상 +8만 안팎), 9~10월 합계 7.8만 명 하향 수정, 실업률 4.0% — 고용은 식는데 물가 때문에 인상이 유력한 조합",
+    "10년 국채 4.98%·2년 4.81%·30년 5.37%(12/18) — 10년물이 다시 5% 문턱, 장단기 차이 0.17%p로 평평. 30년 모기지 7.21%(12/3)",
     "사실",
-    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
+    "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
    ],
    [
-    "10월 회의록: 거의 모든 위원이 추가 인상이 적절할 가능성이 높다고 봄",
+    "선물 시장이 보는 2027-01-27 추가 인상 확률 약 84%(12/18). 12/18 일본은행도 1.5%로 인상 — 긴축이 미국만의 일이 아님",
     "사실",
-    "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079"
-   ],
-   [
-    "10년 국채 4.93%(11/30 종가) → 12/3 약 5.10% — 재정 적자·기간 프리미엄으로 장기 금리가 다시 5% 위. 30년 모기지 7.21%(12/3, 1년 전 6.19%). 다음: 12/10 CPI, 12/23 PCE",
-    "사실",
-    "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
+    "https://closinglook.substack.com/p/friday-december-18-2026"
    ]
   ],
   "liquidity": [
    [
-    "대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 작성자 Claude는 앤트로픽이 만든 AI — 이해관계 있음, 사실만 기록), 스페이스X 상장 등",
+    "12/18 S&P500 7,301(주간 +3.3%, 3일 연속 +1% 이상)·VIX 17.4 — 12/15 저점(6,893) 뒤 빠른 반등. 고점(10/6 7,819) 대비로는 아직 −6.6%. 금리 조건은 그대로라 반등이 곧 환경 개선은 아님(해석은 추정)",
     "사실",
-    "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p"
+    "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
    ],
    [
-    "12/4 엔비디아 10-Q 지연·내부 통제 '중대한 취약점' 공시 → 나스닥100 −2.6%, 반도체 ETF −6.6%, 코어위브·네비우스 −11~−12%, 오라클 −9% — AI 거래 심리가 여전히 취약",
+    "12/10 S&P500 −2.9%(7,047)·다우 −3.1%: 인상 속도 + AI 설비 투자 의문(엔스케일이 자금 조달 지연으로 웨스트버지니아 데이터센터 공사 중단 — 이 센터의 고객은 앤트로픽. 작성자 Claude는 앤트로픽이 만든 AI라 이해관계 있음, 사실만 기록)",
     "사실",
-    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
+    "https://kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today"
+   ],
+   [
+    "대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 위와 같은 이해관계), 스페이스X 상장 등",
+    "사실",
+    "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p"
    ],
    [
     "금리 인상기 — 이익이 먼 성장주일수록 더 크게 할인되는 국면",
@@ -357,7 +367,7 @@
     "ma200": 557.17,
     "rsi": 51.7,
     "hi52": 664.23,
-    "lo52": 459.05,
+    "lo52": 459.06,
     "mom121": 0.23983415808197606,
     "wk": [
      [
@@ -1306,7 +1316,7 @@
     "rsi": 52.3,
     "hi52": 372.12,
     "lo52": 232.55,
-    "mom121": -0.06884037796573361,
+    "mom121": -0.068840481662372,
     "wk": [
      [
       "2025-12-14",
@@ -1780,7 +1790,7 @@
     "rsi": 52.2,
     "hi52": 757.84,
     "lo52": 471.38,
-    "mom121": -0.025833762827353057,
+    "mom121": -0.02583386997166215,
     "wk": [
      [
       "2025-12-14",
@@ -4116,7 +4126,7 @@
      "사실"
     ],
     "mgmt": [
-     "머스크가 지분 약 42%로 의결권 약 79%(차등 의결권) — 일반 주주 영향력 거의 없음. 일정 지연 반복(스타십 주간 발사 2027 상반기로, 스타링크 모바일 2028 초로). 테슬라 합병: 양사 특별위원회가 약 $3.5조 규모 전액 주식 결합을 협상 중, 연말 합의 목표지만 '임박하지 않음'(FT 보도 11/24, 교환 비율 미정) — 이해 상충",
+     "머스크가 지분 약 42%로 의결권 약 79%(차등 의결권) — 일반 주주 영향력 거의 없음. 일정 지연 반복(스타십 주간 발사 2027 상반기로, 스타링크 모바일 2028 초로). 테슬라 합병은 무산 — 12/7 테슬라 공시(8-K): 양사 특별위원회가 몸값에 합의하지 못해 협상 종료·위원회 해산",
      "사실"
     ],
     "geo": [
@@ -4130,7 +4140,7 @@
    },
    "sc": {
     "best": {
-     "assume": "AI 클라우드 연 매출 $1,000억 돌파(회사 목표, 12월 기준) + 스타링크 모바일 + 스타십 상업화 + 테슬라 합병 시너지",
+     "assume": "AI 클라우드 연 매출 $1,000억 돌파(회사 목표, 12월 기준) + 스타링크 모바일 + 스타십 상업화",
      "evidence": "1분기 전망 $330~370억(3분기의 2.4배), AI 잔고 $630억, 머스크 '2027년 말 연 매출 $5,000억~1조 가능'(회사 주장)",
      "weak": "분기 설비 투자 $350~400억 — 투자금이 계속 이익을 넘음",
      "rerate": "AI 부문 영업이익률이 EBITDA 수준으로 따라오고 설비 투자 회수가 1년 안에 확인될 때",
@@ -4143,16 +4153,16 @@
      "mult": 1.1
     },
     "worst": {
-     "assume": "AI 컴퓨팅 공급 과잉으로 단기 계약 가격 하락 + 자금 조달(빚·증자) + 테슬라 합병 조건이 기존 주주에 불리",
+     "assume": "AI 컴퓨팅 공급 과잉으로 단기 계약 가격 하락 + 자금 조달(빚·증자)",
      "risks": "희석(보호예수·주식 보상·증자), 지배구조(의결권 79%), 실행(스타십·모바일 지연), 정치(데이터센터 반대)",
-     "evidence": "1~9월 순손실, 단기 계약 의존, 8월 −14% 사례, 전액 주식 테슬라 인수 시 $100 아래 가능성 거론(애널리스트)",
+     "evidence": "1~9월 순손실, 단기 계약 의존, 8월 −14% 사례",
      "loss": "AI 매출 성장 둔화 → 이익 45배 몸값 해제 → 공모가($135) 아래 $100 이하 구간",
      "mult": 0.45
     }
    },
    "cls": "투기적 성장 — 조건 확인 (방산·우주 투자 수단으로는 부적합)",
-   "good_if": "① 1분기 매출 $330억+ 실제 달성 ② AI 부문 영업이익률 상승 ③ 설비 투자를 빚·증자 없이 감당 ④ 테슬라 합병 조건이 공정",
-   "break_if": "1분기 가이던스 미달, AI 클라우드 가격 하락·대형 고객 이탈, 대규모 증자·전환사채, 합병이 머스크 쪽에 유리한 조건으로 진행",
+   "good_if": "① 1분기 매출 $330억+ 실제 달성 ② AI 부문 영업이익률 상승 ③ 설비 투자를 빚·증자 없이 감당",
+   "break_if": "1분기 가이던스 미달, AI 클라우드 가격 하락·대형 고객 이탈, 대규모 증자·전환사채, 테슬라와의 특수관계 거래가 일반 주주에게 불리하게 진행",
    "ev": {
     "g": 2.5,
     "l": 0.45,
@@ -4165,6 +4175,7 @@
     "https://thenextweb.com/news/spacex-ipo-s1-musk-voting-control",
     "https://247wallst.com/investing/2026/10/21/tesla-and-spacex-just-formed-special-committees-to-weigh-a-merger/",
     "https://www.thenews.com.pk/latest/1424879-spacex-and-tesla-advance-talks-on-record-35-trillion-merger-report",
+    "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm",
     "https://247wallst.com/investing/2026/11/13/spacex-drops-more-than-13-over-30-days-this-wall-street-pro-projects-260-gains-within-12-months/",
     "https://stocktwits.com/news-articles/markets/equity/spcx-bond-sale-debt-analyst-wait-better-entry/cZKUzKWR7OS",
     "https://www.thestar.com.my/business/business-news/2026/10/27/musks-spacex-closes-us40bil-deal-in-ai-push",
@@ -4482,8 +4493,8 @@
      [
       "지배구조",
       "머스크 체제의 실행 속도",
-      "의결권 약 79%, 테슬라 합병에서 이해 상충(머스크는 양쪽 대주주)",
-      "합병 조건 공개 전까지 할인 요인으로 반영"
+      "의결권 약 79%, 머스크가 테슬라와 양쪽 대주주라 특수관계 거래 위험",
+      "테슬라 합병은 12/7 협상 종료(몸값 이견) — 합병 희석 위험은 줄었지만 지배구조 할인은 유지"
      ]
     ],
     "hook": [
@@ -4601,9 +4612,9 @@
       "컨센서스 매출 약 $227억, 총마진 55% 안팎(회사 예고), 1분기 가이던스 $330~370억 유지"
      ],
      [
-      "연말 목표(FT 11/24 보도)",
-      "테슬라 합병 특별위원회",
-      "약 $3.5조 전액 주식 결합 협상 — '합의 임박 아님', 교환 비율·테슬라 발행 주식 과반 승인 요건"
+      "12/7 종료",
+      "테슬라 합병 협상",
+      "양사 특별위원회가 몸값에 합의하지 못해 종료(테슬라 8-K) — 촉매 소멸, 재추진 여부는 모름"
      ]
     ],
     "kpis": [
@@ -4658,10 +4669,10 @@
       "추가 회사채·리스, CDS 상승"
      ],
      [
-      "지배구조·합병 조건",
+      "지배구조·특수관계 거래",
       "중",
       "큼",
-      "테슬라 합병 조건, 특수관계 거래"
+      "테슬라와의 거래 공시, 합병 재추진 여부(12/7 협상 종료)"
      ],
      [
       "전력·냉각 병목으로 증설 지연",
@@ -4706,7 +4717,7 @@
     ],
     "concl": [
      "스페이스X는 '해자형 우주·통신 사업' 위에 '자본형 AI 사업'을 올린 회사입니다. 성장 속도는 전례가 없지만, 투자·차입·주식 보상도 같은 속도로 커집니다.",
-     "판정 조건: ① 1분기 매출 $330억+ 실제 달성 ② 와트당 가격 유지와 SI 이익률 개선 ③ 추가 증자·전환사채 없이 투자 감당 ④ 테슬라 합병 조건의 공정성. 방산·우주 노출 수단으로는 AI 비중이 너무 커서 맞지 않습니다."
+     "판정 조건: ① 1분기 매출 $330억+ 실제 달성 ② 와트당 가격 유지와 SI 이익률 개선 ③ 추가 증자·전환사채 없이 투자 감당. 방산·우주 노출 수단으로는 AI 비중이 너무 커서 맞지 않습니다."
     ]
    }
   },
@@ -5977,6 +5988,8 @@
   "https://breakingdefense.com/2026/11/350-billion-reconciliation-bill-not-going-to-happen-hasc-chair/",
   "https://breakingdefense.com/2026/11/congress-is-out-of-time-to-decide-on-reconciliation-needs-to-settle-topline-spending-sen-coons/",
   "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/",
+  "https://ceoeconomy.com/article/nyse-market-close-2026-12-18",
+  "https://closinglook.substack.com/p/friday-december-18-2026",
   "https://defence-industry.eu/rheinmetall-says-price-audit-could-delay-bundestag-approval-of-boxer-deal-until-early-2027/",
   "https://english.news.cn/20261128/f4a80e18d8bc4f619bb78ba7fbd12df0/c.html",
   "https://federalnewsnetwork.com/congress/2026/11/while-350-billion-reconciliation-bill-is-dead-top-republican-says-there-is-path-for-smaller-package/",
@@ -5990,6 +6003,7 @@
   "https://finviz.com/news/418176/kratos-matches-the-whisper-and-posts-record-bookings-but-cash-burn-and-a-below-street-2027-guide-leave-shares-near-a-52-week-low",
   "https://finviz.com/news/420270/redwire-secures-40-million-nasa-contract-for-lunar-solar-power-demonstration",
   "https://gvwire.com/2025/12/22/how-us-defense-industry-dodged-a-rare-earth-shortage-after-chinas-curbs/",
+  "https://kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today",
   "https://lovguiden.dk/en/det-offentlige/eu-institut-for-sikkerhedsstudier/2026-10-08-euiss-eu-landenes-forsvarsudgifter-er-steget-56-pct-siden-2022",
   "https://ndaa.ai/answers",
   "https://pulse2.com/rocket-lab-record-q3-revenue-reaches-268-million-and-backlog-grows-to-3-57-billion/",
@@ -5999,14 +6013,16 @@
   "https://satellitetoday.com/government-military/2026/04/26/space-force-awards-3-2-billion-to-12-companies-for-space-based-interceptor-work",
   "https://satnews.com/2026/11/16/rocket-lab-completes-100th-electron-launch-with-11th-mission-for-iqps/",
   "https://stock3.com/news/midday-flash-wehretat-fuer-2027-beschlossen-ruestungswerte-springen-17396937",
-  "https://stockmarketwatch.com/bonds/reports/december-2026",
-  "https://stocktitan.net/articles/stock-market-today-live-december-4-2026",
+  "https://stockanalysis.com/news/cpi-inflation-november-2026/",
+  "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+  "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
   "https://stocktwits.com/news-articles/markets/equity/redwire-wins-fourth-contract-this-month-rdw-signs-new-15-m-satellite-panel-order/cNbiBxxR90I",
   "https://stocktwits.com/news-articles/markets/equity/spcx-bond-sale-debt-analyst-wait-better-entry/cZKUzKWR7OS",
   "https://teslanorth.com/2026/10/20/spacex-2027-arr-500b-1t-q1-guidance/",
   "https://thenextweb.com/news/spacex-ipo-s1-musk-voting-control",
   "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p",
   "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
+  "https://www.briefs.co/news/bond-yields-barely-moved-after-fed-hike-as-traders-watch-inf/",
   "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-dritte-lesung-1232350",
   "https://www.cnas.org/publications/reports/munitions-procurement-and-the-fiscal-year-2027-defense-budget",
   "https://www.flightglobal.com/defence/2026/11/kratos-begins-low-rate-production-of-valkyrie-uncrewed-fighter-with-6-8m-price-target/",
@@ -6016,12 +6032,12 @@
   "https://www.globenewswire.com/news-release/2026/11/16/3403745/189/en/northrop-grumman-lands-1-6-billion-award-to-scale-pac-3-mse-propulsion-production.html",
   "https://www.govexec.com/defense/2026/08/how-congress-reshaping-administrations-fy27-budget/415336/",
   "https://www.investing.com/news/company-news/aerovironment-stock-hits-52week-low-at-10031-usd-93CH-5039482",
-  "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
   "https://www.koreatimes.co.kr/business/companies/20261029/hanwha-aerospace-swings-to-q3-net-loss-due-to-delayed-weapons-deliveries",
   "https://www.mitrade.com/insights/news/live-news/article-8-2247303-20261111",
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://www.nasdaq.com/press-release/aerovironment-announces-fiscal-2027-first-quarter-results-2026-09-09",
   "https://www.panabee.com/news/northrop-grumman-earnings-q3-2026-report",
+  "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm",
   "https://www.sec.gov/Archives/edgar/data/0001819810/000181981026000139/exhibit991redwire09302026e.htm",
   "https://www.sec.gov/Archives/edgar/data/936468/000162828026066780/ex991q32026.htm",
   "https://www.space.com/space-exploration/launches-spacecraft/spacex-says-starship-flight-15-booster-aborted-chopsticks-landing-catch-after-launch-due-to-guidance-issue-video",
@@ -6034,7 +6050,7 @@
   "https://www.webull.com/news/15781329697057792",
   "https://zacks.com/stock/news/3025730/rdw-q3-earnings-call-highlights-backlog-growth-and-revenue-delays"
  ],
- "metrics_at": "2026-12-19T13:10+00:00",
+ "metrics_at": "2026-12-20T05:28+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
@@ -6238,6 +6254,21 @@
   "장단기 금리 차이": "10년 국채 금리 − 2년 국채 금리. 좁을수록(평평할수록) 은행이 짧게 빌려 길게 빌려주는 이익이 줄어듦",
   "CET1": "보통주 자본 비율. 위험가중자산 대비 손실을 흡수할 최우선 자본 — 낮아지면 자사주 여력이 줄어듦",
   "캐스케이드": "원심분리기 여러 대를 직렬로 이은 농축 단위. 개수가 곧 농축 능력",
-  "트레인": "LNG 액화 설비 한 줄(생산 라인). 트레인이 늘면 수출 능력이 늘어남"
+  "트레인": "LNG 액화 설비 한 줄(생산 라인). 트레인이 늘면 수출 능력이 늘어남",
+  "현금 원가": "금속 1파운드를 캐는 데 든 현금 비용(보통 금·은·몰리브덴 같은 부산물 판매액을 뺀 값). 낮을수록 가격 하락기에 오래 버팀",
+  "보크사이트": "알루미늄의 원료 광석. 보크사이트 → 알루미나 → 알루미늄 순으로 가공",
+  "알루미나": "보크사이트를 정제한 흰 가루(산화알루미늄). 전기로 녹여 알루미늄을 만듦",
+  "보전금": "정부가 정한 가격 하한과 시장 가격의 차이를 메워 주는 돈",
+  "낭포성 섬유증": "폐·소화기에 끈끈한 점액이 쌓이는 유전 질환. 버텍스 약이 사실상 표준 치료",
+  "직접 비교": "경쟁 약끼리 같은 시험에서 맞붙이는 임상(head-to-head). 가짜 약과 비교한 결과보다 설득력이 큼",
+  "마리타이드": "암젠이 개발 중인 월 1회 비만 주사(3상 진행 중)",
+  "레타트루타이드": "릴리가 개발 중인 3중 작용 비만·당뇨 주사",
+  "인수 연구개발비": "다른 회사의 개발 중인 신약을 사면서 한 번에 비용으로 처리하는 금액(acquired IPR&D). 이익이 일시적으로 크게 줄어 보임",
+  "총 예약": "우버 앱에서 손님이 낸 돈 전체(운전자 몫·세금 포함). 우버 매출은 이 중 일부",
+  "라이프사이클 서비스": "설치한 자동화 장비의 설계·유지보수·교체를 맡는 서비스",
+  "최저 수입 가격": "이 가격보다 싸게 들여오면 차액만큼 관세를 물리는 장치(MIP)",
+  "45X": "미국에서 태양광 모듈·배터리 등을 생산하면 주는 세액공제",
+  "25D": "주택 소유자가 태양광 등을 설치하면 받던 미국 세액공제 — 종료됨",
+  "세이프하버": "세액공제가 바뀌기 전에 장비를 미리 사 두어 옛 혜택을 확보하는 것"
  }
 }
