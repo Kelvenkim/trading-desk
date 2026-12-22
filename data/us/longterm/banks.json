@@ -264,7 +264,7 @@
     "rsi": 42.6,
     "hi52": 363.37,
     "lo52": 278.75,
-    "mom121": 0.04277113396652399,
+    "mom121": 0.042771030337939164,
     "wk": [
      [
       "2025-12-14",
@@ -1237,7 +1237,7 @@
     "rsi": 48.5,
     "hi52": 1139.7,
     "lo52": 770.42,
-    "mom121": -0.0186735693333695,
+    "mom121": -0.018673499571651986,
     "wk": [
      [
       "2025-12-14",
@@ -1489,6 +1489,25 @@
     "fin": {
      "q": [
       {
+       "q": "2025-06-30",
+       "rev": null,
+       "gp": null,
+       "op": null,
+       "ni": 3723000000.0,
+       "rnd": null,
+       "ocf": 5672000000.0,
+       "capex": -476000000.0,
+       "fcf": 5196000000.0,
+       "sbc": 533000000.0,
+       "cash": null,
+       "debt": 372977000000.0,
+       "sh": null,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
+      {
        "q": "2025-09-30",
        "rev": 15184000000.0,
        "gp": null,
@@ -1550,14 +1569,14 @@
        "rev": 20338000000.0,
        "gp": null,
        "op": null,
-       "ni": 6628000000.0,
+       "ni": null,
        "rnd": null,
-       "ocf": 6105000000.0,
-       "capex": -502000000.0,
-       "fcf": 5603000000.0,
-       "sbc": 439000000.0,
+       "ocf": null,
+       "capex": null,
+       "fcf": null,
+       "sbc": null,
        "cash": null,
-       "debt": 475019000000.0,
+       "debt": null,
        "sh": 291442353.0,
        "gm": null,
        "om": null,
@@ -1585,8 +1604,8 @@
       }
      ],
      "ttm_rev": 69698000000.0,
-     "ttm_fcf": -39981000000.0,
-     "burn_q": 9995250000.0,
+     "ttm_fcf": null,
+     "burn_q": 15194666666.666666,
      "runway_q": null
     },
     "street": {
@@ -2617,7 +2636,7 @@
   "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis",
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
  ],
- "metrics_at": "2026-12-22T02:56+00:00",
+ "metrics_at": "2026-12-22T03:50+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
