@@ -4750,17 +4750,17 @@
     "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261110/20261109570000.pdf"
    ],
    "m": {
-    "px": 2304.5,
+    "px": 2264.5,
     "cur": "JPY",
     "day": "2026-12-22",
-    "mcap": 664156110848,
-    "adv": 4286704830,
-    "ps": 2.7291095,
+    "mcap": 652628131840,
+    "adv": 4390682618,
+    "ps": 2.6817396,
     "rev": 243360006144,
     "rev_g": 0.243,
-    "ma50": 2131.24,
-    "ma200": 2260.3,
-    "rsi": 60.3,
+    "ma50": 2130.44,
+    "ma200": 2260.1,
+    "rsi": 57.8,
     "hi52": 2947.7,
     "lo52": 1614.76,
     "mom121": 0.08506581381386624,
@@ -4991,14 +4991,14 @@
      ],
      [
       "2026-12-27",
-      2304.5
+      2264.5
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": true,
-      "t": "200일선 위 (+2%)",
+      "t": "200일선 위 (+0%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -6275,7 +6275,7 @@
   "https://www.stocktitan.net/articles/stock-market-today-live-november-18-2026",
   "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-ushers-in-the-next-frontier-of-quantum-innovation/"
  ],
- "metrics_at": "2026-12-22T03:51+00:00",
+ "metrics_at": "2026-12-22T07:58+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
