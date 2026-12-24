@@ -643,7 +643,7 @@
      "ev": 3461385551872,
      "emp": 204757,
      "insider": 0.0165,
-     "inst": 0.80867994,
+     "inst": 0.80869,
      "next_rev": 142259825570,
      "next_eps": 3.24875,
      "earn": "2027-02-03"
@@ -3566,7 +3566,7 @@
      "ev": 105604939776,
      "emp": 9413,
      "insider": 0.02789,
-     "inst": 0.83166003,
+     "inst": 0.83167,
      "next_rev": 1785558820,
      "next_eps": 0.63096,
      "earn": "2027-02-24"
@@ -4158,7 +4158,7 @@
   "https://www.thestar.com.my/tech/tech-news/2026/12/03/salesforce-tumbles-snowflake-surges-as-investors-weigh-ai-payoffs",
   "https://www.valuethemarkets.com/news/workday-nasdaq-wday-beats-estimates-sees-q4-slowdown"
  ],
- "metrics_at": "2026-12-24T07:54+00:00",
+ "metrics_at": "2026-12-24T10:56+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
