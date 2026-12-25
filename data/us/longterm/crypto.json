@@ -257,7 +257,7 @@
     "rsi": 66.6,
     "hi52": 447.41,
     "lo52": 293.82,
-    "mom121": 0.188688739047294,
+    "mom121": 0.18868884250897522,
     "wk": [
      [
       "2025-12-14",
@@ -1570,7 +1570,7 @@
      "ev": 24996538368,
      "emp": 4951,
      "insider": 0.01334,
-     "inst": 0.66583,
+     "inst": 0.66579,
      "next_rev": 1276962560,
      "next_eps": -0.10704,
      "earn": "2027-02-11"
@@ -2047,7 +2047,7 @@
      "ev": 41759731712,
      "emp": 1513,
      "insider": 0.00208,
-     "inst": 0.62629,
+     "inst": 0.62627,
      "next_rev": 128283610,
      "next_eps": -0.94,
      "earn": "2027-02-04"
@@ -2130,7 +2130,7 @@
   "https://www.tikr.com/blog/visa-cfo-trust-is-the-unlock-for-agentic-commerce-the-stock-is-already-up-23-this-year",
   "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
  ],
- "metrics_at": "2026-12-25T03:03+00:00",
+ "metrics_at": "2026-12-25T08:06+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
