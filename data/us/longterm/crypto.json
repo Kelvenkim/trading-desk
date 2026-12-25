@@ -257,7 +257,7 @@
     "rsi": 66.6,
     "hi52": 447.41,
     "lo52": 293.82,
-    "mom121": 0.18868884250897522,
+    "mom121": 0.188688739047294,
     "wk": [
      [
       "2025-12-14",
@@ -613,7 +613,7 @@
      "target": 462.65683,
      "n": 38,
      "rec": "strong_buy",
-     "short": 0.0128,
+     "short": 0.013200001,
      "ev": 828810985472,
      "emp": 34800,
      "insider": 0.00122,
@@ -2130,7 +2130,7 @@
   "https://www.tikr.com/blog/visa-cfo-trust-is-the-unlock-for-agentic-commerce-the-stock-is-already-up-23-this-year",
   "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
  ],
- "metrics_at": "2026-12-25T08:06+00:00",
+ "metrics_at": "2026-12-25T11:04+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
