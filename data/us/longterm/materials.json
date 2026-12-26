@@ -791,7 +791,7 @@
     "rsi": 45.1,
     "hi52": 79.74,
     "lo52": 45.99,
-    "mom121": -0.07178273240460165,
+    "mom121": -0.07178266354445129,
     "wk": [
      [
       "2025-12-14",
@@ -3674,7 +3674,7 @@
   "https://www.spreadex.com/financials/news-analysis/financial-trading-blog/16-12-2026",
   "https://www.valuethemarkets.com/news/southern-copper-nyse-scco-posts-record-quarterly-profit"
  ],
- "metrics_at": "2026-12-26T10:37+00:00",
+ "metrics_at": "2026-12-26T14:08+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
