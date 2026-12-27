@@ -33,7 +33,7 @@ def industry(R):
          f"<span class='chip'>매크로 → 산업 → 공급망 → 상장사 → 회사 검증 → 시나리오 → 분류</span><div class='box' style='margin-top:10px'>{e(R['summary'])}</div></div>")
     s1 = f"<p>{e(M['verdict_why'])}</p><div class='two'>" + "".join(f"<div><h3>{n}</h3><ul>{''.join(item(x) for x in M[k])}</ul></div>"
                                                               for n, k in (("우호 요인", "good"), ("비우호 요인", "bad"), ("유동성", "liquidity"), ("지정학", "geo"))) + "</div>"
-    b += S("1단계", f"매크로 환경 — {e(M['verdict'])}", s1)
+    b += S("1단계", f"매크로 환경 — {e(M['verdict'])}", s1, "long")  # 12/27: 항목이 늘어 한 쪽을 넘으면 빈 쪽이 생겨 나눔 허용
     s2 = f"<p><b>{e(N['mega'])}</b></p><table><tr><th>축</th><th>뒷받침</th><th>근거</th></tr>"
     s2 += "".join(f"<tr><td>{e(a)}</td><td>{e(s_)}</td><td>{e(t)}</td></tr>" for a, s_, t, *_ in N["axes"]) + "</table>"
     s2 += f"<p>시장 선반영: <b>{N['priced']}%</b> (0 / 50 / 75 중) — {tag(N['priced_why'][1])} {e(N['priced_why'][0])}</p>"

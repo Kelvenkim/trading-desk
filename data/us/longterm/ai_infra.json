@@ -1,11 +1,11 @@
 {
  "key": "ai_infra",
  "name": "AI 인프라·전력",
- "asof": "2026-11-29",
- "summary": "실적은 여전히 역대 최고예요(GE버노바 수주 +96%, 이튼 데이터센터 주문 +39%, 버티브 주문 2배, 델 AI 서버 잔고 $1,323억(11/24)). 그런데 주가는 고점 대비 −29~−68%이고, 11/23~27 시장 반등 주간에도 11/24~25 이틀은 다시 급락했어요(주간 전체로는 반등) — ① 빚을 낀 AI 투자가 감당 가능한지(코어위브 CDS가 5년 내 부도 확률 약 70% 반영) ② 소프트뱅크가 터빈 예약을 바꾸며 $37억 손실 — '예약'이 '확정 주문'이 아니라는 사실이 드러남 ③ 데이터센터 반대 정치 ④ 금리 인상(12/9 FOMC). 그래서 이 산업의 조건은 '2027년 빅테크 투자가 실제로 늘어나는가', '예약 슬롯이 확정 주문으로 계속 바뀌는가', '전력·인허가 병목이 얼마나 오래 가는가' 세 가지예요.",
+ "asof": "2026-12-27",
+ "summary": "공급사 실적·잔고는 여전히 역대 최고이고 12월에 더 단단해진 쪽도 있어요 — GE버노바 '2027년 잔고 $2,500억 이상·가스 계약 150GW 이상'(12/3)·배당 2배, 코어위브 $43억 대출이 투자등급으로 성사(12/14). 반대로 수요의 질 의심은 더 커졌어요: ① 오픈AI 연 환산 매출이 4분기 목표보다 약 20% 낮다는 WSJ 보도(12/3) ② 엔스케일이 자금 조달 지연으로 웨스트버지니아 데이터센터 공사 중단(12/9, 고객은 앤트로픽 — 작성자 Claude는 앤트로픽이 만든 AI라 이해관계 있음, 사실만 기록), 같은 날 캐터필러 −7.8% ③ PJM 감시기구가 신규 데이터센터 연결 중단 요구(12/22) ④ 10년물 5.02%·1월 인상 확률 약 85%. 조건은 그대로 '2027 빅테크 투자 실제 증가(1~2월 실적)', '예약 → 확정 전환', '전력·인허가 병목 지속' 세 가지.",
  "macro": {
   "verdict": "비우호",
-  "verdict_why": "수요(빅테크·서버 주문)는 아직 늘고 있지만, 금리 인상 + 데이터센터 반대 정치 + 빚 낀 투자의 신용 경고가 동시에 왔어요. 11/29 점검: 델 AI 잔고 급증은 수요 쪽 호재지만, 코어위브 신용 급락·소프트뱅크 예약 손실이 '자금 조달' 쪽 의심을 키워 판정 유지",
+  "verdict_why": "수요(빅테크·서버 주문)는 아직 늘고 있지만, 금리 인상 + 데이터센터 반대 정치 + 빚 낀 투자의 신용 경고가 동시에 왔어요. 12/27 점검: 코어위브 투자등급 대출·GE버노바 2027 목표는 호재지만, 오픈AI 매출 미달·엔스케일 공사 중단·PJM 연결 중단 요구·10년물 5% 돌파가 겹쳐 판정 유지",
   "good": [
    [
     "빅테크 4곳 2026년 설비 투자 약 $7,300억(가이던스 중간값 합, 정의 다름) vs 2025년 $3,761억. 1~9월 실제 $4,967억",
@@ -23,9 +23,24 @@
     "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results"
    ],
    [
-    "PJM(미국 최대 전력망) 2027/28 용량 경매가 상한가 $333/MW-일, 공급 6.6GW 부족 — 늘어난 수요 5.25GW 중 5.1GW가 데이터센터",
+    "PJM(미국 최대 전력망) 2027/28 용량 경매가 상한가 $333/MW-일, 공급 6.6GW 부족. 12/22 발표 2029/30 경매도 상한가 $337.83/MW-일, 부족 16.3GW로 확대 — 전력 병목이 더 길어진다는 신호",
     "사실",
-    "https://www.mychesco.com/a/news/business/pjm-capacity-auction-hits-price-cap-as-data-center-demand-strains-grid/"
+    "https://stockanalysis.com/news/pjm-capacity-auction-shortfall-2029-2030/"
+   ],
+   [
+    "애널리스트 추정: 2027년 빅테크 4곳 설비 투자 약 $1.1조(스티펠)~$1.2조(골드만) — 회사 가이던스 아님(1~2월 실적에서 확인) (12/8)",
+    "추정",
+    "https://cryptobriefing.com/stifel-hyperscaler-capex-1-1-trillion-2027/"
+   ],
+   [
+    "오라클 FY27 2분기(12/14): 매출 $221억(+38%), FY27 설비 투자 $900~950억 유지. 다만 RPO는 $6,640억 → $6,380억으로 감소",
+    "사실",
+    "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/"
+   ],
+   [
+    "GE버노바 CEO(12/3): 4분기 신규 가스 계약 15~20GW(10월 '13GW 이상'에서 상향), 2027년 말 가스 계약 150GW 이상·잔고 $2,500억 이상",
+    "사실",
+    "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf"
    ]
   ],
   "bad": [
@@ -35,22 +50,32 @@
     "https://stockanalysis.com/news/ai-data-center-suppliers-lose-4-trillion/"
    ],
    [
-    "소프트뱅크, 미국 AI 데이터센터용 전력 설비 조달 계획 변경으로 약 $37억 손실(11/10 실적, 환불 안 되는 선급금 $28.5억 포함). 확보했던 가스 터빈 예약 13GW 중 실제 취소량은 미공개 — WSJ에 따르면 대부분 GE버노바 물량",
+    "WSJ(12/3): 오픈AI 연 환산 매출 약 $500억으로 4분기 목표보다 약 20% 낮고 $200억 자금 조달도 난항 — AI 관련주 동반 매도. 돈을 빌리거나 투자받아 짓는 쪽 수요의 질 의심",
     "사실",
-    "https://finance.yahoo.com/energy/articles/softbank-takes-3-7-billion-163245843.html"
+    "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
    ],
    [
-    "코어위브 5년 CDS 사상 최대폭 상승 — 5년 내 부도 확률 약 68~70% 반영, 2031년 만기 채권 수익률 약 18% (11/25)",
+    "엔스케일 웨스트버지니아 '모나크' 데이터센터 공사 중단(12/9) — 자금 조달 2027년 1분기 예상, 상장 연기. 고객은 앤트로픽(6년 $450억, 공급 지연 시 해지 가능). 작성자 Claude는 앤트로픽이 만든 AI라 이해관계 있음 — 사실만 기록. 이 현장에 발전기를 넣기로 한 캐터필러가 12/10 −7.8%",
     "사실",
-    "https://www.roic.ai/news/coreweave-shares-extend-slide-as-debt-concerns-mount-11-27-2026"
+    "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
    ],
    [
-    "11/23~27 주간 S&P500은 반등했지만 AI 전력·네오클라우드는 11/24~25 다시 급락: GE버노바 −4.2%·−5.7%, 코어위브 −11.9%(11/24), 네비우스·IREN −13~−15%. 주간 전체(11/20→11/27 종가)로는 GE버노바 +5%, 캐터필러 +10%, 코어위브 +12% 반등",
+    "블룸버그 인텔리전스, 2030년까지 네오클라우드 설비 투자 전망 약 $5,150억 하향 → $7,548억 (12/6)",
     "사실",
-    "https://www.roic.ai/news/coreweave-shares-extend-slide-as-debt-concerns-mount-11-27-2026"
+    "https://cryptobriefing.com/bloomberg-intelligence-cuts-neocloud-ai-spending-forecast/"
    ],
    [
-    "중간선거(11/3): 블루밍턴(일리노이) 대형 데이터센터 건설 중단 통과, 알햄브라(캘리포니아) 신규 금지 약 3:1 찬성, 텍사스 새 주지사 '무규제 개발 끝내겠다'",
+    "소프트뱅크 터빈 예약 변경 손실 약 $37억(11/10). 단 GE버노바 CEO는 자사 노출이 '8GW 조금 못 미침, 오하이오 한 곳, 현금 50% 이상 받음, 변화 없음'이라고 밝힘(12/3) — 'WSJ 13GW 대부분 GE버노바' 보도와 엇갈림",
+    "사실",
+    "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf"
+   ],
+   [
+    "PJM 시장 감시기구가 신규 데이터센터 전력망 연결 중단 요구(12/22), PJM은 2027년 5월 경매 취소 제안(12/16) — 전력 부족이 '연결 자체가 막히는' 위험으로 번짐",
+    "사실",
+    "https://news.bloomberglaw.com/esg/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups"
+   ],
+   [
+    "(11월) 중간선거(11/3): 블루밍턴(일리노이) 대형 데이터센터 건설 중단 통과, 알햄브라(캘리포니아) 신규 금지 약 3:1 찬성, 텍사스 새 주지사 '무규제 개발 끝내겠다'",
     "사실",
     "https://hpcwire.com/2026/11/05/anti-data-center-sentiment-rides-blue-wave-threatening-ai-boom"
    ],
@@ -60,36 +85,56 @@
     "https://hpcwire.com/2026/11/05/anti-data-center-sentiment-rides-blue-wave-threatening-ai-boom"
    ],
    [
-    "기준금리 3.75~4.00%. 10월 근원 PCE 전년비 3.3%(11/25, 2023년 말 이후 최고). 12/8~9 회의 0.25%p 인상 확률 약 93%(12/4 예측시장) — 인상되면 4.00~4.25%",
+    "12/9 연준 0.25%p 인상 → 기준금리 4.00~4.25%(만장일치 12:0, 9월 이후 두 번째 인상). 점도표 2027년 말 중간값 4.6% — 내년에 두 번 더 인상을 시사. 다음 회의 2027-01-27",
     "사실",
-    "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
+    "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
    ],
    [
-    "11월 고용 −6천 명(예상 +8만 안팎), 9~10월 합계 7.8만 명 하향 수정, 실업률 4.0% — 고용은 식는데 물가 때문에 인상이 유력한 조합",
+    "11월 PCE(12/23): 전년비 3.8%(10월 3.9%로 상향 수정), 근원 PCE 3.4%(10월 3.3%) — 2023년 11월 이후 최고, 예상과 같음. 11월 CPI 3.7%·근원 2.9%(12/10)",
     "사실",
-    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
+    "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
    ],
    [
-    "10월 회의록: 거의 모든 위원이 추가 인상이 적절할 가능성이 높다고 봄",
+    "3분기 GDP 확정치 연율 4.3%(12/23). 신규 실업수당 청구 18.1만 건(4주 평균 18.45만, 1969년 이후 최저) vs 11월 고용 −6천 명·실업률 4.0%(12/4) — 성장·물가는 뜨겁고 고용 지표는 엇갈림",
     "사실",
-    "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079"
+    "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/"
    ],
    [
-    "10년 국채 4.93%(11/30 종가) → 12/3 약 5.10% — 재정 적자·기간 프리미엄으로 장기 금리가 다시 5% 위. 30년 모기지 7.21%(12/3, 1년 전 6.19%). 다음: 12/10 CPI, 12/23 PCE",
+    "12월 소비자신뢰지수 92.2(11월 102.4), 기대지수 73.8로 경기 침체 신호선 80 아래(12/22). 11월 핵심 자본재 주문 −1.5% — 기업 설비 투자 둔화 신호",
     "사실",
-    "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
+    "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"
+   ],
+   [
+    "10년 국채 5.02%·2년 4.86%·30년 5.44%(12/24) — 10년물이 5%를 넘김(주간 +6bp). 30년 모기지 7.21%(12/24)",
+    "사실",
+    "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv"
+   ],
+   [
+    "선물 시장이 보는 2027-01-27 추가 인상 확률 약 85%(12/23 PCE 직후)",
+    "사실",
+    "https://gvwire.com/2026/12/23/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/"
    ]
   ],
   "liquidity": [
    [
-    "대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 작성자 Claude는 앤트로픽이 만든 AI — 이해관계 있음, 사실만 기록), 스페이스X 상장 등",
+    "12/24 S&P500 7,431(주간 +1.8%)·나스닥 25,187·VIX 14.8 — VIX는 11/20(35.9) 이후 5주 만에 −59%, 1990년 이후 가장 큰 5주 하락. S&P는 10/6 고점(7,819) 대비 −5%. 금리는 오히려 올라 '심리 회복 ≠ 금리 환경 개선'(해석은 추정)",
     "사실",
-    "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p"
+    "https://spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-"
    ],
    [
-    "12/4 엔비디아 10-Q 지연·내부 통제 '중대한 취약점' 공시 → 나스닥100 −2.6%, 반도체 ETF −6.6%, 코어위브·네비우스 −11~−12%, 오라클 −9% — AI 거래 심리가 여전히 취약",
+    "12/10 S&P500 −2.9%: 인상 + AI 설비 투자 의문(엔스케일이 자금 조달 지연으로 웨스트버지니아 데이터센터 공사 중단, 2027년 1분기 조달 예상 — 이 센터의 고객은 앤트로픽. 작성자 Claude는 앤트로픽이 만든 AI라 이해관계 있음, 사실만 기록)",
     "사실",
-    "https://stocktitan.net/articles/stock-market-today-live-december-4-2026"
+    "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+   ],
+   [
+    "미·중 무역 휴전 6개월 연장(12/24)",
+    "사실",
+    "https://spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-"
+   ],
+   [
+    "대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 위와 같은 이해관계), 스페이스X 상장 등",
+    "사실",
+    "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p"
    ],
    [
     "금리 인상기 — 이익이 먼 성장주일수록 더 크게 할인되는 국면",
@@ -99,7 +144,7 @@
   ],
   "geo": [
    [
-    "AI 칩 중국 원격 접속 차단 규제(11/16) — 칩 쪽 영향이 크고, 전력·설비 쪽은 미국 내 수요라 직접 영향 작음 (추정). 다만 중국 관련 AI 대출이 보류됐다는 보도(11/25)",
+    "AI 칩 중국 원격 접속 차단 규제(11/16)에 이어 수출통제 현대화법이 12/21 하원 통과(대통령 서명 미정) — 칩 쪽 영향이 크고, 전력·설비 쪽은 미국 내 수요라 직접 영향 작음 (추정)",
     "추정",
     "https://247wallst.com/investing/2026/11/26/coreweave-is-down-11-in-a-week-as-default-fears-mount-can-a-4-5-billion-meta-backed-loan-get-crwv-stock-back-to-50/"
    ],
@@ -116,38 +161,39 @@
    [
     "사실",
     "강함",
-    "공급사 수주가 숫자로 확인: GE버노바 잔고 $1,970억, 지멘스에너지 €1,640억, 이튼 데이터센터 주문 +39%, 캐터필러 잔고 2배, 델 AI 잔고 $1,323억(11/24). PJM 용량 부족 6.6GW",
-    "https://www.turbomachinerymag.com/view/ge-vernova-q3-2026-gas-power-backlog-122-gw-trench-acquisition"
+    "공급사 수주가 숫자로 확인: GE버노바 잔고 $1,970억(2027년 $2,500억+ 목표), 지멘스에너지 €1,640억, 이튼 데이터센터 주문 +39%, 캐터필러 잔고 2배, 델 AI 잔고 $1,323억. PJM 2029/30 부족 16.3GW",
+    "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf"
    ],
    [
     "정책",
     "약함",
-    "연방은 우호적이지만 지역 반대가 커짐(모라토리엄·금지 투표 통과, 뉴욕 1년 금지). 전기요금 상승이 정치 쟁점이 됨",
-    "https://hpcwire.com/2026/11/05/anti-data-center-sentiment-rides-blue-wave-threatening-ai-boom"
+    "연방은 우호적이지만 지역 반대가 커짐(모라토리엄·금지 투표, 뉴욕 1년 금지), PJM 감시기구는 신규 연결 중단 요구(12/22). 전기요금 상승이 정치 쟁점",
+    "https://news.bloomberglaw.com/esg/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups"
    ],
    [
     "트렌드",
     "보통",
-    "빅테크 투자는 2026년 약 2배, 2027년도 증가 예고. 다만 돈을 빌려 짓는 쪽(코어위브·소프트뱅크)에서 신용 경고·예약 변경이 나와 '수요의 질' 의심",
-    "https://247wallst.com/investing/2026/11/26/coreweave-is-down-11-in-a-week-as-default-fears-mount-can-a-4-5-billion-meta-backed-loan-get-crwv-stock-back-to-50/"
+    "빅테크 투자는 2026년 약 2배, 2027년도 증가 예고(애널리스트 $1.1~1.2조). 다만 빌리거나 투자받아 짓는 쪽(오픈AI 매출 미달, 엔스케일 공사 중단, 소프트뱅크 예약 변경)에서 '수요의 질' 의심이 커짐",
+    "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
    ]
   ],
   "priced": 45,
   "priced_why": [
-   "한때 75% 이상(2026 상반기) → 고점 대비 −29~−68%(11/27). 11/20 50%에서 소프트뱅크 예약 손실·코어위브 신용 경고로 조금 더 낮춤. 확정 잔고는 사상 최대라 '실적은 남고 기대만 빠진' 상태로 추정",
+   "한때 75% 이상(2026 상반기) → 12월 말에도 고점 대비 대체로 −27~−60%(GE버노바 $814, 버티브 $191, 코닝 $108). 12월 반등과 새 악재가 엇갈려 45% 유지 (추정)",
    "추정"
   ],
   "up": [
    "2027년 빅테크 설비 투자 가이던스가 2026년보다 크게 늘어남(1~2월 실적 발표)",
-   "GE버노바 4분기(1월 말): 예약 → 확정 전환 지속, 연말 계약 130GW+ 확인",
-   "코어위브 $45억 메타 담보 대출이 투자등급으로 순조롭게 성사 → 네오클라우드 자금 경색 완화",
+   "GE버노바 4분기(1월 말): 4분기 가스 계약 15~20GW·연말 130GW+ 확인, 2027 발전 가이던스 발표",
+   "엔스케일 모나크 자금 조달이 2027년 1분기에 성사 → '공사 중단'이 일시적이었음을 확인",
    "가스 터빈·변압기 납기가 2029~2030년까지 꽉 찬 상태 유지 → 가격 인상",
    "금리 인상 사이클 종료"
   ],
   "down": [
    "빅테크 중 한 곳이라도 2027 투자 축소 발표 → 공급망 전체 주문 둔화 공포",
    "소프트뱅크처럼 예약 슬롯을 포기하는 고객이 더 나옴 → '잔고'의 질 의심",
-   "네오클라우드(코어위브 등) 차환 실패 → 주문 취소",
+   "네오클라우드(코어위브 등) 차환 실패 → 주문 취소 (코어위브 2027년 만기 부채 약 $110억)",
+   "PJM 등 전력망 운영자가 데이터센터 신규 연결을 실제로 중단",
    "지역 모라토리엄 확산, 전기요금 정치화로 인허가 지연",
    "AI 효율 향상(같은 성능에 전기 덜 씀)으로 필요 전력 전망 하향"
   ]
@@ -160,9 +206,9 @@
    "when": "지금",
    "dur": "2029~2030 (예약 슬롯 기준, 추정)",
    "why": [
-    "GE버노바 가스 계약 122GW = 확정 64GW + 예약 58GW(약 48%가 아직 확정 아님), 연말 130GW+ 목표. 지멘스에너지 104GW(확정 65+예약 39). 소프트뱅크 13GW 예약 변경은 '예약은 취소될 수 있다'는 첫 사례",
+    "GE버노바 가스 계약 122GW = 확정 64GW + 예약 58GW(약 48%가 아직 확정 아님), 연말 130GW+ 목표. 지멘스에너지 104GW(확정 65+예약 39). 소프트뱅크 예약 변경은 '예약은 바뀔 수 있다'는 첫 사례(GE버노바 노출은 8GW 미만이라고 회사 설명). 4분기 가스 계약 15~20GW 예상(12/3)",
     "사실",
-    "https://finance.yahoo.com/energy/articles/softbank-takes-3-7-billion-163245843.html"
+    "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf"
    ]
   },
   {
@@ -180,13 +226,13 @@
   {
    "layer": "L3 전력망 연결·용량",
    "desc": "전력망 접속 대기, 지역 용량 시장",
-   "neck": "강함",
-   "when": "2027/28 (PJM 부족)",
-   "dur": "새 발전소가 들어올 때까지 (2028~2030 추정)",
+   "neck": "매우 강함",
+   "when": "2027/28~2029/30 (PJM 부족)",
+   "dur": "새 발전소가 들어올 때까지 (2030+ 추정)",
    "why": [
-    "PJM 사상 처음 전체 신뢰도 기준 미달(예비율 14.8% vs 목표 20%)",
+    "PJM 2029/30 경매 부족 16.3GW(2027/28 6.6GW에서 확대), 감시기구 신규 데이터센터 연결 중단 요구(12/22)",
     "사실",
-    "https://www.mychesco.com/a/news/business/pjm-capacity-auction-hits-price-cap-as-data-center-demand-strains-grid/"
+    "https://stockanalysis.com/news/pjm-capacity-auction-shortfall-2029-2030/"
    ],
    "note": "발전 사업자(컨스텔레이션·비스트라 등)는 '원전·우라늄'과 '석유·가스' 테마에서 다뤄요"
   },
@@ -233,9 +279,9 @@
    "when": "—",
    "dur": "—",
    "why": [
-    "병목이 아니라 '수요 쪽' — 오히려 빚과 고객 집중이 위험. 코어위브 잔고 $1,325억이지만 차입 약 $469억, CDS가 부도 확률 약 70% 반영(11/25)",
+    "병목이 아니라 '수요 쪽' — 오히려 빚과 고객 집중이 위험. 코어위브 잔고 $1,325억, 차입 약 $469억 — 12월 $95억 조달(투자등급 대출 포함)로 급한 불은 끔. 엔스케일은 조달 지연으로 공사 중단",
     "사실",
-    "https://www.roic.ai/news/coreweave-shares-extend-slide-as-debt-concerns-mount-11-27-2026"
+    "https://cryptobriefing.com/coreweave-9-5-billion-financing-debt-concerns/"
    ]
   }
  ],
@@ -248,7 +294,7 @@
    "products": "대형 가스 터빈(HA급), 항공 개조형 터빈, 고압 송전 장비, 풍력",
    "customers": "전력회사, 데이터센터 개발사, 산업체",
    "growth": [
-    "3분기 수주 $293억(+96%), 매출 $126억(+27%), 잔고 $1,970억. 2026 FCF 전망 $115~125억 → $160~170억으로 상향",
+    "3분기 수주 $293억(+96%), 매출 $126억(+27%), 잔고 $1,970억. 2026 FCF 전망 $115~125억 → $160~170억으로 상향. 12/3: 2027년 잔고 $2,500억 이상 목표, 2027 발전 가이던스는 1월 실적, 2030 전망은 봄 투자자의 날. 12/15 분기 배당 $0.50 → $1.00, CEO 스트라직 2027-01-01부터 이사회 의장 겸임",
     "사실"
    ],
    "v": {
@@ -263,7 +309,7 @@
     "grade": "A",
     "grade_why": "공식 수주·예약 슬롯 공시, 반복 서비스 매출. 단 가스 계약 122GW 중 58GW는 '예약'(확정 아님)",
     "capa": [
-     "가스 계약 122GW(확정 64 + 예약 58), 3분기 예약 13GW가 확정으로 전환. 생산 능력이 매출 상한 (추정)",
+     "가스 계약 122GW(9/30, 확정 64 + 예약 58) → 연말 130GW 초과·2027년 말 150GW 이상(그중 잔고 90GW 이상) 목표(12/3). 생산 능력이 매출 상한 (추정)",
      "사실"
     ],
     "fin": [
@@ -279,11 +325,11 @@
      "사실"
     ],
     "geo": [
-     "소프트뱅크 13GW 예약 변경(대부분 GE버노바 물량 — WSJ). 회사는 '영향 없음'. 풍력 EBITDA 손실 $4~5억",
+     "소프트뱅크 예약 — WSJ는 13GW 대부분 GE버노바라고 보도했지만 회사는 노출 8GW 미만·현금 50% 이상 수령·출하 2028~29년·'변화 없음'(12/3). 풍력 EBITDA 손실 $4~5억",
      "사실"
     ],
     "val": [
-     "시총 약 $1,946억, 매출 대비 4.4배. 52주 고점 $1,174 → $735(−37%), 200일선 −23% (11/27)",
+     "주가 $814(12/24), 시총 약 $2,150억 — 52주 고점 약 $1,196 대비 −32%. 12/7 JP모건 중립 하향(목표 $950) −7%, 12/14 씨티 매수 상향(목표 $988) +6%",
      "사실"
     ]
    },
@@ -310,7 +356,7 @@
     }
    },
    "cls": "핵심 후보(병목 직접)",
-   "good_if": "4분기(1월 말) 예약 → 확정 전환 지속, 연말 계약 130GW+ 확인, 가스 마진 상승 유지",
+   "good_if": "4분기(1월 말) 가스 계약 15~20GW·연말 130GW+ 확인, 2027 가이던스에서 가스 마진 상승 유지",
    "break_if": "예약 슬롯 취소·지연 공시 확대 또는 빅테크 2027 투자 축소",
    "ev": {
     "g": 2.2,
@@ -319,9 +365,10 @@
    },
    "src": [
     "https://www.turbomachinerymag.com/view/ge-vernova-q3-2026-gas-power-backlog-122-gw-trench-acquisition",
-    "https://finance.yahoo.com/energy/articles/softbank-takes-3-7-billion-163245843.html",
-    "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-dropped-another-11-154504142.html",
-    "https://www.investing.com/news/stock-market-news/ai-data-centers-need-power-yet-ge-vernova-sank-13-this-week-5045599"
+    "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
+    "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board",
+    "https://fool.com/investing/2026/12/07/why-ge-vernova-stock-got-mashed-on-monday",
+    "https://www.fool.com/investing/2026/12/17/why-ge-vernova-stock-keeps-climbing/"
    ],
    "m": {
     "px": 813.74,
@@ -724,7 +771,7 @@
    "name": "지멘스에너지",
    "exch": "Xetra(독일)",
    "layer": "L1 가스 터빈 + L2 송전망",
-   "products": "가스 터빈, 고압 송전망 장비(그리드 테크놀로지), 풍력(가메사)",
+   "products": "가스 터빈, 고압 송전망 장비(그리드 테크놀로지), 풍력(가메사) — 12/1부터 '옴테라(Omterra)' 이름으로 영업(상장 회사명·티커는 당분간 유지)",
    "customers": "전력회사, 송전망 회사, 데이터센터(가스 잔고의 약 €150억)",
    "growth": [
     "FY2026(9월 결산, 11/11 발표) 수주 €681억(+18.8%), 매출 €442억(+15.5%), 잔고 €1,640억. 가스 수주 +45.9%, 42GW",
@@ -758,11 +805,11 @@
      "사실"
     ],
     "geo": [
-     "유럽 정책·풍력 사업 변동",
-     "추정"
+     "유럽 정책·풍력 사업 변동 (추정). 12/18 이집트 14.4GW 발전소 12년 서비스 계약 €27억 — 반복 서비스 매출 추가",
+     "사실"
     ],
     "val": [
-     "시총 약 €1,014억, 매출 대비 2.3배. 52주 고점 €188 → €119(−36%), 200일선 −22% (11/27)",
+     "주가 약 €138(12/23), 52주 고점 €188 대비 약 −27% — 11/27(€119)보다 회복. 자사주 매입 진행 중",
      "사실"
     ]
    },
@@ -798,7 +845,10 @@
    },
    "src": [
     "https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders",
-    "https://greentechlead.com/?p=56470"
+    "https://greentechlead.com/?p=56470",
+    "https://www.turbomachinerymag.com/view/siemens-energy-becomes-omterra-sgt-gas-turbines-renamed-ogt",
+    "https://www.turbomachinerymag.com/view/omterra-2-7-billion-12-year-service-contract-egypt-megaproject-plants",
+    "https://www.boerse-express.com/news/articles/siemens-energy-aktie-jetzt-geht-es-aufwaerts-973516"
    ],
    "m": {
     "px": 136.84,
@@ -1227,7 +1277,7 @@
      "사실"
     ],
     "mgmt": [
-     "CEO 파울로 루이즈 '가이던스 상단 초과' — 실행 양호. 11/20 이후 회사 발표 이벤트 확인 못 함",
+     "CEO 파울로 루이즈 '가이던스 상단 초과' — 실행 양호. 12월 고체 변압기 '네오코어' 출시(주문 숫자 없음), 그 외 실적·가이던스 이벤트 없음",
      "사실"
     ],
     "geo": [
@@ -1235,7 +1285,7 @@
      "추정"
     ],
     "val": [
-     "시총 약 $1,266억, 매출 대비 4.0배. 52주 고점 $459 → $326(−29%), 200일선 −17% (11/27)",
+     "주가 약 $335(12/20 전후), 52주 고점 $459 대비 −27%, 90일 −23% (2차 보도)",
      "사실"
     ]
    },
@@ -1270,7 +1320,8 @@
     "pg": 50
    },
    "src": [
-    "https://finviz.com/news/414001/eaton-reports-record-third-quarter-2026-results-with-strong-organic-growth-accelerating-record-orders-and-backlog-raises-organic-growth-guidance"
+    "https://finviz.com/news/414001/eaton-reports-record-third-quarter-2026-results-with-strong-organic-growth-accelerating-record-orders-and-backlog-raises-organic-growth-guidance",
+    "https://journalarta.com/en/2026/12/21/eaton-etn-data-center-sales-jumped-54-is-the-valuation-gap-still-compelling/"
    ],
    "m": {
     "px": 335.28,
@@ -1722,15 +1773,15 @@
      "추정"
     ],
     "mgmt": [
-     "5분기 연속 예상 상회",
-     "사실"
+     "5분기 연속 예상 상회. 단 2025년 말부터 잔고 공시를 멈췄고 주문 숫자도 공개를 줄일 것이라는 보도 — '주문 증가' 조건을 직접 확인하기 어려워질 수 있음",
+     "추정"
     ],
     "geo": [
      "모름",
      "모름"
     ],
     "val": [
-     "시총 약 $688억, 매출 대비 5.2배. 52주 고점 $376 → $179(−52%), 200일선 −34% (11/27)",
+     "주가 $191(12/17, 하루 +6.5%) — 52주 고점 $376 대비 −49%. 12/4 오픈AI 우려로 −6.8%(회사 뉴스 없음). 다음 실적 2월",
      "사실"
     ]
    },
@@ -1757,7 +1808,7 @@
     }
    },
    "cls": "관찰 — 조건 확인 후 분할",
-   "good_if": "다음 분기에도 주문 증가 + 마진 25% 유지, UIG 성과급 조건 달성",
+   "good_if": "2월 실적에서 매출 성장·마진 25% 유지(주문 공시가 줄면 가이던스로 대신 확인), UIG 성과급 조건 달성",
    "break_if": "주문 증가율 급락 또는 대형 고객 이탈",
    "ev": {
     "g": 2.5,
@@ -1766,7 +1817,9 @@
    },
    "src": [
     "https://247wallst.com/cards/vertiv-q3-2026-earnings-vrt-01m60zybj74azc2wscfpvp2ym4",
-    "https://investors.vertiv.com/news/news-details/2026/Vertiv-Completes-Acquisition-of-UtilityInnovation-Group/default.aspx"
+    "https://investors.vertiv.com/news/news-details/2026/Vertiv-Completes-Acquisition-of-UtilityInnovation-Group/default.aspx",
+    "https://www.trefis.com/articles/631850/what-triggered-the-move-in-vertiv-stock/2026-12-07",
+    "https://stockstory.org/us/stocks/nyse/vrt/news/why-up-down/why-vertiv-stock-is-trading-up-today"
    ],
    "m": {
     "px": 185.55,
@@ -1782,7 +1835,7 @@
     "rsi": 48.7,
     "hi52": 375.86,
     "lo52": 160.58,
-    "mom121": 0.046755549478600944,
+    "mom121": 0.0467554532928347,
     "wk": [
      [
       "2025-12-14",
@@ -2207,7 +2260,7 @@
      "추정"
     ],
     "val": [
-     "시총 약 $395억, 매출 대비 3.1배. 52주 고점 $2,064 → $1,129(−45%), 200일선 −29% (11/27)",
+     "주가 약 $1,171(12/22), 시총 약 $410억, 200일 평균 $1,582 아래 — 52주 고점 $2,064 대비 −43%. 12/7 이사 5,000주 매도 (2차 보도)",
      "사실"
     ]
    },
@@ -2243,7 +2296,8 @@
    },
    "src": [
     "https://www.panabee.com/news/comfort-systems-usa-earnings-q3-2026-report",
-    "https://www.nasdaq.com/articles/can-comfort-systems-mechanical-margins-offset-electrical-weakness"
+    "https://www.nasdaq.com/articles/can-comfort-systems-mechanical-margins-offset-electrical-weakness",
+    "https://www.thecerbatgem.com/2026/12/22/comfort-systems-usa-nysefix-shares-down-3-8-time-to-sell.html"
    ],
    "m": {
     "px": 1191.33,
@@ -2259,7 +2313,7 @@
     "rsi": 51.5,
     "hi52": 2063.66,
     "lo52": 931.16,
-    "mom121": 0.138500501982169,
+    "mom121": 0.13850042983586897,
     "wk": [
      [
       "2025-12-14",
@@ -2676,7 +2730,7 @@
      "추정"
     ],
     "mgmt": [
-     "광산 부문 출하 지연. 11/20 이후 회사 발표 이벤트 확인 못 함",
+     "광산 부문 출하 지연. 엔스케일 모나크(공사 중단) 현장 발전기 공급사 — 바클리스 '잔고 $780억 중 수십억 달러일 수 있음', 회사는 언급·가이던스 변경 없음(12/10)",
      "사실"
     ],
     "geo": [
@@ -2684,7 +2738,7 @@
      "사실"
     ],
     "val": [
-     "시총 약 $2,570억, 매출 대비 3.3배. 52주 고점 $1,060 → $562(−47%), 11/20 52주 최저 $510 후 반등 (11/27)",
+     "주가 $530(12/10, 하루 −7.8%) → $589(12/24, 자동 수집) 회복. 52주 고점 $1,060 대비 약 −44%. 4분기 실적 날짜 미발표",
      "사실"
     ]
    },
@@ -2711,8 +2765,8 @@
     }
    },
    "cls": "병목 노출 있음 — 본업 비중 큼",
-   "good_if": "발전 부문 성장 25%+ 유지",
-   "break_if": "건설·광산 경기 침체",
+   "good_if": "발전 부문 성장 25%+ 유지, 엔스케일 물량 취소 없음",
+   "break_if": "건설·광산 경기 침체 또는 데이터센터 발전기 주문 취소 공시",
    "ev": {
     "g": 1.8,
     "l": 0.6,
@@ -2720,7 +2774,8 @@
    },
    "src": [
     "https://www.manufacturingdive.com/news/caterpillar-posts-highest-sales-quarter-ever-data-centers-q3-2026/873176/",
-    "https://stockanalysis.com/news/ai-data-center-suppliers-lose-4-trillion/"
+    "https://stockanalysis.com/news/ai-data-center-suppliers-lose-4-trillion/",
+    "https://247wallst.com/investing/2026/12/11/caterpillar-stock-plunges-8-as-an-ai-data-center-hits-pause/"
    ],
    "m": {
     "px": 588.78,
@@ -2736,7 +2791,7 @@
     "rsi": 53.8,
     "hi52": 1060.41,
     "lo52": 510.45,
-    "mom121": -0.0638586914878787,
+    "mom121": -0.0638587904257788,
     "wk": [
      [
       "2025-12-14",
@@ -3153,7 +3208,7 @@
      "사실"
     ],
     "mgmt": [
-     "2026 조정 EPS 전망 $20.40~20.60으로 상향(전기 부문 덕), 조정 영업이익률 25.5%(+1.6%p)",
+     "2026 조정 EPS 전망 $20.40~20.60으로 상향(전기 부문 덕), 조정 영업이익률 25.5%(+1.6%p). 12/3 그렉 검스를 사장 겸 COO로 선임(2027-01-01, 가이던스 언급 없음)",
      "사실"
     ],
     "geo": [
@@ -3197,7 +3252,8 @@
    },
    "src": [
     "https://globenewswire.com/news-release/2026/10/27/3388868/0/en/hubbell-reports-third-quarter-2026-results.html",
-    "https://mgrid.org/2026/10/30/hubbells-data-center-sales-rose-more-than-80-in-q3-as-electrical-solutions-reached-845-million-up-51/"
+    "https://mgrid.org/2026/10/30/hubbells-data-center-sales-rose-more-than-80-in-q3-as-electrical-solutions-reached-845-million-up-51/",
+    "https://finviz.com/news/430043/hubbell-incorporated-appoints-greg-gumbs-president-and-chief-operating-officer"
    ],
    "m": {
     "px": 444.82,
@@ -3638,7 +3694,7 @@
      "사실"
     ],
     "val": [
-     "시총 약 $813억, 매출 대비 약 4.6배. 52주 고점 $271.8 → $94.4(−65%), 11/20 하루 −10.9% (11/20 종가 기준)",
+     "주가 $107.9(12/24) — 11/20 $94.4에서 회복했지만 52주 고점 $271.8 대비 −60%. 12/1 하루 +8.1%(이유 미공개), 12월 회사 뉴스 없음",
      "사실"
     ]
    },
@@ -3675,7 +3731,7 @@
    "src": [
     "https://www.sec.gov/Archives/edgar/data/0000024741/000002474126000273/glw-20261027xex99xq32026.htm",
     "https://247wallst.com/cards/corning-q3-2026-earnings-glw-01m5ygjxkpmss5xt8bhdwb8b4d",
-    "https://stockanalysis.com/stocks/glw/"
+    "https://aktiencheck.de/artikel/warum-faellt-corning-aktie-heute-24-dezember-2026"
    ],
    "m": {
     "px": 107.11,
@@ -3691,7 +3747,7 @@
     "rsi": 47.1,
     "hi52": 254.61,
     "lo52": 84.58,
-    "mom121": 0.14897647311002982,
+    "mom121": 0.14897637423969834,
     "wk": [
      [
       "2025-12-14",
@@ -4104,19 +4160,19 @@
      "사실"
     ],
     "dil": [
-     "높음 — 투자 대부분이 빚, 주식 최대 3,500만 주 ATM 프로그램",
+     "높음 — 12/7 제인스트리트에 단위당 $60(25% 할증)으로 $30억 주식 발행 + 단위당 $95 워런트 1개(2031 만기): 지금 희석 8.8%, 워런트 행사 시 최대 17.6%. ATM 최대 3,500만 주도 유지",
      "사실"
     ],
     "mgmt": [
-     "11/20 CEO·COO·CFO 주식 매도(보도). 메타 계약 담보 $45억 대출(수익률 7~7.5% 논의) 준비 중 — 미성사 (11/25 보도)",
+     "12월 총 약 $95억 조달: 주식 $30억 + 고객 선수금 $15억+ + $43억 대출. 대출은 12/14 투자등급(Baa1~A−)·SOFR+300(약 7.4%)·비소구·2032 만기로 성사, 담보는 이름 비공개 투자등급 고객 계약(메타 관련 보도) — 11/29에 정한 조건 하나 충족",
      "사실"
     ],
     "geo": [
-     "AI 칩 규제 영향 (추정). 5년 CDS가 부도 확률 약 70% 반영, 2031년 채권 수익률 약 18% (11/25)",
+     "11/25 5년 CDS가 부도 확률 약 70% 반영(이후 수치는 확인 못 함). 2027년 만기 부채 약 $110억. 12/21 나스닥100에서 빠짐(앤트로픽이 편입 — 이해관계 있음, 사실만)",
      "사실"
     ],
     "val": [
-     "시총 약 $246억, 매출 대비 2.5배. 52주 고점 $138 → $44(−68%), 200일선 −49% (11/27)",
+     "주가 $57(12/24) — 12/14 $39.55에서 반등, 52주 고점 $138 대비 −59%",
      "사실"
     ]
    },
@@ -4129,9 +4185,9 @@
      "mult": 3.0
     },
     "base": {
-     "assume": "성장하지만 이자 부담",
-     "evidence": "메타 담보 대출",
-     "why_weak": "적자 확대",
+     "assume": "성장하지만 이자·희석 부담",
+     "evidence": "투자등급 대출 성사",
+     "why_weak": "적자 확대 + 워런트 희석",
      "mult": 1.0
     },
     "worst": {
@@ -4142,8 +4198,8 @@
      "mult": 0.25
     }
    },
-   "cls": "투기 — 조건 부족",
-   "good_if": "$45억 대출이 투자등급으로 성사 + 순손실 축소",
+   "cls": "투기 — 조건 일부 충족",
+   "good_if": "투자등급 대출 성사(12/14 충족) + 순손실 축소 + 2027 만기 $110억 차환",
    "break_if": "대형 고객 계약 축소 또는 자금 조달 실패",
    "ev": {
     "g": 3.0,
@@ -4152,9 +4208,11 @@
    },
    "src": [
     "https://pulse2.com/coreweave-record-q3-revenue-reaches-3-66-billion-as-backlog-grows-to-132-5-billion/",
-    "https://www.tikr.com/blog/coreweave-soared-24-7-on-a-breakout-quarter-then-nvidia-lost-its-ceo",
     "https://247wallst.com/investing/2026/11/26/coreweave-is-down-11-in-a-week-as-default-fears-mount-can-a-4-5-billion-meta-backed-loan-get-crwv-stock-back-to-50/",
-    "https://www.roic.ai/news/coreweave-shares-extend-slide-as-debt-concerns-mount-11-27-2026"
+    "https://stockanalysis.com/news/coreweave-3b-stock-warrant-offering-jane-street/",
+    "https://cryptobriefing.com/coreweave-9-5-billion-financing-debt-concerns/",
+    "https://247wallst.com/investing/2026/12/15/coreweave-just-borrowed-4-3-billion-at-half-its-junk-bond-rate/",
+    "https://kalkine.com/news/general-news/coreweave-nasdaq-crwv-stock-slips-1-after-nasdaq-100-removal-and-debt-worries"
    ],
    "m": {
     "px": 57.05,
@@ -4574,13 +4632,13 @@
   ],
   [
    "슈나이더·ABB·히타치·미쓰비시중공업",
-   "송배전·냉각·터빈 병목 공급사지만 이번에 최신 실적을 확인하지 못해 제외 — 다음 갱신 때 검증",
+   "송배전·냉각·터빈 병목 공급사. 마지막 실적은 10월 3분기 — 이번에 세부 숫자를 원문으로 확인 못 해 제외 유지",
    "모름",
    ""
   ],
   [
    "델(DELL)",
-   "AI 서버 조립 — 전력 병목이 아니라 수요 신호로만 사용(AI 잔고 $1,323억, 11/24)",
+   "AI 서버 조립 — 전력 병목이 아니라 수요 신호로만 사용(AI 잔고 $1,323억, 11/24. 주가 연초 대비 +181%, 12/18)",
    "사실",
    "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results"
   ],
@@ -4608,7 +4666,7 @@
     "FIX",
     "HUBB"
    ],
-   "수요 직접 수혜지만 대안 공급사가 있거나(냉각·부품) 고객 집중(공사)·인수 부채(허벨). 다음 분기 주문 확인"
+   "수요 직접 수혜지만 대안 공급사가 있거나(냉각·부품) 고객 집중(공사)·인수 부채(허벨). 다음 분기(2월) 실적 확인 — 버티브는 주문 공시 축소 가능성"
   ],
   [
    "병목 노출 있음 — 본업 비중 큼",
@@ -4619,11 +4677,11 @@
    "AI 수요는 강하지만 주가는 건설·광산 경기(캐터필러), 디스플레이·가전(코닝)도 같이 탐"
   ],
   [
-   "투기 — 조건 부족",
+   "투기 — 조건 일부 충족",
    [
     "CRWV"
    ],
-   "매출은 폭증하지만 빚과 적자 확대, 신용 시장이 부도 위험을 크게 반영 — 병목이 아니라 수요 쪽 위험을 짐"
+   "12/14 투자등급 대출 성사로 급한 자금 위험은 줄었지만 주식·워런트 희석(최대 17.6%)과 적자, 2027 만기 $110억이 남음 — 병목이 아니라 수요 쪽 위험을 짐"
   ]
  ],
  "sources": [
@@ -4631,28 +4689,60 @@
   "https://247wallst.com/cards/vertiv-q3-2026-earnings-vrt-01m60zybj74azc2wscfpvp2ym4",
   "https://247wallst.com/investing/2026/11/26/coreweave-is-down-11-in-a-week-as-default-fears-mount-can-a-4-5-billion-meta-backed-loan-get-crwv-stock-back-to-50/",
   "https://247wallst.com/investing/2026/11/27/the-feds-preferred-inflation-gauge-just-hit-a-level-not-seen-since-2023-and-its-bad-news-for-wall-street/",
+  "https://247wallst.com/investing/2026/12/11/caterpillar-stock-plunges-8-as-an-ai-data-center-hits-pause/",
+  "https://247wallst.com/investing/2026/12/15/coreweave-just-borrowed-4-3-billion-at-half-its-junk-bond-rate/",
+  "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/",
+  "https://aktiencheck.de/artikel/warum-faellt-corning-aktie-heute-24-dezember-2026",
   "https://api.finexus.net/api/news/earnings/130175/html",
+  "https://ceoeconomy.com/article/nyse-market-close-2026-12-18",
+  "https://closinglook.substack.com/p/friday-december-18-2026",
+  "https://cryptobriefing.com/bloomberg-intelligence-cuts-neocloud-ai-spending-forecast/",
+  "https://cryptobriefing.com/coreweave-9-5-billion-financing-debt-concerns/",
+  "https://cryptobriefing.com/stifel-hyperscaler-capex-1-1-trillion-2027/",
   "https://finance.yahoo.com/energy/articles/softbank-takes-3-7-billion-163245843.html",
   "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-dropped-another-11-154504142.html",
   "https://finviz.com/news/414001/eaton-reports-record-third-quarter-2026-results-with-strong-organic-growth-accelerating-record-orders-and-backlog-raises-organic-growth-guidance",
+  "https://finviz.com/news/430043/hubbell-incorporated-appoints-greg-gumbs-president-and-chief-operating-officer",
+  "https://fool.com/investing/2026/12/07/why-ge-vernova-stock-got-mashed-on-monday",
   "https://globenewswire.com/news-release/2026/10/27/3388868/0/en/hubbell-reports-third-quarter-2026-results.html",
   "https://greentechlead.com/?p=56470",
+  "https://gvwire.com/2026/12/23/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/",
   "https://hpcwire.com/2026/11/05/anti-data-center-sentiment-rides-blue-wave-threatening-ai-boom",
   "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
   "https://investors.vertiv.com/news/news-details/2026/Vertiv-Completes-Acquisition-of-UtilityInnovation-Group/default.aspx",
+  "https://journalarta.com/en/2026/12/21/eaton-etn-data-center-sales-jumped-54-is-the-valuation-gap-still-compelling/",
+  "https://kalkine.com/news/general-news/coreweave-nasdaq-crwv-stock-slips-1-after-nasdaq-100-removal-and-debt-worries",
+  "https://kiplinger.com/investing/stocks/dow-drops-1-586-points-as-rate-hike-ai-questions-abound-stock-market-today",
   "https://mgrid.org/2026/10/30/hubbells-data-center-sales-rose-more-than-80-in-q3-as-electrical-solutions-reached-845-million-up-51/",
+  "https://news.bgov.com/environment-and-energy/biggest-us-grid-pjm-proposes-canceling-may-2027-power-auction",
+  "https://news.bloomberglaw.com/esg/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
   "https://pulse2.com/constellation-energy-1-8-billion-q3-net-income-raised-2026-guidance-and-5-billion-nuclear-financing-commitment/",
   "https://pulse2.com/coreweave-record-q3-revenue-reaches-3-66-billion-as-backlog-grows-to-132-5-billion/",
   "https://pv-magazine-usa.com/2026/05/11/u-s-transformer-market-faces-severe-supply-constraints-as-lead-times-extend-to-four-years/",
+  "https://spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-",
   "https://stockanalysis.com/news/ai-data-center-suppliers-lose-4-trillion/",
+  "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/",
+  "https://stockanalysis.com/news/coreweave-3b-stock-warrant-offering-jane-street/",
+  "https://stockanalysis.com/news/cpi-inflation-november-2026/",
+  "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+  "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
+  "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
+  "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/",
+  "https://stockanalysis.com/news/pjm-capacity-auction-shortfall-2029-2030/",
+  "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/",
+  "https://stockanalysis.com/news/us-pce-inflation-november-2026/",
   "https://stockanalysis.com/stocks/glw/",
-  "https://stockmarketwatch.com/bonds/reports/december-2026",
-  "https://stocktitan.net/articles/stock-market-today-live-december-4-2026",
+  "https://stockstory.org/us/stocks/nyse/vrt/news/why-up-down/why-vertiv-stock-is-trading-up-today",
+  "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv",
   "https://thewallstreetrepublic.substack.com/p/anthropic-closes-at-9717-s-and-p",
   "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
   "https://walnutinvest.com/stats/ai-capex-statistics",
+  "https://www.boerse-express.com/news/articles/siemens-energy-aktie-jetzt-geht-es-aufwaerts-973516",
+  "https://www.briefs.co/news/bond-yields-barely-moved-after-fed-hike-as-traders-watch-inf/",
+  "https://www.fool.com/investing/2026/12/17/why-ge-vernova-stock-keeps-climbing/",
+  "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board",
+  "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
   "https://www.investing.com/news/stock-market-news/ai-data-centers-need-power-yet-ge-vernova-sank-13-this-week-5045599",
-  "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
   "https://www.manufacturingdive.com/news/caterpillar-posts-highest-sales-quarter-ever-data-centers-q3-2026/873176/",
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836",
   "https://www.mychesco.com/a/news/business/pjm-capacity-auction-hits-price-cap-as-data-center-demand-strains-grid/",
@@ -4660,11 +4750,16 @@
   "https://www.panabee.com/news/comfort-systems-usa-earnings-q3-2026-report",
   "https://www.roic.ai/news/coreweave-shares-extend-slide-as-debt-concerns-mount-11-27-2026",
   "https://www.sec.gov/Archives/edgar/data/0000024741/000002474126000273/glw-20261027xex99xq32026.htm",
+  "https://www.thecerbatgem.com/2026/12/22/comfort-systems-usa-nysefix-shares-down-3-8-time-to-sell.html",
   "https://www.tikr.com/blog/coreweave-soared-24-7-on-a-breakout-quarter-then-nvidia-lost-its-ceo",
+  "https://www.trefis.com/articles/631850/what-triggered-the-move-in-vertiv-stock/2026-12-07",
   "https://www.turbomachinerymag.com/view/ge-vernova-q3-2026-gas-power-backlog-122-gw-trench-acquisition",
-  "https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders"
+  "https://www.turbomachinerymag.com/view/omterra-2-7-billion-12-year-service-contract-egypt-megaproject-plants",
+  "https://www.turbomachinerymag.com/view/siemens-energy-becomes-omterra-sgt-gas-turbines-renamed-ogt",
+  "https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders",
+  "https://www.washingtontimes.com/news/2026/dec/24/average-us-30-year-mortgage-rate-inching-721-week-remaining-hurdle/"
  ],
- "metrics_at": "2026-12-26T14:07+00:00",
+ "metrics_at": "2026-12-27T05:39+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
@@ -4685,6 +4780,9 @@
   "잔고": "수주 잔고(백로그). 받은 주문 중 아직 매출이 안 된 금액",
   "수주/매출 비율": "북투빌(book-to-bill). 새 수주 ÷ 매출. 1 초과면 일감이 쌓이는 중",
   "북투빌": "book-to-bill, 새 수주 ÷ 매출. 1 초과면 일감 증가",
+  "골재": "쇄석·모래·자갈. 콘크리트·아스팔트·도로 기초에 쓰는 건설 재료 — 무게 대비 값이 싸서 운송 반경이 짧음",
+  "ISM 제조업": "미국 공급관리협회 제조업 지수. 50 초과면 확장, 미만이면 위축",
+  "기대지수": "콘퍼런스보드 소비자 기대지수(6개월 뒤 전망). 80 아래는 경기 침체 신호로 봄",
   "이연 매출": "돈은 먼저 받았지만 서비스 제공 전이라 아직 매출이 아닌 금액",
   "가이던스": "회사가 직접 제시한 향후 실적 전망",
   "컨센서스": "애널리스트 예상치 평균",

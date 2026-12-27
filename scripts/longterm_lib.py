@@ -27,19 +27,29 @@ MS = {
     "mkt1218": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18",
     "fed1218": "https://closinglook.substack.com/p/friday-december-18-2026",
     "nscale": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
+    "pce1223": "https://stockanalysis.com/news/us-pce-inflation-november-2026/",
+    "gdp1223": "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/",
+    "conf1222": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/",
+    "ust1224": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv",
+    "mkt1224": "https://spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-",
+    "vix1225": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/",
+    "fed1223": "https://gvwire.com/2026/12/23/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/",
+    "mort1224": "https://www.washingtontimes.com/news/2026/dec/24/average-us-30-year-mortgage-rate-inching-721-week-remaining-hurdle/",
 }
-# 12/20 갱신: 12/18 마감(S&P 반등·VIX 17·10년물 4.98%)·1월 인상 확률 반영
+# 12/27 갱신: 11월 PCE(12/23)·12/24 마감(S&P 7,431·VIX 14.8·10년물 5.02%)·1월 인상 확률 약 85% 반영
 MACRO_BASE = {
     "rates": [
-        ("12/9 연준 0.25%p 인상 → 기준금리 4.00~4.25%(만장일치 12:0, 9월 이후 두 번째 인상). 점도표 2027년 말 중간값 4.6% — 내년에 두 번 더 인상을 시사(18명 중 17명이 더 높게 봄). 다음 회의 2027-01-27", F, MS["fed1209"]),
-        ("11월 CPI(12/10): 전년비 3.7%, 전월비 −0.1%(휘발유 −8.6%). 근원 CPI 전년비 2.9%(9월 2.6%), 전월비 +0.2% — 헤드라인은 유가 덕에 꺾였지만 근원은 다시 올라감. 10월 근원 PCE 3.3%(11/25)", F, MS["cpi1210"]),
-        ("11월 고용 −6천 명, 실업률 4.0% — 고용은 식는데 물가 때문에 인상하는 조합(경기 둔화 + 긴축)", F, MS["jobs1204"]),
-        ("10년 국채 4.98%·2년 4.81%·30년 5.37%(12/18) — 10년물이 다시 5% 문턱, 장단기 차이 0.17%p로 평평. 30년 모기지 7.21%(12/3)", F, MS["mkt1218"]),
-        ("선물 시장이 보는 2027-01-27 추가 인상 확률 약 84%(12/18). 12/18 일본은행도 1.5%로 인상 — 긴축이 미국만의 일이 아님", F, MS["fed1218"]),
+        ("12/9 연준 0.25%p 인상 → 기준금리 4.00~4.25%(만장일치 12:0, 9월 이후 두 번째 인상). 점도표 2027년 말 중간값 4.6% — 내년에 두 번 더 인상을 시사. 다음 회의 2027-01-27", F, MS["fed1209"]),
+        ("11월 PCE(12/23): 전년비 3.8%(10월 3.9%로 상향 수정), 근원 PCE 3.4%(10월 3.3%) — 2023년 11월 이후 최고, 예상과 같음. 11월 CPI 3.7%·근원 2.9%(12/10)", F, MS["pce1223"]),
+        ("3분기 GDP 확정치 연율 4.3%(12/23). 신규 실업수당 청구 18.1만 건(4주 평균 18.45만, 1969년 이후 최저) vs 11월 고용 −6천 명·실업률 4.0%(12/4) — 성장·물가는 뜨겁고 고용 지표는 엇갈림", F, MS["gdp1223"]),
+        ("12월 소비자신뢰지수 92.2(11월 102.4), 기대지수 73.8로 경기 침체 신호선 80 아래(12/22). 11월 핵심 자본재 주문 −1.5% — 기업 설비 투자 둔화 신호", F, MS["conf1222"]),
+        ("10년 국채 5.02%·2년 4.86%·30년 5.44%(12/24) — 10년물이 5%를 넘김(주간 +6bp). 30년 모기지 7.21%(12/24)", F, MS["ust1224"]),
+        ("선물 시장이 보는 2027-01-27 추가 인상 확률 약 85%(12/23 PCE 직후)", F, MS["fed1223"]),
     ],
     "liquidity": [
-        ("12/18 S&P500 7,301(주간 +3.3%, 3일 연속 +1% 이상)·VIX 17.4 — 12/15 저점(6,893) 뒤 빠른 반등. 고점(10/6 7,819) 대비로는 아직 −6.6%. 금리 조건은 그대로라 반등이 곧 환경 개선은 아님(해석은 추정)", F, MS["mkt1218"]),
-        ("12/10 S&P500 −2.9%(7,047)·다우 −3.1%: 인상 속도 + AI 설비 투자 의문(엔스케일이 자금 조달 지연으로 웨스트버지니아 데이터센터 공사 중단 — 이 센터의 고객은 앤트로픽. 작성자 Claude는 앤트로픽이 만든 AI라 이해관계 있음, 사실만 기록)", F, MS["mkt1210"]),
+        ("12/24 S&P500 7,431(주간 +1.8%)·나스닥 25,187·VIX 14.8 — VIX는 11/20(35.9) 이후 5주 만에 −59%, 1990년 이후 가장 큰 5주 하락. S&P는 10/6 고점(7,819) 대비 −5%. 금리는 오히려 올라 '심리 회복 ≠ 금리 환경 개선'(해석은 추정)", F, MS["mkt1224"]),
+        ("12/10 S&P500 −2.9%: 인상 + AI 설비 투자 의문(엔스케일이 자금 조달 지연으로 웨스트버지니아 데이터센터 공사 중단, 2027년 1분기 조달 예상 — 이 센터의 고객은 앤트로픽. 작성자 Claude는 앤트로픽이 만든 AI라 이해관계 있음, 사실만 기록)", F, MS["nscale"]),
+        ("미·중 무역 휴전 6개월 연장(12/24)", F, MS["mkt1224"]),
         ("대형 공모가 자금을 흡수: 앤트로픽 약 $813억(11/19, 위와 같은 이해관계), 스페이스X 상장 등", F, MS["wsr1119"]),
         ("금리 인상기 — 이익이 먼 성장주일수록 더 크게 할인되는 국면", E, ""),
     ],
