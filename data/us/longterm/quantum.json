@@ -4775,17 +4775,17 @@
     "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261110/20261109570000.pdf"
    ],
    "m": {
-    "px": 2285.0,
+    "px": 2287.0,
     "cur": "JPY",
     "day": "2026-12-29",
-    "mcap": 658536202240,
-    "adv": 3959174398,
-    "ps": 2.7060165,
+    "mcap": 659112591360,
+    "adv": 3965668958,
+    "ps": 2.708385,
     "rev": 243360006144,
     "rev_g": 0.243,
-    "ma50": 2125.7,
-    "ma200": 2266.11,
-    "rsi": 58.4,
+    "ma50": 2125.74,
+    "ma200": 2266.12,
+    "rsi": 58.5,
     "hi52": 2947.7,
     "lo52": 1614.76,
     "mom121": 0.24643245623686227,
@@ -5016,7 +5016,7 @@
      ],
      [
       "2027-01-03",
-      2285.0
+      2287.0
      ]
     ],
     "formulas": [
@@ -6321,7 +6321,7 @@
   "https://www.webull.com/news/16095269452366848",
   "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-ushers-in-the-next-frontier-of-quantum-innovation/"
  ],
- "metrics_at": "2026-12-29T04:04+00:00",
+ "metrics_at": "2026-12-29T04:39+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
