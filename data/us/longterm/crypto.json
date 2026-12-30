@@ -617,7 +617,7 @@
      "ev": 827858616320,
      "emp": 34800,
      "insider": 0.00122,
-     "inst": 0.89839995,
+     "inst": 0.89829004,
      "next_rev": 12199904220,
      "next_eps": 3.62717,
      "earn": "2027-01-26"
@@ -1093,7 +1093,7 @@
      "ev": 62698405888,
      "emp": 2900,
      "insider": 0.0074199997,
-     "inst": 0.8113,
+     "inst": 0.8116,
      "next_rev": 1492165160,
      "next_eps": 0.54829,
      "earn": "2027-02-10"
@@ -1570,7 +1570,7 @@
      "ev": 23587995648,
      "emp": 4951,
      "insider": 0.01334,
-     "inst": 0.66580003,
+     "inst": 0.66598,
      "next_rev": 1277930060,
      "next_eps": -0.09809,
      "earn": "2027-02-11"
@@ -2047,7 +2047,7 @@
      "ev": 40370184192,
      "emp": 1513,
      "insider": 0.00208,
-     "inst": 0.62634,
+     "inst": 0.62604,
      "next_rev": 128283610,
      "next_eps": -0.94,
      "earn": "2027-02-04"
@@ -2130,7 +2130,7 @@
   "https://www.tikr.com/blog/visa-cfo-trust-is-the-unlock-for-agentic-commerce-the-stock-is-already-up-23-this-year",
   "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
  ],
- "metrics_at": "2026-12-30T03:30+00:00",
+ "metrics_at": "2026-12-30T08:39+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
