@@ -260,20 +260,20 @@
     "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans"
    ],
    "m": {
-    "px": 162.84,
+    "px": 162.11,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 664260575232,
-    "adv": 2087822094,
-    "ps": 1.7109888,
-    "rev": 388231987200,
-    "rev_g": 0.326,
-    "ma50": 165.02,
-    "ma200": 156.19,
-    "rsi": 56.7,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 1984688530,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 164.72,
+    "ma200": 156.23,
+    "rsi": 55.1,
     "hi52": 186.08,
     "lo52": 115.43,
-    "mom121": 0.3804435424615791,
+    "mom121": 0.3754220683992844,
     "wk": [
      [
       "2025-12-21",
@@ -493,7 +493,7 @@
      ],
      [
       "2027-01-03",
-      162.84
+      162.11
      ]
     ],
     "formulas": [
@@ -626,17 +626,17 @@
      "runway_q": null
     },
     "street": {
-     "target": 183.3913,
-     "n": 23,
-     "rec": "buy",
-     "short": 0.0125,
-     "ev": 693088550912,
-     "emp": 57900,
-     "insider": 0.00122,
-     "inst": 0.67726,
-     "next_rev": 122268186720,
-     "next_eps": 3.93242,
-     "earn": "2027-01-29"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 0.5,
@@ -737,20 +737,20 @@
     "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120326-chevron-raises-2027-capex-by-500m-sees-us-oil-output-at-over-2m-boed"
    ],
    "m": {
-    "px": 215.13,
+    "px": 213.62,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 419773218816,
-    "adv": 1575616753,
-    "ps": 1.8477641,
-    "rev": 227179003904,
-    "rev_g": 0.348,
-    "ma50": 213.22,
-    "ma200": 196.58,
-    "rsi": 60.2,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 1486318698,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 213.04,
+    "ma200": 196.69,
+    "rsi": 57.7,
     "hi52": 233.58,
-    "lo52": 145.68,
-    "mom121": 0.4677778021415473,
+    "lo52": 146.95,
+    "mom121": 0.4551909280065276,
     "wk": [
      [
       "2025-12-21",
@@ -970,7 +970,7 @@
      ],
      [
       "2027-01-03",
-      215.13
+      213.62
      ]
     ],
     "formulas": [
@@ -995,7 +995,7 @@
      {
       "k": "mom",
       "ok": true,
-      "t": "12-1 모멘텀 +47%",
+      "t": "12-1 모멘텀 +46%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -1103,17 +1103,17 @@
      "runway_q": null
     },
     "street": {
-     "target": 241.52,
-     "n": 25,
-     "rec": "buy",
-     "short": 0.013300001,
-     "ev": 446153195520,
-     "emp": 43039,
-     "insider": 0.04834,
-     "inst": 0.72282,
-     "next_rev": 65510724500,
-     "next_eps": 5.50158,
-     "earn": "2027-01-29"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 0.5,
@@ -1213,20 +1213,20 @@
     "https://grafa.com/en/news/united-states/conocophillips-q3-2026-earnings-4-billion-profit"
    ],
    "m": {
-    "px": 139.56,
+    "px": 139.17,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 165006688256,
-    "adv": 882215045,
-    "ps": 2.3925803,
-    "rev": 68965998592,
-    "rev_g": 0.293,
-    "ma50": 137.86,
-    "ma200": 125.45,
-    "rsi": 60.1,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 839690408,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 137.75,
+    "ma200": 125.55,
+    "rsi": 59.2,
     "hi52": 153.02,
-    "lo52": 90.04,
-    "mom121": 0.5374201618699839,
+    "lo52": 90.99,
+    "mom121": 0.5379873560481592,
     "wk": [
      [
       "2025-12-21",
@@ -1446,7 +1446,7 @@
      ],
      [
       "2027-01-03",
-      139.56
+      139.17
      ]
     ],
     "formulas": [
@@ -1579,17 +1579,17 @@
      "runway_q": null
     },
     "street": {
-     "target": 154.31033,
-     "n": 29,
-     "rec": "buy",
-     "short": 0.0166,
-     "ev": 178339676160,
-     "emp": 9600,
-     "insider": 0.00096000003,
-     "inst": 0.87898004,
-     "next_rev": 19985300380,
-     "next_eps": 3.54209,
-     "earn": "2027-02-04"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 0.6000000000000001,
@@ -1689,20 +1689,20 @@
     "https://www.sec.gov/Archives/edgar/data/0000003570/000000357026000040/cei20263rdqtrerex991.htm"
    ],
    "m": {
-    "px": 318.12,
+    "px": 318.61,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 64961351680,
-    "adv": 1556400599,
-    "ps": 2.865268,
-    "rev": 22671998976,
-    "rev_g": 0.399,
-    "ma50": 305.26,
-    "ma200": 272.23,
-    "rsi": 56.9,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 1524637052,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 305.91,
+    "ma200": 272.58,
+    "rsi": 57.2,
     "hi52": 329.58,
-    "lo52": 190.8,
-    "mom121": 0.6265009522520142,
+    "lo52": 191.64,
+    "mom121": 0.6307919106661573,
     "wk": [
      [
       "2025-12-21",
@@ -1922,7 +1922,7 @@
      ],
      [
       "2027-01-03",
-      318.12
+      318.61
      ]
     ],
     "formulas": [
@@ -2055,17 +2055,17 @@
      "runway_q": null
     },
     "street": {
-     "target": 343.9,
-     "n": 20,
-     "rec": "buy",
-     "short": 0.023,
-     "ev": 96385351680,
-     "emp": 1717,
-     "insider": 0.0062599997,
-     "inst": 0.94589996,
-     "next_rev": 6715379470,
-     "next_eps": 8.47983,
-     "earn": "2027-02-25"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 0.6000000000000001,
@@ -2137,7 +2137,7 @@
   "https://www.sec.gov/Archives/edgar/data/0000003570/000000357026000040/cei20263rdqtrerex991.htm",
   "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120326-chevron-raises-2027-capex-by-500m-sees-us-oil-output-at-over-2m-boed"
  ],
- "metrics_at": "2026-12-30T11:15+00:00",
+ "metrics_at": "2026-12-30T15:04+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

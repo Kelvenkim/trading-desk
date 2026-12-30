@@ -251,20 +251,20 @@
     "https://kalkine.com/news/general-news/bank-executives-at-the-goldman-sachs-conference-become-market-movers-what-they-said"
    ],
    "m": {
-    "px": 311.19,
+    "px": 310.36,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 826399129600,
-    "adv": 2539240246,
-    "ps": 4.332754,
-    "rev": 190732992512,
-    "rev_g": 0.102,
-    "ma50": 323.42,
-    "ma200": 324.61,
-    "rsi": 48.3,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 2451133713,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 322.95,
+    "ma200": 324.75,
+    "rsi": 47.3,
     "hi52": 363.37,
     "lo52": 278.75,
-    "mom121": 0.0038733930820951112,
+    "mom121": 0.014726204319467584,
     "wk": [
      [
       "2025-12-21",
@@ -484,7 +484,7 @@
      ],
      [
       "2027-01-03",
-      311.19
+      310.36
      ]
     ],
     "formulas": [
@@ -509,7 +509,7 @@
      {
       "k": "mom",
       "ok": true,
-      "t": "12-1 모멘텀 +0%",
+      "t": "12-1 모멘텀 +1%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -617,17 +617,17 @@
      "runway_q": null
     },
     "street": {
-     "target": 369.95834,
-     "n": 24,
-     "rec": "buy",
-     "short": 0.01,
-     "ev": 591180136448,
-     "emp": 322964,
-     "insider": 0.00421,
-     "inst": 0.75593,
-     "next_rev": 50963147590,
-     "next_eps": 5.81466,
-     "earn": "2027-01-14"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 0.6000000000000001,
@@ -728,20 +728,20 @@
     "https://kalkine.com/news/general-news/bank-executives-at-the-goldman-sachs-conference-become-market-movers-what-they-said"
    ],
    "m": {
-    "px": 47.19,
+    "px": 46.94,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 325620858880,
-    "adv": 2021590529,
-    "ps": 2.8345668,
-    "rev": 114874998784,
-    "rev_g": 0.034,
-    "ma50": 48.32,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 1923714894,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 48.25,
     "ma200": 53.59,
-    "rsi": 49.9,
+    "rsi": 47.8,
     "hi52": 64.05,
     "lo52": 44.21,
-    "mom121": -0.1123930057280591,
+    "mom121": -0.10713662294739867,
     "wk": [
      [
       "2025-12-21",
@@ -961,7 +961,7 @@
      ],
      [
       "2027-01-03",
-      47.19
+      46.94
      ]
     ],
     "formulas": [
@@ -1113,17 +1113,17 @@
      "runway_q": null
     },
     "street": {
-     "target": 61.19565,
-     "n": 23,
-     "rec": "buy",
-     "short": 0.0,
-     "ev": 289144864768,
-     "emp": 210000,
-     "insider": 0.067329995,
-     "inst": 0.71869004,
-     "next_rev": 30088961020,
-     "next_eps": 1.10534,
-     "earn": "2027-01-15"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 0.7,
@@ -1224,20 +1224,20 @@
     "https://beinsure.com/news/us-banks-report-mixed-q3-2026-earnings-as-trading-results-diverge/"
    ],
    "m": {
-    "px": 813.62,
+    "px": 809.76,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 234676158464,
-    "adv": 1610110789,
-    "ps": 3.3036227,
-    "rev": 71036002304,
-    "rev_g": 0.233,
-    "ma50": 849.11,
-    "ma200": 936.32,
-    "rsi": 46.8,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 1505970855,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 847.89,
+    "ma200": 936.46,
+    "rsi": 45.5,
     "hi52": 1139.7,
     "lo52": 770.42,
-    "mom121": -0.09070273884692392,
+    "mom121": -0.055473675420067425,
     "wk": [
      [
       "2025-12-21",
@@ -1457,14 +1457,14 @@
      ],
      [
       "2027-01-03",
-      813.62
+      809.76
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-13%)",
+      "t": "200일선 아래 (-14%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -1482,12 +1482,31 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -9%",
+      "t": "12-1 모멘텀 -6%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
     "fin": {
      "q": [
+      {
+       "q": "2025-06-30",
+       "rev": null,
+       "gp": null,
+       "op": null,
+       "ni": 3723000000.0,
+       "rnd": null,
+       "ocf": 5672000000.0,
+       "capex": -476000000.0,
+       "fcf": 5196000000.0,
+       "sbc": 533000000.0,
+       "cash": null,
+       "debt": 372977000000.0,
+       "sh": null,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
       {
        "q": "2025-09-30",
        "rev": 15184000000.0,
@@ -1550,14 +1569,14 @@
        "rev": 20338000000.0,
        "gp": null,
        "op": null,
-       "ni": 6628000000.0,
+       "ni": null,
        "rnd": null,
-       "ocf": 6105000000.0,
-       "capex": -502000000.0,
-       "fcf": 5603000000.0,
-       "sbc": 439000000.0,
+       "ocf": null,
+       "capex": null,
+       "fcf": null,
+       "sbc": null,
        "cash": null,
-       "debt": 475019000000.0,
+       "debt": null,
        "sh": 291442353.0,
        "gm": null,
        "om": null,
@@ -1585,22 +1604,22 @@
       }
      ],
      "ttm_rev": 69698000000.0,
-     "ttm_fcf": -39981000000.0,
-     "burn_q": 9995250000.0,
+     "ttm_fcf": null,
+     "burn_q": 15194666666.666666,
      "runway_q": null
     },
     "street": {
-     "target": 1010.5238,
-     "n": 21,
-     "rec": "buy",
-     "short": 0.0201,
-     "ev": 46053179392,
-     "emp": 47500,
-     "insider": 0.0063099996,
-     "inst": 0.75097,
-     "next_rev": 17418614400,
-     "next_eps": 15.26305,
-     "earn": "2027-01-19"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 0.7,
@@ -1700,20 +1719,20 @@
     "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis"
    ],
    "m": {
-    "px": 166.79,
+    "px": 166.24,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 260700078080,
-    "adv": 1011562445,
-    "ps": 3.2671638,
-    "rev": 79794003968,
-    "rev_g": 0.108,
-    "ma50": 175.93,
-    "ma200": 192.7,
-    "rsi": 44.2,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 958028562,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 175.71,
+    "ma200": 192.76,
+    "rsi": 43.3,
     "hi52": 225.92,
     "lo52": 151.78,
-    "mom121": -0.039126691598298624,
+    "mom121": -0.021716352765549507,
     "wk": [
      [
       "2025-12-21",
@@ -1933,14 +1952,14 @@
      ],
      [
       "2027-01-03",
-      166.79
+      166.24
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-13%)",
+      "t": "200일선 아래 (-14%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -1958,7 +1977,7 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -4%",
+      "t": "12-1 모멘텀 -2%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -2066,17 +2085,17 @@
      "runway_q": null
     },
     "street": {
-     "target": 208.90909,
-     "n": 22,
-     "rec": "buy",
-     "short": 0.0001,
-     "ev": 83735085056,
-     "emp": 84000,
-     "insider": 0.24236,
-     "inst": 0.62958,
-     "next_rev": 20027404600,
-     "next_eps": 2.79742,
-     "earn": "2027-01-14"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 0.6000000000000001,
@@ -2176,20 +2195,20 @@
     "https://vestedfinance.com/blog/us-stocks/wells-fargo-q3-earnings-2026/"
    ],
    "m": {
-    "px": 79.33,
+    "px": 79.07,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 238136803328,
-    "adv": 1055880409,
-    "ps": 2.8652518,
-    "rev": 83112001536,
-    "rev_g": 0.004,
-    "ma50": 81.19,
-    "ma200": 81.78,
-    "rsi": 50.4,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 1003081033,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 81.15,
+    "ma200": 81.8,
+    "rsi": 49.2,
     "hi52": 94.27,
     "lo52": 72.57,
-    "mom121": -0.11683198251844551,
+    "mom121": -0.11954545619610824,
     "wk": [
      [
       "2025-12-21",
@@ -2409,7 +2428,7 @@
      ],
      [
       "2027-01-03",
-      79.33
+      79.07
      ]
     ],
     "formulas": [
@@ -2542,17 +2561,17 @@
      "runway_q": null
     },
     "street": {
-     "target": 96.96154,
-     "n": 26,
-     "rec": "buy",
-     "short": 0.0,
-     "ev": 259413786624,
-     "emp": 194369,
-     "insider": 0.00177,
-     "inst": 0.79052,
-     "next_rev": 22342714290,
-     "next_eps": 1.82233,
-     "earn": "2027-01-14"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 0.7,
@@ -2617,7 +2636,7 @@
   "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis",
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
  ],
- "metrics_at": "2026-12-30T11:14+00:00",
+ "metrics_at": "2026-12-30T15:03+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

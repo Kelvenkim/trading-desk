@@ -274,20 +274,20 @@
     "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11"
    ],
    "m": {
-    "px": 278.82,
+    "px": 274.43,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 98035490816,
-    "adv": 965069998,
-    "ps": 2.86235,
-    "rev": 34250000384,
-    "rev_g": 0.454,
-    "ma50": 257.88,
-    "ma200": 271.54,
-    "rsi": 60.2,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 924183281,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 258.12,
+    "ma200": 271.39,
+    "rsi": 57.2,
     "hi52": 364.08,
     "lo52": 225.93,
-    "mom121": -0.33551134352985845,
+    "mom121": -0.32706953275713724,
     "wk": [
      [
       "2025-12-21",
@@ -507,14 +507,14 @@
      ],
      [
       "2027-01-03",
-      278.82
+      274.43
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": true,
-      "t": "200일선 위 (+3%)",
+      "t": "200일선 위 (+1%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -532,7 +532,7 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -34%",
+      "t": "12-1 모멘텀 -33%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -640,17 +640,17 @@
      "runway_q": null
     },
     "street": {
-     "target": 334.45166,
-     "n": 24,
-     "rec": "buy",
-     "short": 0.0373,
-     "ev": 121146482688,
-     "emp": 15291,
-     "insider": 0.00347,
-     "inst": 0.85122,
-     "next_rev": 8860769540,
-     "next_eps": 2.39003,
-     "earn": "2027-02-24"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 1.0,
@@ -751,20 +751,20 @@
     "https://fnarena.com/2026/12/08/uranium-week-2026-disappoints-macro-shines/"
    ],
    "m": {
-    "px": 66.29,
+    "px": 66.11,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 28871483392,
-    "adv": 168845302,
-    "ps": 8.298476,
-    "rev": 3479130880,
-    "rev_g": 0.007,
-    "ma50": 69.37,
-    "ma200": 93.64,
-    "rsi": 47.5,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 159138693,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 69.08,
+    "ma200": 93.42,
+    "rsi": 47.0,
     "hi52": 133.74,
     "lo52": 57.85,
-    "mom121": -0.31096504620753174,
+    "mom121": -0.29111544212024854,
     "wk": [
      [
       "2025-12-21",
@@ -984,7 +984,7 @@
      ],
      [
       "2027-01-03",
-      66.29
+      66.11
      ]
     ],
     "formulas": [
@@ -1009,12 +1009,31 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -31%",
+      "t": "12-1 모멘텀 -29%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
     "fin": {
      "q": [
+      {
+       "q": "2025-06-30",
+       "rev": null,
+       "gp": 257090000.0,
+       "op": 156260000.0,
+       "ni": 320888000.0,
+       "rnd": -708000.0,
+       "ocf": 465200000.0,
+       "capex": -74923000.0,
+       "fcf": 390277000.0,
+       "sbc": 2383000.0,
+       "cash": 716292000.0,
+       "debt": 995965000.0,
+       "sh": 435387448.0,
+       "gm": null,
+       "om": null,
+       "yoy": null,
+       "sh_yoy": null
+      },
       {
        "q": "2025-09-30",
        "rev": 614555000.0,
@@ -1075,19 +1094,19 @@
       {
        "q": "2026-06-30",
        "rev": 813772000.0,
-       "gp": 190136000.0,
-       "op": 74139000.0,
-       "ni": 25219000.0,
-       "rnd": 9707000.0,
-       "ocf": 131033000.0,
-       "capex": -106494000.0,
-       "fcf": 24539000.0,
-       "sbc": 2942000.0,
-       "cash": 1112718000.0,
-       "debt": 996750000.0,
-       "sh": 435532978.0,
-       "gm": 0.2336477539163304,
-       "om": 0.09110537103758792,
+       "gp": null,
+       "op": null,
+       "ni": null,
+       "rnd": null,
+       "ocf": null,
+       "capex": null,
+       "fcf": null,
+       "sbc": null,
+       "cash": null,
+       "debt": null,
+       "sh": null,
+       "gm": null,
+       "om": null,
        "yoy": null,
        "sh_yoy": null
       },
@@ -1112,22 +1131,22 @@
       }
      ],
      "ttm_rev": 3479131000.0,
-     "ttm_fcf": 358730000.0,
+     "ttm_fcf": null,
      "burn_q": null,
      "runway_q": null
     },
     "street": {
-     "target": 114.3748,
-     "n": 8,
-     "rec": "buy",
+     "target": null,
+     "n": null,
+     "rec": null,
      "short": null,
-     "ev": 29020735488,
+     "ev": null,
      "emp": null,
-     "insider": 0.0014200001,
-     "inst": 0.69086,
-     "next_rev": 1112989680,
-     "next_eps": 0.4,
-     "earn": "2027-02-12"
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 1.0,
@@ -1227,20 +1246,20 @@
     "https://finviz.com/news/413784/bwxt-beats-on-margins-and-sets-a-firmer-2027-outlook-but-slowing-revenue-and-a-delayed-new-build-order-keep-the-stock-near-its-lows"
    ],
    "m": {
-    "px": 139.17,
+    "px": 139.2,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 12751478784,
-    "adv": 153750252,
-    "ps": 3.5414321,
-    "rev": 3600655872,
-    "rev_g": 0.1,
-    "ma50": 127.53,
-    "ma200": 168.82,
-    "rsi": 61.3,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 146587156,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 127.6,
+    "ma200": 168.5,
+    "rsi": 61.4,
     "hi52": 237.18,
     "lo52": 108.54,
-    "mom121": -0.3328401957343343,
+    "mom121": -0.3123714928690686,
     "wk": [
      [
       "2025-12-21",
@@ -1460,14 +1479,14 @@
      ],
      [
       "2027-01-03",
-      139.17
+      139.2
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-18%)",
+      "t": "200일선 아래 (-17%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -1485,7 +1504,7 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -33%",
+      "t": "12-1 모멘텀 -31%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -1593,17 +1612,17 @@
      "runway_q": null
     },
     "street": {
-     "target": 194.50932,
-     "n": 15,
-     "rec": "buy",
-     "short": 0.055,
-     "ev": 14204775424,
-     "emp": 10400,
-     "insider": 0.0035899999,
-     "inst": 0.92630994,
-     "next_rev": 1079419810,
-     "next_eps": 1.30447,
-     "earn": "2027-02-22"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 0.8999999999999999,
@@ -1705,20 +1724,20 @@
     "https://www.credenceresearch.com/news/centrus-energy-acquires-westerman-centrifuge-supplier"
    ],
    "m": {
-    "px": 78.14,
+    "px": 77.04,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 1611125632,
-    "adv": 68471335,
-    "ps": 3.5448308,
-    "rev": 454500000,
-    "rev_g": -0.259,
-    "ma50": 90.89,
-    "ma200": 154.48,
-    "rsi": 43.9,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 65417011,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 90.23,
+    "ma200": 153.8,
+    "rsi": 42.7,
     "hi52": 337.76,
     "lo52": 69.2,
-    "mom121": -0.6640582018090335,
+    "mom121": -0.645602632465528,
     "wk": [
      [
       "2025-12-21",
@@ -1938,14 +1957,14 @@
      ],
      [
       "2027-01-03",
-      78.14
+      77.04
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-49%)",
+      "t": "200일선 아래 (-50%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -1963,7 +1982,7 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -66%",
+      "t": "12-1 모멘텀 -65%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -2071,17 +2090,17 @@
      "runway_q": 30.26869712351946
     },
     "street": {
-     "target": 152.7381,
-     "n": 21,
-     "rec": "buy",
-     "short": 0.32759997,
-     "ev": 553825664,
-     "emp": 467,
-     "insider": 0.010670001,
-     "inst": 0.93974,
-     "next_rev": 216633870,
-     "next_eps": 1.77058,
-     "earn": "2027-02-10"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 2.0,
@@ -2182,20 +2201,20 @@
     "https://stocktwits.com/news-articles/markets/equity/oklo-signs-multi-million-dollar-deals-with-zeno-power-a-look-at-the-key-highlights/cN5WkKjR9ML"
    ],
    "m": {
-    "px": 20.23,
+    "px": 20.14,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 3950708480,
-    "adv": 177151411,
-    "ps": 1286.4567,
-    "rev": 3071000,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 168818231,
+    "ps": null,
+    "rev": null,
     "rev_g": null,
-    "ma50": 22.39,
-    "ma200": 43.72,
-    "rsi": 46.0,
+    "ma50": 22.25,
+    "ma200": 43.53,
+    "rsi": 45.6,
     "hi52": 105.31,
     "lo52": 18.13,
-    "mom121": -0.7289391461544855,
+    "mom121": -0.7079227903999579,
     "wk": [
      [
       "2025-12-21",
@@ -2415,7 +2434,7 @@
      ],
      [
       "2027-01-03",
-      20.23
+      20.14
      ]
     ],
     "formulas": [
@@ -2440,7 +2459,7 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -73%",
+      "t": "12-1 모멘텀 -71%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -2548,17 +2567,17 @@
      "runway_q": 22.112194798594693
     },
     "street": {
-     "target": 46.78261,
-     "n": 23,
-     "rec": "buy",
-     "short": 0.21100001,
-     "ev": 1453288448,
-     "emp": 215,
-     "insider": 0.14581999,
-     "inst": 0.49482,
-     "next_rev": 1349200,
-     "next_eps": -0.28713,
-     "earn": "2027-03-16"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 3.0,
@@ -2658,20 +2677,20 @@
     "https://pulse2.com/vistra-q3-net-income-rises-to-1-14-billion-and-2027-guidance-is-initiated/"
    ],
    "m": {
-    "px": 146.81,
+    "px": 146.51,
     "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": 49826533376,
-    "adv": 601837944,
-    "ps": 2.4201736,
-    "rev": 20587999232,
-    "rev_g": 0.277,
-    "ma50": 134.16,
-    "ma200": 146.89,
-    "rsi": 62.1,
+    "day": "2026-12-30",
+    "mcap": null,
+    "adv": 570426328,
+    "ps": null,
+    "rev": null,
+    "rev_g": null,
+    "ma50": 134.1,
+    "ma200": 146.82,
+    "rsi": 61.6,
     "hi52": 179.11,
     "lo52": 112.71,
-    "mom121": -0.2380112043541346,
+    "mom121": -0.21262150600436724,
     "wk": [
      [
       "2025-12-21",
@@ -2891,7 +2910,7 @@
      ],
      [
       "2027-01-03",
-      146.81
+      146.51
      ]
     ],
     "formulas": [
@@ -2916,7 +2935,7 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -24%",
+      "t": "12-1 모멘텀 -21%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -3024,17 +3043,17 @@
      "runway_q": null
     },
     "street": {
-     "target": 198.92174,
-     "n": 23,
-     "rec": "strong_buy",
-     "short": 0.031,
-     "ev": 71483531264,
-     "emp": 6390,
-     "insider": 0.00765,
-     "inst": 0.88381,
-     "next_rev": 5327648540,
-     "next_eps": 2.07201,
-     "earn": "2027-02-25"
+     "target": null,
+     "n": null,
+     "rec": null,
+     "short": null,
+     "ev": null,
+     "emp": null,
+     "insider": null,
+     "inst": null,
+     "next_rev": null,
+     "next_eps": null,
+     "earn": null
     },
     "ev": {
      "G": 0.8999999999999999,
@@ -3123,7 +3142,7 @@
   "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11",
   "https://zacks.com/stock/news/3025819/centrus-energy-q3-earnings-call-highlights-enrichment-expansion-progress"
  ],
- "metrics_at": "2026-12-30T11:16+00:00",
+ "metrics_at": "2026-12-30T15:04+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
