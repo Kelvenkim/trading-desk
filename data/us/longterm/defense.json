@@ -386,20 +386,20 @@
     "https://news.lockheedmartin.com/news-releases?l=25&sf22576317=1"
    ],
    "m": {
-    "px": 634.06,
+    "px": 627.32,
     "cur": "USD",
-    "day": "2026-12-30",
-    "mcap": null,
-    "adv": 547755581,
-    "ps": null,
-    "rev": null,
-    "rev_g": null,
-    "ma50": 602.12,
-    "ma200": 556.46,
-    "rsi": 63.5,
+    "day": "2026-12-29",
+    "mcap": 146528550912,
+    "adv": 587540325,
+    "ps": 1.8520722,
+    "rev": 79116001280,
+    "rev_g": 0.113,
+    "ma50": 600.34,
+    "ma200": 556.45,
+    "rsi": 61.0,
     "hi52": 664.23,
     "lo52": 472.27,
-    "mom121": 0.2717259909927303,
+    "mom121": 0.27704766707728523,
     "wk": [
      [
       "2025-12-21",
@@ -619,14 +619,14 @@
      ],
      [
       "2027-01-03",
-      634.06
+      627.32
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": true,
-      "t": "200일선 위 (+14%)",
+      "t": "200일선 위 (+13%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -637,14 +637,14 @@
      },
      {
       "k": "calm",
-      "ok": false,
-      "t": "덜 오른 자리(50일선 0~5% 위·RSI≤65·MACD↑) 아님",
+      "ok": true,
+      "t": "덜 오른 자리(50일선 0~5% 위·RSI≤65·MACD↑) 맞음",
       "why": "같은 5만 건: 세 조건을 모두 갖춘 자리 +0.19R vs 나머지 +0.14R, 앞·뒤 기간 모두 같음"
      },
      {
       "k": "mom",
       "ok": true,
-      "t": "12-1 모멘텀 +27%",
+      "t": "12-1 모멘텀 +28%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -752,17 +752,17 @@
      "runway_q": null
     },
     "street": {
-     "target": null,
-     "n": null,
-     "rec": null,
-     "short": null,
-     "ev": null,
-     "emp": null,
-     "insider": null,
-     "inst": null,
-     "next_rev": null,
-     "next_eps": null,
-     "earn": null
+     "target": 665.25,
+     "n": 24,
+     "rec": "buy",
+     "short": 0.0161,
+     "ev": 161066549248,
+     "emp": 123000,
+     "insider": 0.00122,
+     "inst": 0.76638,
+     "next_rev": 22641035420,
+     "next_eps": 8.32213,
+     "earn": "2027-01-26"
     },
     "ev": {
      "G": 0.7,
@@ -865,20 +865,20 @@
     "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/"
    ],
    "m": {
-    "px": 209.3,
+    "px": 208.96,
     "cur": "USD",
-    "day": "2026-12-30",
-    "mcap": null,
-    "adv": 749790780,
-    "ps": null,
-    "rev": null,
-    "rev_g": null,
-    "ma50": 199.6,
-    "ma200": 194.05,
-    "rsi": 60.9,
+    "day": "2026-12-29",
+    "mcap": 282437910528,
+    "adv": 780181491,
+    "ps": 2.94246,
+    "rev": 95986999296,
+    "rev_g": 0.111,
+    "ma50": 199.24,
+    "ma200": 194.02,
+    "rsi": 60.4,
     "hi52": 224.64,
     "lo52": 169.26,
-    "mom121": 0.09500585534997819,
+    "mom121": 0.08761172561108821,
     "wk": [
      [
       "2025-12-21",
@@ -1098,7 +1098,7 @@
      ],
      [
       "2027-01-03",
-      209.3
+      208.96
      ]
     ],
     "formulas": [
@@ -1123,7 +1123,7 @@
      {
       "k": "mom",
       "ok": true,
-      "t": "12-1 모멘텀 +10%",
+      "t": "12-1 모멘텀 +9%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -1231,17 +1231,17 @@
      "runway_q": null
     },
     "street": {
-     "target": null,
-     "n": null,
-     "rec": null,
-     "short": null,
-     "ev": null,
-     "emp": null,
-     "insider": null,
-     "inst": null,
-     "next_rev": null,
-     "next_eps": null,
-     "earn": null
+     "target": 227.8,
+     "n": 25,
+     "rec": "buy",
+     "short": 0.0134000005,
+     "ev": 313880903680,
+     "emp": 180000,
+     "insider": 0.00122,
+     "inst": 0.82852995,
+     "next_rev": 25885408440,
+     "next_eps": 1.83158,
+     "earn": "2027-01-26"
     },
     "ev": {
      "G": 0.7,
@@ -1343,20 +1343,20 @@
     "https://breakingdefense.com/2026/07/l3harris-postpones-missile-unit-ipo-until-mid-2027/"
    ],
    "m": {
-    "px": 274.92,
+    "px": 273.84,
     "cur": "USD",
-    "day": "2026-12-30",
-    "mcap": null,
-    "adv": 289595988,
-    "ps": null,
-    "rev": null,
-    "rev_g": null,
-    "ma50": 264.36,
-    "ma200": 284.35,
-    "rsi": 61.5,
+    "day": "2026-12-29",
+    "mcap": 51374645248,
+    "adv": 300089032,
+    "ps": 2.201802,
+    "rev": 23332999168,
+    "rev_g": 0.071,
+    "ma50": 263.71,
+    "ma200": 284.78,
+    "rsi": 60.4,
     "hi52": 372.12,
     "lo52": 232.55,
-    "mom121": -0.08519051536309674,
+    "mom121": -0.09228279996966904,
     "wk": [
      [
       "2025-12-21",
@@ -1576,14 +1576,14 @@
      ],
      [
       "2027-01-03",
-      274.92
+      273.84
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-3%)",
+      "t": "200일선 아래 (-4%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -1709,17 +1709,17 @@
      "runway_q": null
     },
     "street": {
-     "target": null,
-     "n": null,
-     "rec": null,
-     "short": null,
-     "ev": null,
-     "emp": null,
-     "insider": null,
-     "inst": null,
-     "next_rev": null,
-     "next_eps": null,
-     "earn": null
+     "target": 323.2381,
+     "n": 21,
+     "rec": "buy",
+     "short": 0.0277,
+     "ev": 61323644928,
+     "emp": 45000,
+     "insider": 0.00492,
+     "inst": 0.90266,
+     "next_rev": 5966943350,
+     "next_eps": 3.17974,
+     "earn": "2027-01-28"
     },
     "ev": {
      "G": 1.0,
@@ -1821,20 +1821,20 @@
     "https://finance.yahoo.com/markets/stocks/articles/northrop-grumman-sees-2027-growth-201450293.html"
    ],
    "m": {
-    "px": 586.88,
+    "px": 582.75,
     "cur": "USD",
-    "day": "2026-12-30",
-    "mcap": null,
-    "adv": 399100929,
-    "ps": null,
-    "rev": null,
-    "rev_g": null,
-    "ma50": 556.04,
-    "ma200": 556.06,
-    "rsi": 63.2,
+    "day": "2026-12-29",
+    "mcap": 83499827200,
+    "adv": 417043550,
+    "ps": 1.915529,
+    "rev": 43591000064,
+    "rev_g": 0.067,
+    "ma50": 554.47,
+    "ma200": 556.76,
+    "rsi": 61.3,
     "hi52": 757.84,
     "lo52": 471.38,
-    "mom121": -0.017093895008345905,
+    "mom121": -0.015674038803184742,
     "wk": [
      [
       "2025-12-21",
@@ -2054,14 +2054,14 @@
      ],
      [
       "2027-01-03",
-      586.88
+      582.75
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": true,
-      "t": "200일선 위 (+6%)",
+      "t": "200일선 위 (+5%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -2187,17 +2187,17 @@
      "runway_q": null
     },
     "street": {
-     "target": null,
-     "n": null,
-     "rec": null,
-     "short": null,
-     "ev": null,
-     "emp": null,
-     "insider": null,
-     "inst": null,
-     "next_rev": null,
-     "next_eps": null,
-     "earn": null
+     "target": 632.92,
+     "n": 25,
+     "rec": "buy",
+     "short": 0.0165,
+     "ev": 97154826240,
+     "emp": 95000,
+     "insider": 0.0027700001,
+     "inst": 0.84085,
+     "next_rev": 12202146980,
+     "next_eps": 7.96822,
+     "earn": "2027-01-26"
     },
     "ev": {
      "G": 0.6000000000000001,
@@ -2302,20 +2302,20 @@
     "https://www.sharedeals.de/rheinmetall-aktie-28-milliarden-e-auf-dem-tisch-der-boxer-fehlt-trotzdem/"
    ],
    "m": {
-    "px": 863.0,
-    "cur": "USD",
-    "day": "2026-12-30",
-    "mcap": null,
-    "adv": 161997660,
-    "ps": null,
-    "rev": null,
-    "rev_g": null,
-    "ma50": 844.42,
-    "ma200": 1087.75,
-    "rsi": 60.6,
+    "px": 861.9,
+    "cur": "EUR",
+    "day": "2026-12-29",
+    "mcap": 40274538496,
+    "adv": 170834543,
+    "ps": 3.2866442,
+    "rev": 12254000128,
+    "rev_g": 0.364,
+    "ma50": 848.36,
+    "ma200": 1091.39,
+    "rsi": 60.4,
     "hi52": 1901.0,
     "lo52": 693.4,
-    "mom121": -0.5439454588777666,
+    "mom121": -0.5172573591992984,
     "wk": [
      [
       "2025-12-21",
@@ -2535,7 +2535,7 @@
      ],
      [
       "2027-01-03",
-      863.0
+      861.9
      ]
     ],
     "formulas": [
@@ -2560,7 +2560,7 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -54%",
+      "t": "12-1 모멘텀 -52%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -2668,17 +2668,17 @@
      "runway_q": null
     },
     "street": {
-     "target": null,
-     "n": null,
-     "rec": null,
+     "target": 1146.909,
+     "n": 22,
+     "rec": "buy",
      "short": null,
-     "ev": null,
-     "emp": null,
-     "insider": null,
-     "inst": null,
-     "next_rev": null,
-     "next_eps": null,
-     "earn": null
+     "ev": 43893780480,
+     "emp": 30845,
+     "insider": 0.016490001,
+     "inst": 0.46206,
+     "next_rev": 4844701000,
+     "next_eps": 16.08473,
+     "earn": "2027-03-10"
     },
     "ev": {
      "G": 1.0,
@@ -2779,25 +2779,21 @@
     "https://www.etoday.co.kr/news/view/2663829"
    ],
    "m": {
-    "px": 777000.0,
-    "cur": "USD",
-    "day": "2026-12-29",
-    "mcap": null,
-    "adv": 98137274150,
-    "ps": null,
-    "rev": null,
-    "rev_g": null,
-    "ma50": 697260.0,
-    "ma200": 1046085.0,
-    "rsi": 63.1,
+    "px": 752000.0,
+    "cur": "KRW",
+    "day": "2026-12-30",
+    "mcap": 38516989886464,
+    "adv": 96500429400,
+    "ps": 1.3048191,
+    "rev": 29519027109888,
+    "rev_g": -0.067,
+    "ma50": 696320.0,
+    "ma200": 1042570.0,
+    "rsi": 57.8,
     "hi52": 1537000.0,
     "lo52": 575000.0,
-    "mom121": -0.23613969426577675,
+    "mom121": -0.21320973348783312,
     "wk": [
-     [
-      "2025-12-07",
-      887798.88
-     ],
      [
       "2025-12-14",
       953267.81
@@ -3020,14 +3016,14 @@
      ],
      [
       "2027-01-03",
-      777000.0
+      752000.0
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-26%)",
+      "t": "200일선 아래 (-28%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -3045,7 +3041,7 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -24%",
+      "t": "12-1 모멘텀 -21%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -3153,17 +3149,17 @@
      "runway_q": 38.85318081129915
     },
     "street": {
-     "target": null,
-     "n": null,
-     "rec": null,
+     "target": 1231428.6,
+     "n": 21,
+     "rec": "strong_buy",
      "short": null,
-     "ev": null,
+     "ev": 57006807318528,
      "emp": null,
-     "insider": null,
-     "inst": null,
-     "next_rev": null,
-     "next_eps": null,
-     "earn": null
+     "insider": 0.36789,
+     "inst": 0.37486,
+     "next_rev": 9864528620000,
+     "next_eps": 12626.337,
+     "earn": "2027-02-12"
     },
     "ev": {
      "G": 1.0,
@@ -3266,20 +3262,20 @@
     "https://finviz.com/news/433089/kratos-receives-approximately-200-million-in-funding-for-hypersonic-system-related-programs"
    ],
    "m": {
-    "px": 32.35,
+    "px": 32.15,
     "cur": "USD",
-    "day": "2026-12-30",
-    "mcap": null,
-    "adv": 110870010,
-    "ps": null,
-    "rev": null,
-    "rev_g": null,
-    "ma50": 34.09,
-    "ma200": 50.74,
-    "rsi": 46.8,
+    "day": "2026-12-29",
+    "mcap": 6083117056,
+    "adv": 115447045,
+    "ps": 3.694126,
+    "rev": 1646700032,
+    "rev_g": 0.357,
+    "ma50": 34.22,
+    "ma200": 51.03,
+    "rsi": 45.8,
     "hi52": 130.72,
     "lo52": 26.89,
-    "mom121": -0.6037175644869466,
+    "mom121": -0.6088803013738606,
     "wk": [
      [
       "2025-12-21",
@@ -3499,14 +3495,14 @@
      ],
      [
       "2027-01-03",
-      32.35
+      32.15
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-36%)",
+      "t": "200일선 아래 (-37%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -3524,7 +3520,7 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -60%",
+      "t": "12-1 모멘텀 -61%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -3632,17 +3628,17 @@
      "runway_q": 45.66829268292683
     },
     "street": {
-     "target": null,
-     "n": null,
-     "rec": null,
-     "short": null,
-     "ev": null,
-     "emp": null,
-     "insider": null,
-     "inst": null,
-     "next_rev": null,
-     "next_eps": null,
-     "earn": null
+     "target": 70.29167,
+     "n": 24,
+     "rec": "strong_buy",
+     "short": 0.0668,
+     "ev": 4924816896,
+     "emp": 4300,
+     "insider": 0.01279,
+     "inst": 0.83085,
+     "next_rev": 497885420,
+     "next_eps": 0.22428,
+     "earn": "2027-02-23"
     },
     "ev": {
      "G": 2.0,
@@ -3745,20 +3741,20 @@
     "https://www.fool.com/investing/2026/11/02/aerovironment-is-down-70-from-its-high-while-drone/"
    ],
    "m": {
-    "px": 130.25,
+    "px": 128.23,
     "cur": "USD",
-    "day": "2026-12-30",
-    "mcap": null,
-    "adv": 224284847,
-    "ps": null,
-    "rev": null,
-    "rev_g": null,
-    "ma50": 118.09,
-    "ma200": 155.03,
-    "rsi": 54.1,
+    "day": "2026-12-29",
+    "mcap": 6538712064,
+    "adv": 228953216,
+    "ps": 3.1441846,
+    "rev": 2079620992,
+    "rev_g": 0.163,
+    "ma50": 117.85,
+    "ma200": 155.44,
+    "rsi": 52.7,
     "hi52": 392.86,
     "lo52": 86.79,
-    "mom121": -0.5975917937293388,
+    "mom121": -0.6243921616498163,
     "wk": [
      [
       "2025-12-21",
@@ -3978,14 +3974,14 @@
      ],
      [
       "2027-01-03",
-      130.25
+      128.23
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-16%)",
+      "t": "200일선 아래 (-18%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -4003,7 +3999,7 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -60%",
+      "t": "12-1 모멘텀 -62%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -4130,17 +4126,17 @@
      "runway_q": null
     },
     "street": {
-     "target": null,
-     "n": null,
-     "rec": null,
-     "short": null,
-     "ev": null,
-     "emp": null,
-     "insider": null,
-     "inst": null,
-     "next_rev": null,
-     "next_eps": null,
-     "earn": null
+     "target": 199.1987,
+     "n": 23,
+     "rec": "buy",
+     "short": 0.1517,
+     "ev": 6869295104,
+     "emp": 3991,
+     "insider": 0.00896,
+     "inst": 0.91448,
+     "next_rev": 509570250,
+     "next_eps": 0.42107,
+     "earn": "2027-03-02"
     },
     "ev": {
      "G": 1.5,
@@ -4256,17 +4252,17 @@
     "https://satellitetoday.com/government-military/2026/04/26/space-force-awards-3-2-billion-to-12-companies-for-space-based-interceptor-work"
    ],
    "m": {
-    "px": 154.67,
+    "px": 154.5,
     "cur": "USD",
-    "day": "2026-12-30",
-    "mcap": null,
-    "adv": 15677705560,
-    "ps": null,
-    "rev": null,
-    "rev_g": null,
-    "ma50": 142.0,
+    "day": "2026-12-29",
+    "mcap": 2050740715520,
+    "adv": 16190822565,
+    "ps": 63.99965,
+    "rev": 32042999808,
+    "rev_g": 1.614,
+    "ma50": 141.87,
     "ma200": null,
-    "rsi": 61.5,
+    "rsi": 61.3,
     "hi52": 211.39,
     "lo52": 108.27,
     "mom121": null,
@@ -4389,7 +4385,7 @@
      ],
      [
       "2027-01-03",
-      154.67
+      154.5
      ]
     ],
     "formulas": [
@@ -4510,17 +4506,17 @@
      "runway_q": 8.950369798540727
     },
     "street": {
-     "target": null,
-     "n": null,
-     "rec": null,
-     "short": null,
-     "ev": null,
-     "emp": null,
-     "insider": null,
-     "inst": null,
-     "next_rev": null,
-     "next_eps": null,
-     "earn": null
+     "target": 251.71326,
+     "n": 40,
+     "rec": "buy",
+     "short": 0.024600001,
+     "ev": 2000103669760,
+     "emp": 21000,
+     "insider": 0.12645,
+     "inst": 0.49354,
+     "next_rev": 22784265020,
+     "next_eps": 0.36157,
+     "earn": "2027-02-09"
     },
     "ev": {
      "G": 1.5,
@@ -4890,20 +4886,20 @@
     "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/"
    ],
    "m": {
-    "px": 54.38,
+    "px": 53.67,
     "cur": "USD",
-    "day": "2026-12-30",
-    "mcap": null,
-    "adv": 894304509,
-    "ps": null,
-    "rev": null,
-    "rev_g": null,
-    "ma50": 55.34,
-    "ma200": 75.72,
-    "rsi": 46.8,
+    "day": "2026-12-29",
+    "mcap": 35977089024,
+    "adv": 930497394,
+    "ps": 40.794975,
+    "rev": 881900032,
+    "rev_g": 0.727,
+    "ma50": 55.27,
+    "ma200": 75.8,
+    "rsi": 45.5,
     "hi52": 150.23,
     "lo52": 45.42,
-    "mom121": -0.22604109623471114,
+    "mom121": -0.27983014905558035,
     "wk": [
      [
       "2025-12-21",
@@ -5123,14 +5119,14 @@
      ],
      [
       "2027-01-03",
-      54.38
+      53.67
      ]
     ],
     "formulas": [
      {
       "k": "trend200",
       "ok": false,
-      "t": "200일선 아래 (-28%)",
+      "t": "200일선 아래 (-29%)",
       "why": "S&P500 2000~: 200일선 위에서만 보유하면 최대 낙폭 −57% → −26% (수익은 줄어듦)"
      },
      {
@@ -5148,7 +5144,7 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -23%",
+      "t": "12-1 모멘텀 -28%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -5256,17 +5252,17 @@
      "runway_q": 56.6046114537012
     },
     "street": {
-     "target": null,
-     "n": null,
-     "rec": null,
-     "short": null,
-     "ev": null,
-     "emp": null,
-     "insider": null,
-     "inst": null,
-     "next_rev": null,
-     "next_eps": null,
-     "earn": null
+     "target": 89.77273,
+     "n": 22,
+     "rec": "buy",
+     "short": 0.0746,
+     "ev": 29300170752,
+     "emp": 2600,
+     "insider": 0.0068800002,
+     "inst": 0.55757,
+     "next_rev": 282485980,
+     "next_eps": 0.01875,
+     "earn": "2027-02-25"
     },
     "ev": {
      "G": 2.0,
@@ -5372,20 +5368,20 @@
     "https://finviz.com/news/429593/redwire-awarded-follow-on-orders-to-modernize-and-sustain-stalker-uas-capability-across-existing-marine-corps-fleet"
    ],
    "m": {
-    "px": 6.19,
+    "px": 6.14,
     "cur": "USD",
-    "day": "2026-12-30",
-    "mcap": null,
-    "adv": 70176747,
-    "ps": null,
-    "rev": null,
-    "rev_g": null,
-    "ma50": 7.11,
-    "ma200": 10.45,
-    "rsi": 43.8,
+    "day": "2026-12-29",
+    "mcap": 1518831232,
+    "adv": 73498424,
+    "ps": 3.5168307,
+    "rev": 431875008,
+    "rev_g": 0.054,
+    "ma50": 7.16,
+    "ma200": 10.46,
+    "rsi": 43.0,
     "hi52": 25.9,
     "lo52": 5.59,
-    "mom121": -0.03857142584664486,
+    "mom121": -0.10069933670284914,
     "wk": [
      [
       "2025-12-21",
@@ -5605,7 +5601,7 @@
      ],
      [
       "2027-01-03",
-      6.19
+      6.14
      ]
     ],
     "formulas": [
@@ -5630,7 +5626,7 @@
      {
       "k": "mom",
       "ok": false,
-      "t": "12-1 모멘텀 -4%",
+      "t": "12-1 모멘텀 -10%",
       "why": "2016~2026 순위 검증: 12-1 모멘텀 상위가 20일 뒤 평균 +1.65% (참고용)"
      }
     ],
@@ -5738,17 +5734,17 @@
      "runway_q": 13.531499114260408
     },
     "street": {
-     "target": null,
-     "n": null,
-     "rec": null,
-     "short": null,
-     "ev": null,
-     "emp": null,
-     "insider": null,
-     "inst": null,
-     "next_rev": null,
-     "next_eps": null,
-     "earn": null
+     "target": 11.33333,
+     "n": 12,
+     "rec": "buy",
+     "short": 0.2079,
+     "ev": 1113780736,
+     "emp": 1400,
+     "insider": 0.01339,
+     "inst": 0.74254996,
+     "next_rev": 138023800,
+     "next_eps": -0.07,
+     "earn": "2027-02-24"
     },
     "ev": {
      "G": 2.0,
@@ -6187,7 +6183,7 @@
   "https://www.webull.com/news/15781329697057792",
   "https://zacks.com/stock/news/3025730/rdw-q3-earnings-call-highlights-backlog-growth-and-revenue-delays"
  ],
- "metrics_at": "2026-12-30T15:04+00:00",
+ "metrics_at": "2026-12-31T01:57+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
