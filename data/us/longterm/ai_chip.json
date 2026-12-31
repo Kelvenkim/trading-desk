@@ -2186,7 +2186,7 @@
      "ev": 769278279680,
      "emp": 31000,
      "insider": 0.0044,
-     "inst": 0.75324,
+     "inst": 0.75329,
      "next_rev": 17056738549,
      "next_eps": 2.93762,
      "earn": "2027-02-02"
@@ -3133,14 +3133,14 @@
      "runway_q": null
     },
     "street": {
-     "target": 1947.7605,
+     "target": 1944.4634,
      "n": 17,
      "rec": "strong_buy",
      "short": 0.0076,
      "ev": 29097803644928,
      "emp": 44681,
      "insider": 8.9999994e-05,
-     "inst": 0.19999,
+     "inst": 0.20003,
      "next_rev": 14815131580,
      "next_eps": 15.38838,
      "earn": "2027-01-27"
@@ -4114,7 +4114,7 @@
      "ev": 92377841664,
      "emp": 11100,
      "insider": 0.010829999,
-     "inst": 0.77091,
+     "inst": 0.77046996,
      "next_rev": 12468370610,
      "next_eps": 7.1233,
      "earn": "2027-02-10"
@@ -4483,7 +4483,7 @@
   "https://www.investmentnews.com/equities/the-fed-came-close-to-an-october-rate-hike-fomc-minutes-show/269079",
   "https://www.nasdaq.com/articles/broadcom-q3-earnings-call-highlights"
  ],
- "metrics_at": "2026-12-31T03:40+00:00",
+ "metrics_at": "2026-12-31T08:35+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

@@ -257,7 +257,7 @@
     "rsi": 61.6,
     "hi52": 447.41,
     "lo52": 293.82,
-    "mom121": 0.2185867156485568,
+    "mom121": 0.21858660995250312,
     "wk": [
      [
       "2025-12-21",
@@ -617,7 +617,7 @@
      "ev": 820935524352,
      "emp": 34800,
      "insider": 0.00122,
-     "inst": 0.89829004,
+     "inst": 0.89824,
      "next_rev": 12199904220,
      "next_eps": 3.62717,
      "earn": "2027-01-26"
@@ -1094,8 +1094,8 @@
      "emp": 2900,
      "insider": 0.0074199997,
      "inst": 0.8116,
-     "next_rev": 1492165160,
-     "next_eps": 0.54829,
+     "next_rev": 1491798680,
+     "next_eps": 0.54429,
      "earn": "2027-02-10"
     },
     "ev": {
@@ -1570,7 +1570,7 @@
      "ev": 22767228928,
      "emp": 4951,
      "insider": 0.01334,
-     "inst": 0.66598,
+     "inst": 0.6657,
      "next_rev": 1277930060,
      "next_eps": -0.08323,
      "earn": "2027-02-11"
@@ -2130,7 +2130,7 @@
   "https://www.tikr.com/blog/visa-cfo-trust-is-the-unlock-for-agentic-commerce-the-stock-is-already-up-23-this-year",
   "https://www.zacks.com/stock/news/3017346/visa-q4-earnings-beat-estimates-on-strong-payment-volumes"
  ],
- "metrics_at": "2026-12-31T03:40+00:00",
+ "metrics_at": "2026-12-31T08:36+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

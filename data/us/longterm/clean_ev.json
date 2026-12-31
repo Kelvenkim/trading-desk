@@ -1625,7 +1625,7 @@
      "ev": 181065891840,
      "emp": 156000,
      "insider": 0.0019200001,
-     "inst": 0.90977997,
+     "inst": 0.90976,
      "next_rev": 44969675010,
      "next_eps": 2.4921,
      "earn": "2027-01-27"
@@ -2096,7 +2096,7 @@
     "street": {
      "target": 15.01632,
      "n": 19,
-     "rec": "buy",
+     "rec": "none",
      "short": 0.0,
      "ev": 190017699840,
      "emp": 169000,
@@ -3149,7 +3149,7 @@
   "https://www.sec.gov/Archives/edgar/data/0001874178/000187417826000065/ex-9913q26rivianearningspr.htm",
   "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885/"
  ],
- "metrics_at": "2026-12-31T03:40+00:00",
+ "metrics_at": "2026-12-31T08:36+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
