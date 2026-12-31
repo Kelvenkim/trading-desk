@@ -624,7 +624,7 @@
      "ev": 583292944384,
      "emp": 322964,
      "insider": 0.00421,
-     "inst": 0.75593,
+     "inst": 0.75597,
      "next_rev": 50963147590,
      "next_eps": 5.81466,
      "earn": "2027-01-14"
@@ -1713,7 +1713,7 @@
     "rsi": 40.6,
     "hi52": 225.92,
     "lo52": 151.78,
-    "mom121": -0.021716267927023636,
+    "mom121": -0.021716352765549507,
     "wk": [
      [
       "2025-12-21",
@@ -2189,7 +2189,7 @@
     "rsi": 46.8,
     "hi52": 94.27,
     "lo52": 72.57,
-    "mom121": -0.11954531086353137,
+    "mom121": -0.1195453835298258,
     "wk": [
      [
       "2025-12-21",
@@ -2549,7 +2549,7 @@
      "ev": 256862208000,
      "emp": 194369,
      "insider": 0.00177,
-     "inst": 0.79052,
+     "inst": 0.79387003,
      "next_rev": 22342714290,
      "next_eps": 1.82233,
      "earn": "2027-01-14"
@@ -2617,7 +2617,7 @@
   "https://www.indmoney.com/blog/us-stocks/us-bank-earnings-q3-jpm-bac-gs-wfc-citi-blk-ms-stock-earnings-analysis",
   "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
  ],
- "metrics_at": "2026-12-31T08:35+00:00",
+ "metrics_at": "2026-12-31T11:33+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

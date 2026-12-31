@@ -672,7 +672,7 @@
      "ev": 105808273408,
      "emp": 17500,
      "insider": 0.00337,
-     "inst": 0.81757003,
+     "inst": 0.8172,
      "next_rev": 6340093540,
      "next_eps": 1.8715,
      "earn": "2027-02-18"
@@ -3556,7 +3556,7 @@
      "ev": 9494563840,
      "emp": 14900,
      "insider": 0.0051599997,
-     "inst": 0.85218,
+     "inst": 0.85217005,
      "next_rev": 3783189970,
      "next_eps": 1.51892,
      "earn": "2027-01-21"
@@ -3674,7 +3674,7 @@
   "https://www.spreadex.com/financials/news-analysis/financial-trading-blog/16-12-2026",
   "https://www.valuethemarkets.com/news/southern-copper-nyse-scco-posts-record-quarterly-profit"
  ],
- "metrics_at": "2026-12-31T08:37+00:00",
+ "metrics_at": "2026-12-31T11:34+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
