@@ -1820,7 +1820,7 @@
     "rsi": 43.8,
     "hi52": 375.86,
     "lo52": 160.58,
-    "mom121": 0.23462926827907848,
+    "mom121": 0.2346293830539068,
     "wk": [
      [
       "2025-12-21",
@@ -3732,7 +3732,7 @@
     "rsi": 42.3,
     "hi52": 254.61,
     "lo52": 84.58,
-    "mom121": 0.3400210475171406,
+    "mom121": 0.3400211634498862,
     "wk": [
      [
       "2025-12-21",
@@ -4744,7 +4744,7 @@
   "https://www.turbomachinerymag.com/view/siemens-energy-fy2026-record-backlog-164-billion-gas-services-orders",
   "https://www.washingtontimes.com/news/2026/dec/24/average-us-30-year-mortgage-rate-inching-721-week-remaining-hurdle/"
  ],
- "metrics_at": "2027-01-02T03:19+00:00",
+ "metrics_at": "2027-01-02T08:29+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",

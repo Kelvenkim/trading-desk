@@ -1463,7 +1463,7 @@
     "rsi": 58.4,
     "hi52": 324.64,
     "lo52": 202.9,
-    "mom121": -0.1613916856492973,
+    "mom121": -0.16139159859683538,
     "wk": [
      [
       "2025-12-21",
@@ -6321,7 +6321,7 @@
   "https://www.webull.com/news/16095269452366848",
   "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-ushers-in-the-next-frontier-of-quantum-innovation/"
  ],
- "metrics_at": "2027-01-02T03:20+00:00",
+ "metrics_at": "2027-01-02T08:31+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
