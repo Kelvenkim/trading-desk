@@ -1601,8 +1601,8 @@
      "emp": 10400,
      "insider": 0.0035899999,
      "inst": 0.92213,
-     "next_rev": 1079419810,
-     "next_eps": 1.30447,
+     "next_rev": 1078189040,
+     "next_eps": 1.3028,
      "earn": "2027-02-22"
     },
     "ev": {
@@ -3123,7 +3123,7 @@
   "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11",
   "https://zacks.com/stock/news/3025819/centrus-energy-q3-earnings-call-highlights-enrichment-expansion-progress"
  ],
- "metrics_at": "2027-01-01T15:50+00:00",
+ "metrics_at": "2027-01-02T02:14+00:00",
  "gloss": {
   "매출총이익률": "매출에서 매출원가를 뺀 비율(총마진). 제품 자체가 얼마나 남는 장사인지",
   "총마진": "매출총이익률과 같은 말. 매출 − 매출원가를 매출로 나눈 값",
